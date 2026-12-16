@@ -1,0 +1,6583 @@
+{
+ "astropy__astropy-12907": {
+  "added_entities": [],
+  "base_commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607",
+  "entities": [
+   "astropy/modeling/separable.py:_cstack"
+  ],
+  "entities_innermost": [
+   "astropy/modeling/separable.py:_cstack"
+  ],
+  "files": [
+   "astropy/modeling/separable.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "astropy/astropy",
+  "unparsed_files": []
+ },
+ "astropy__astropy-14182": {
+  "added_entities": [
+   "astropy/io/ascii/rst.py:RST.__init__",
+   "astropy/io/ascii/rst.py:RST.read"
+  ],
+  "base_commit": "a5917978be39d13cd90b517e1de4e7a539ffaa48",
+  "entities": [
+   "astropy/io/ascii/rst.py:RST",
+   "astropy/io/ascii/rst.py:RST.__init__",
+   "astropy/io/ascii/rst.py:RST.write",
+   "astropy/io/ascii/rst.py:SimpleRSTData"
+  ],
+  "entities_innermost": [
+   "astropy/io/ascii/rst.py:RST",
+   "astropy/io/ascii/rst.py:RST.__init__",
+   "astropy/io/ascii/rst.py:RST.write",
+   "astropy/io/ascii/rst.py:SimpleRSTData"
+  ],
+  "files": [
+   "astropy/io/ascii/rst.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 4,
+  "new_files": [],
+  "repo": "astropy/astropy",
+  "unparsed_files": []
+ },
+ "astropy__astropy-14365": {
+  "added_entities": [],
+  "base_commit": "7269fa3e33e8d02485a647da91a5a2a60a06af61",
+  "entities": [
+   "astropy/io/ascii/qdp.py:_get_tables_from_qdp_file",
+   "astropy/io/ascii/qdp.py:_line_type"
+  ],
+  "entities_innermost": [
+   "astropy/io/ascii/qdp.py:_get_tables_from_qdp_file",
+   "astropy/io/ascii/qdp.py:_line_type"
+  ],
+  "files": [
+   "astropy/io/ascii/qdp.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "astropy/astropy",
+  "unparsed_files": []
+ },
+ "astropy__astropy-14995": {
+  "added_entities": [],
+  "base_commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54",
+  "entities": [
+   "astropy/nddata/mixins/ndarithmetic.py:NDArithmeticMixin._arithmetic_mask"
+  ],
+  "entities_innermost": [
+   "astropy/nddata/mixins/ndarithmetic.py:NDArithmeticMixin._arithmetic_mask"
+  ],
+  "files": [
+   "astropy/nddata/mixins/ndarithmetic.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "astropy/astropy",
+  "unparsed_files": []
+ },
+ "astropy__astropy-6938": {
+  "added_entities": [],
+  "base_commit": "c76af9ed6bb89bfba45b9f5bc1e635188278e2fa",
+  "entities": [
+   "astropy/io/fits/fitsrec.py:FITS_rec._scale_back_ascii"
+  ],
+  "entities_innermost": [
+   "astropy/io/fits/fitsrec.py:FITS_rec._scale_back_ascii"
+  ],
+  "files": [
+   "astropy/io/fits/fitsrec.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "astropy/astropy",
+  "unparsed_files": []
+ },
+ "astropy__astropy-7746": {
+  "added_entities": [],
+  "base_commit": "d5bd3f68bb6d5ce3a61bdce9883ee750d1afade5",
+  "entities": [
+   "astropy/wcs/wcs.py:WCS._array_converter"
+  ],
+  "entities_innermost": [
+   "astropy/wcs/wcs.py:WCS._array_converter._return_list_of_arrays",
+   "astropy/wcs/wcs.py:WCS._array_converter._return_single_array"
+  ],
+  "files": [
+   "astropy/wcs/wcs.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "astropy/astropy",
+  "unparsed_files": []
+ },
+ "django__django-10914": {
+  "added_entities": [],
+  "base_commit": "e7fd69d051eaa67cb17f172a39b57253e9cb831a",
+  "entities": [],
+  "entities_innermost": [],
+  "files": [
+   "django/conf/global_settings.py"
+  ],
+  "module_level_files": [
+   "django/conf/global_settings.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 0,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-10924": {
+  "added_entities": [],
+  "base_commit": "bceadd2788dc2dad53eba0caae172bd8522fd483",
+  "entities": [
+   "django/db/models/fields/__init__.py:FilePathField.formfield"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:FilePathField.formfield"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11001": {
+  "added_entities": [],
+  "base_commit": "ef082ebb84f00e38af4e8880d04e8365c2766d34",
+  "entities": [
+   "django/db/models/sql/compiler.py:SQLCompiler.__init__"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/compiler.py:SQLCompiler.__init__"
+  ],
+  "files": [
+   "django/db/models/sql/compiler.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11019": {
+  "added_entities": [
+   "django/forms/widgets.py:Media.merge"
+  ],
+  "base_commit": "93e892bb645b16ebaf287beb5fe7f3ffe8d10408",
+  "entities": [
+   "django/forms/widgets.py:Media._css",
+   "django/forms/widgets.py:Media._js",
+   "django/forms/widgets.py:Media.merge"
+  ],
+  "entities_innermost": [
+   "django/forms/widgets.py:Media._css",
+   "django/forms/widgets.py:Media._js",
+   "django/forms/widgets.py:Media.merge"
+  ],
+  "files": [
+   "django/forms/widgets.py"
+  ],
+  "module_level_files": [
+   "django/forms/widgets.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11039": {
+  "added_entities": [],
+  "base_commit": "d5276398046ce4a102776a1e67dcac2884d80dfe",
+  "entities": [
+   "django/core/management/commands/sqlmigrate.py:Command.handle"
+  ],
+  "entities_innermost": [
+   "django/core/management/commands/sqlmigrate.py:Command.handle"
+  ],
+  "files": [
+   "django/core/management/commands/sqlmigrate.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11049": {
+  "added_entities": [],
+  "base_commit": "17455e924e243e7a55e8a38f45966d8cbb27c273",
+  "entities": [
+   "django/db/models/fields/__init__.py:DurationField"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:DurationField"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11099": {
+  "added_entities": [],
+  "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+  "entities": [
+   "django/contrib/auth/validators.py:ASCIIUsernameValidator",
+   "django/contrib/auth/validators.py:UnicodeUsernameValidator"
+  ],
+  "entities_innermost": [
+   "django/contrib/auth/validators.py:ASCIIUsernameValidator",
+   "django/contrib/auth/validators.py:UnicodeUsernameValidator"
+  ],
+  "files": [
+   "django/contrib/auth/validators.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11133": {
+  "added_entities": [],
+  "base_commit": "879cc3da6249e920b8d54518a0ae06de835d7373",
+  "entities": [
+   "django/http/response.py:HttpResponseBase.make_bytes"
+  ],
+  "entities_innermost": [
+   "django/http/response.py:HttpResponseBase.make_bytes"
+  ],
+  "files": [
+   "django/http/response.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11179": {
+  "added_entities": [],
+  "base_commit": "19fc6376ce67d01ca37a91ef2f55ef769f50513a",
+  "entities": [
+   "django/db/models/deletion.py:Collector.delete"
+  ],
+  "entities_innermost": [
+   "django/db/models/deletion.py:Collector.delete"
+  ],
+  "files": [
+   "django/db/models/deletion.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11283": {
+  "added_entities": [],
+  "base_commit": "08a4ee06510ae45562c228eefbdcaac84bd38c7a",
+  "entities": [
+   "django/contrib/auth/migrations/0011_update_proxy_permissions.py:update_proxy_model_permissions"
+  ],
+  "entities_innermost": [
+   "django/contrib/auth/migrations/0011_update_proxy_permissions.py:update_proxy_model_permissions"
+  ],
+  "files": [
+   "django/contrib/auth/migrations/0011_update_proxy_permissions.py"
+  ],
+  "module_level_files": [
+   "django/contrib/auth/migrations/0011_update_proxy_permissions.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11422": {
+  "added_entities": [],
+  "base_commit": "df46b329e0900e9e4dc1d60816c1dce6dfc1094e",
+  "entities": [
+   "django/utils/autoreload.py:iter_modules_and_files"
+  ],
+  "entities_innermost": [
+   "django/utils/autoreload.py:iter_modules_and_files"
+  ],
+  "files": [
+   "django/utils/autoreload.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11564": {
+  "added_entities": [
+   "django/conf/__init__.py:LazySettings.MEDIA_URL",
+   "django/conf/__init__.py:LazySettings.STATIC_URL",
+   "django/conf/__init__.py:LazySettings._add_script_prefix"
+  ],
+  "base_commit": "580e644f24f1c5ae5b94784fb73a9953a178fd26",
+  "entities": [
+   "django/conf/__init__.py:LazySettings"
+  ],
+  "entities_innermost": [
+   "django/conf/__init__.py:LazySettings"
+  ],
+  "files": [
+   "django/conf/__init__.py"
+  ],
+  "module_level_files": [
+   "django/conf/__init__.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11583": {
+  "added_entities": [],
+  "base_commit": "60dc957a825232fdda9138e2f8878b2ca407a7c9",
+  "entities": [
+   "django/utils/autoreload.py:iter_modules_and_files"
+  ],
+  "entities_innermost": [
+   "django/utils/autoreload.py:iter_modules_and_files"
+  ],
+  "files": [
+   "django/utils/autoreload.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11620": {
+  "added_entities": [],
+  "base_commit": "514efa3129792ec2abb2444f3e7aeb3f21a38386",
+  "entities": [
+   "django/views/debug.py:technical_404_response"
+  ],
+  "entities_innermost": [
+   "django/views/debug.py:technical_404_response"
+  ],
+  "files": [
+   "django/views/debug.py"
+  ],
+  "module_level_files": [
+   "django/views/debug.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11630": {
+  "added_entities": [],
+  "base_commit": "65e86948b80262574058a94ccaae3a9b59c3faea",
+  "entities": [
+   "django/core/checks/model_checks.py:check_all_models"
+  ],
+  "entities_innermost": [
+   "django/core/checks/model_checks.py:check_all_models"
+  ],
+  "files": [
+   "django/core/checks/model_checks.py"
+  ],
+  "module_level_files": [
+   "django/core/checks/model_checks.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11742": {
+  "added_entities": [],
+  "base_commit": "fee75d2aed4e58ada6567c464cfd22e89dc65f4a",
+  "entities": [
+   "django/db/models/fields/__init__.py:Field._check_choices"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:Field._check_choices"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11797": {
+  "added_entities": [],
+  "base_commit": "3346b78a8a872286a245d1e77ef4718fc5e6be1a",
+  "entities": [
+   "django/db/models/lookups.py:Exact.process_rhs"
+  ],
+  "entities_innermost": [
+   "django/db/models/lookups.py:Exact.process_rhs"
+  ],
+  "files": [
+   "django/db/models/lookups.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11815": {
+  "added_entities": [],
+  "base_commit": "e02f67ef2d03d48128e7a118bf75f0418e24e8ac",
+  "entities": [
+   "django/db/migrations/serializer.py:EnumSerializer.serialize"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/serializer.py:EnumSerializer.serialize"
+  ],
+  "files": [
+   "django/db/migrations/serializer.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11848": {
+  "added_entities": [],
+  "base_commit": "f0adf3b9b7a19cdee05368ff0c0c2d087f011180",
+  "entities": [
+   "django/utils/http.py:parse_http_date"
+  ],
+  "entities_innermost": [
+   "django/utils/http.py:parse_http_date"
+  ],
+  "files": [
+   "django/utils/http.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11905": {
+  "added_entities": [],
+  "base_commit": "2f72480fbd27896c986c45193e1603e35c0b19a7",
+  "entities": [
+   "django/db/models/lookups.py:IsNull.as_sql"
+  ],
+  "entities_innermost": [
+   "django/db/models/lookups.py:IsNull.as_sql"
+  ],
+  "files": [
+   "django/db/models/lookups.py"
+  ],
+  "module_level_files": [
+   "django/db/models/lookups.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11910": {
+  "added_entities": [],
+  "base_commit": "d232fd76a85870daf345fd8f8d617fe7802ae194",
+  "entities": [
+   "django/db/migrations/autodetector.py:MigrationAutodetector.generate_altered_fields"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/autodetector.py:MigrationAutodetector.generate_altered_fields"
+  ],
+  "files": [
+   "django/db/migrations/autodetector.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11964": {
+  "added_entities": [
+   "django/db/models/enums.py:Choices.__str__"
+  ],
+  "base_commit": "fc2b1cc926e34041953738e58fa6ad3053059b22",
+  "entities": [
+   "django/db/models/enums.py:Choices"
+  ],
+  "entities_innermost": [
+   "django/db/models/enums.py:Choices"
+  ],
+  "files": [
+   "django/db/models/enums.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-11999": {
+  "added_entities": [],
+  "base_commit": "84633905273fc916e3d17883810d9969c03f73c2",
+  "entities": [
+   "django/db/models/fields/__init__.py:Field.contribute_to_class"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:Field.contribute_to_class"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12113": {
+  "added_entities": [],
+  "base_commit": "62254c5202e80a68f4fe6572a2be46a3d953de1a",
+  "entities": [
+   "django/db/backends/sqlite3/creation.py:DatabaseCreation.test_db_signature"
+  ],
+  "entities_innermost": [
+   "django/db/backends/sqlite3/creation.py:DatabaseCreation.test_db_signature"
+  ],
+  "files": [
+   "django/db/backends/sqlite3/creation.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12125": {
+  "added_entities": [],
+  "base_commit": "89d41cba392b759732ba9f1db4ff29ed47da6a56",
+  "entities": [
+   "django/db/migrations/serializer.py:TypeSerializer.serialize"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/serializer.py:TypeSerializer.serialize"
+  ],
+  "files": [
+   "django/db/migrations/serializer.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12184": {
+  "added_entities": [],
+  "base_commit": "5d674eac871a306405b0fbbaeb17bbeba9c68bf3",
+  "entities": [
+   "django/urls/resolvers.py:RegexPattern.match"
+  ],
+  "entities_innermost": [
+   "django/urls/resolvers.py:RegexPattern.match"
+  ],
+  "files": [
+   "django/urls/resolvers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12284": {
+  "added_entities": [],
+  "base_commit": "c5e373d48cbdd923575956fed477b63d66d9603f",
+  "entities": [
+   "django/db/models/fields/__init__.py:Field.contribute_to_class"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:Field.contribute_to_class"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12286": {
+  "added_entities": [],
+  "base_commit": "979f61abd322507aafced9627702362e541ec34e",
+  "entities": [
+   "django/core/checks/translation.py:check_language_settings_consistent"
+  ],
+  "entities_innermost": [
+   "django/core/checks/translation.py:check_language_settings_consistent"
+  ],
+  "files": [
+   "django/core/checks/translation.py"
+  ],
+  "module_level_files": [
+   "django/core/checks/translation.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12308": {
+  "added_entities": [],
+  "base_commit": "2e0f04507b17362239ba49830d26fec504d46978",
+  "entities": [
+   "django/contrib/admin/utils.py:display_for_field"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/utils.py:display_for_field"
+  ],
+  "files": [
+   "django/contrib/admin/utils.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12453": {
+  "added_entities": [],
+  "base_commit": "b330b918e979ea39a21d47b61172d112caf432c3",
+  "entities": [
+   "django/db/backends/base/creation.py:BaseDatabaseCreation.deserialize_db_from_string"
+  ],
+  "entities_innermost": [
+   "django/db/backends/base/creation.py:BaseDatabaseCreation.deserialize_db_from_string"
+  ],
+  "files": [
+   "django/db/backends/base/creation.py"
+  ],
+  "module_level_files": [
+   "django/db/backends/base/creation.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12470": {
+  "added_entities": [],
+  "base_commit": "142ab6846ac09d6d401e26fc8b6b988a583ac0f5",
+  "entities": [
+   "django/db/models/sql/compiler.py:SQLCompiler.find_ordering_name"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/compiler.py:SQLCompiler.find_ordering_name"
+  ],
+  "files": [
+   "django/db/models/sql/compiler.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12497": {
+  "added_entities": [],
+  "base_commit": "a4881f5e5d7ee38b7e83301331a0b4962845ef8a",
+  "entities": [
+   "django/db/models/fields/related.py:ManyToManyField._check_relationship_model"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/related.py:ManyToManyField._check_relationship_model"
+  ],
+  "files": [
+   "django/db/models/fields/related.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12589": {
+  "added_entities": [],
+  "base_commit": "895f28f9cbed817c00ab68770433170d83132d90",
+  "entities": [
+   "django/db/models/sql/query.py:Query.set_group_by"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query.set_group_by"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12700": {
+  "added_entities": [],
+  "base_commit": "d51c50d836c5cf8db5566da17963f871be554615",
+  "entities": [
+   "django/views/debug.py:SafeExceptionReporterFilter.cleanse_setting"
+  ],
+  "entities_innermost": [
+   "django/views/debug.py:SafeExceptionReporterFilter.cleanse_setting"
+  ],
+  "files": [
+   "django/views/debug.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12708": {
+  "added_entities": [],
+  "base_commit": "447980e72ac01da1594dd3373a03ba40b7ee6f80",
+  "entities": [
+   "django/db/backends/base/schema.py:BaseDatabaseSchemaEditor.alter_index_together"
+  ],
+  "entities_innermost": [
+   "django/db/backends/base/schema.py:BaseDatabaseSchemaEditor.alter_index_together"
+  ],
+  "files": [
+   "django/db/backends/base/schema.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12747": {
+  "added_entities": [],
+  "base_commit": "c86201b6ed4f8256b0a0520c08aa674f623d4127",
+  "entities": [
+   "django/db/models/deletion.py:Collector.delete"
+  ],
+  "entities_innermost": [
+   "django/db/models/deletion.py:Collector.delete"
+  ],
+  "files": [
+   "django/db/models/deletion.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12856": {
+  "added_entities": [],
+  "base_commit": "8328811f048fed0dd22573224def8c65410c9f2e",
+  "entities": [
+   "django/db/models/base.py:Model._check_constraints"
+  ],
+  "entities_innermost": [
+   "django/db/models/base.py:Model._check_constraints"
+  ],
+  "files": [
+   "django/db/models/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12908": {
+  "added_entities": [],
+  "base_commit": "49ae7ce50a874f8a04cd910882fb9571ff3a0d7a",
+  "entities": [
+   "django/db/models/query.py:QuerySet.distinct"
+  ],
+  "entities_innermost": [
+   "django/db/models/query.py:QuerySet.distinct"
+  ],
+  "files": [
+   "django/db/models/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12915": {
+  "added_entities": [
+   "django/contrib/staticfiles/handlers.py:StaticFilesHandlerMixin.get_response_async"
+  ],
+  "base_commit": "4652f1f0aa459a7b980441d629648707c32e36bf",
+  "entities": [
+   "django/contrib/staticfiles/handlers.py:StaticFilesHandlerMixin"
+  ],
+  "entities_innermost": [
+   "django/contrib/staticfiles/handlers.py:StaticFilesHandlerMixin"
+  ],
+  "files": [
+   "django/contrib/staticfiles/handlers.py"
+  ],
+  "module_level_files": [
+   "django/contrib/staticfiles/handlers.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-12983": {
+  "added_entities": [],
+  "base_commit": "3bc4240d979812bd11365ede04c028ea13fdc8c6",
+  "entities": [
+   "django/utils/text.py:slugify"
+  ],
+  "entities_innermost": [
+   "django/utils/text.py:slugify"
+  ],
+  "files": [
+   "django/utils/text.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13028": {
+  "added_entities": [],
+  "base_commit": "78ad4b4b0201003792bfdbf1a7781cbc9ee03539",
+  "entities": [
+   "django/db/models/sql/query.py:Query.check_filterable"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query.check_filterable"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13033": {
+  "added_entities": [],
+  "base_commit": "a59de6e89e8dc1f3e71c9a5a5bbceb373ea5247e",
+  "entities": [
+   "django/db/models/sql/compiler.py:SQLCompiler.find_ordering_name"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/compiler.py:SQLCompiler.find_ordering_name"
+  ],
+  "files": [
+   "django/db/models/sql/compiler.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13158": {
+  "added_entities": [],
+  "base_commit": "7af8f4127397279d19ef7c7899e93018274e2f9b",
+  "entities": [
+   "django/db/models/sql/query.py:Query.clone",
+   "django/db/models/sql/query.py:Query.set_empty"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query.clone",
+   "django/db/models/sql/query.py:Query.set_empty"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13220": {
+  "added_entities": [
+   "django/core/exceptions.py:ValidationError.__eq__",
+   "django/core/exceptions.py:ValidationError.__hash__"
+  ],
+  "base_commit": "16218c20606d8cd89c5393970c83da04598a3e04",
+  "entities": [
+   "django/core/exceptions.py:ValidationError"
+  ],
+  "entities_innermost": [
+   "django/core/exceptions.py:ValidationError"
+  ],
+  "files": [
+   "django/core/exceptions.py"
+  ],
+  "module_level_files": [
+   "django/core/exceptions.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13230": {
+  "added_entities": [],
+  "base_commit": "184a6eebb0ef56d5f1b1315a8e666830e37f3f81",
+  "entities": [
+   "django/contrib/syndication/views.py:Feed.get_feed"
+  ],
+  "entities_innermost": [
+   "django/contrib/syndication/views.py:Feed.get_feed"
+  ],
+  "files": [
+   "django/contrib/syndication/views.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13265": {
+  "added_entities": [],
+  "base_commit": "b2b0711b555fa292751763c2df4fe577c396f265",
+  "entities": [
+   "django/db/migrations/autodetector.py:MigrationAutodetector._detect_changes",
+   "django/db/migrations/autodetector.py:MigrationAutodetector.generate_created_models"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/autodetector.py:MigrationAutodetector._detect_changes",
+   "django/db/migrations/autodetector.py:MigrationAutodetector.generate_created_models"
+  ],
+  "files": [
+   "django/db/migrations/autodetector.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13315": {
+  "added_entities": [],
+  "base_commit": "36bc47069ce071e80c8129500de3b8664d2058a7",
+  "entities": [
+   "django/forms/models.py:apply_limit_choices_to_to_formfield"
+  ],
+  "entities_innermost": [
+   "django/forms/models.py:apply_limit_choices_to_to_formfield"
+  ],
+  "files": [
+   "django/forms/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13321": {
+  "added_entities": [],
+  "base_commit": "35b03788b0607c1f8d2b64e4fa9e1669b0907ea4",
+  "entities": [
+   "django/contrib/sessions/backends/base.py:SessionBase.decode"
+  ],
+  "entities_innermost": [
+   "django/contrib/sessions/backends/base.py:SessionBase.decode"
+  ],
+  "files": [
+   "django/contrib/sessions/backends/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13401": {
+  "added_entities": [],
+  "base_commit": "453967477e3ddae704cd739eac2449c0e13d464c",
+  "entities": [
+   "django/db/models/fields/__init__.py:Field.__eq__",
+   "django/db/models/fields/__init__.py:Field.__hash__",
+   "django/db/models/fields/__init__.py:Field.__lt__"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:Field.__eq__",
+   "django/db/models/fields/__init__.py:Field.__hash__",
+   "django/db/models/fields/__init__.py:Field.__lt__"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13447": {
+  "added_entities": [],
+  "base_commit": "0456d3e42795481a186db05719300691fe2a1029",
+  "entities": [
+   "django/contrib/admin/sites.py:AdminSite._build_app_dict"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/sites.py:AdminSite._build_app_dict"
+  ],
+  "files": [
+   "django/contrib/admin/sites.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13448": {
+  "added_entities": [],
+  "base_commit": "7b9596b974fb0ad1868b10c8c2174e10b72be403",
+  "entities": [
+   "django/db/backends/base/creation.py:BaseDatabaseCreation.create_test_db"
+  ],
+  "entities_innermost": [
+   "django/db/backends/base/creation.py:BaseDatabaseCreation.create_test_db"
+  ],
+  "files": [
+   "django/db/backends/base/creation.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13551": {
+  "added_entities": [],
+  "base_commit": "7f9e4524d6b23424cf44fbe1bf1f4e70f6bb066e",
+  "entities": [
+   "django/contrib/auth/tokens.py:PasswordResetTokenGenerator._make_hash_value"
+  ],
+  "entities_innermost": [
+   "django/contrib/auth/tokens.py:PasswordResetTokenGenerator._make_hash_value"
+  ],
+  "files": [
+   "django/contrib/auth/tokens.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13590": {
+  "added_entities": [],
+  "base_commit": "755dbf39fcdc491fe9b588358303e259c7750be4",
+  "entities": [
+   "django/db/models/sql/query.py:Query.resolve_lookup_value"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query.resolve_lookup_value"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13658": {
+  "added_entities": [],
+  "base_commit": "0773837e15bb632afffb6848a58c59a791008fa1",
+  "entities": [
+   "django/core/management/__init__.py:ManagementUtility.execute"
+  ],
+  "entities_innermost": [
+   "django/core/management/__init__.py:ManagementUtility.execute"
+  ],
+  "files": [
+   "django/core/management/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13660": {
+  "added_entities": [],
+  "base_commit": "50c3ac6fa9b7c8a94a6d1dc87edf775e3bc4d575",
+  "entities": [
+   "django/core/management/commands/shell.py:Command.handle"
+  ],
+  "entities_innermost": [
+   "django/core/management/commands/shell.py:Command.handle"
+  ],
+  "files": [
+   "django/core/management/commands/shell.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13710": {
+  "added_entities": [],
+  "base_commit": "1bd6a7a0acc11e249fca11c017505ad39f15ebf6",
+  "entities": [
+   "django/contrib/admin/options.py:InlineModelAdmin.__init__"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/options.py:InlineModelAdmin.__init__"
+  ],
+  "files": [
+   "django/contrib/admin/options.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13757": {
+  "added_entities": [],
+  "base_commit": "3f140dde51c0fe6c350acb7727bbe489a99f0632",
+  "entities": [
+   "django/db/models/fields/json.py:KeyTransformIsNull.as_oracle",
+   "django/db/models/fields/json.py:KeyTransformIsNull.as_sqlite"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/json.py:KeyTransformIsNull.as_oracle",
+   "django/db/models/fields/json.py:KeyTransformIsNull.as_sqlite"
+  ],
+  "files": [
+   "django/db/models/fields/json.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13768": {
+  "added_entities": [],
+  "base_commit": "965d2d95c630939b53eb60d9c169f5dfc77ee0c6",
+  "entities": [
+   "django/dispatch/dispatcher.py:Signal.send_robust"
+  ],
+  "entities_innermost": [
+   "django/dispatch/dispatcher.py:Signal.send_robust"
+  ],
+  "files": [
+   "django/dispatch/dispatcher.py"
+  ],
+  "module_level_files": [
+   "django/dispatch/dispatcher.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13925": {
+  "added_entities": [],
+  "base_commit": "0c42cdf0d2422f4c080e93594d5d15381d6e955e",
+  "entities": [
+   "django/db/models/base.py:Model._check_default_pk"
+  ],
+  "entities_innermost": [
+   "django/db/models/base.py:Model._check_default_pk"
+  ],
+  "files": [
+   "django/db/models/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13933": {
+  "added_entities": [],
+  "base_commit": "42e8cf47c7ee2db238bf91197ea398126c546741",
+  "entities": [
+   "django/forms/models.py:ModelChoiceField.to_python"
+  ],
+  "entities_innermost": [
+   "django/forms/models.py:ModelChoiceField.to_python"
+  ],
+  "files": [
+   "django/forms/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-13964": {
+  "added_entities": [],
+  "base_commit": "f39634ff229887bf7790c069d0c411b38494ca38",
+  "entities": [
+   "django/db/models/base.py:Model._prepare_related_fields_for_save"
+  ],
+  "entities_innermost": [
+   "django/db/models/base.py:Model._prepare_related_fields_for_save"
+  ],
+  "files": [
+   "django/db/models/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14016": {
+  "added_entities": [],
+  "base_commit": "1710cdbe79c90665046034fe1700933d038d90ad",
+  "entities": [
+   "django/db/models/query_utils.py:Q._combine"
+  ],
+  "entities_innermost": [
+   "django/db/models/query_utils.py:Q._combine"
+  ],
+  "files": [
+   "django/db/models/query_utils.py"
+  ],
+  "module_level_files": [
+   "django/db/models/query_utils.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14017": {
+  "added_entities": [],
+  "base_commit": "466920f6d726eee90d5566e0a9948e92b33a122e",
+  "entities": [
+   "django/db/models/query_utils.py:Q._combine"
+  ],
+  "entities_innermost": [
+   "django/db/models/query_utils.py:Q._combine"
+  ],
+  "files": [
+   "django/db/models/query_utils.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14155": {
+  "added_entities": [],
+  "base_commit": "2f13c476abe4ba787b6cb71131818341911f43cc",
+  "entities": [
+   "django/urls/resolvers.py:ResolverMatch.__repr__"
+  ],
+  "entities_innermost": [
+   "django/urls/resolvers.py:ResolverMatch.__repr__"
+  ],
+  "files": [
+   "django/urls/resolvers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14238": {
+  "added_entities": [],
+  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
+  "entities": [
+   "django/db/models/fields/__init__.py:AutoFieldMeta.__subclasscheck__"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:AutoFieldMeta.__subclasscheck__"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14382": {
+  "added_entities": [],
+  "base_commit": "29345aecf6e8d53ccb3577a3762bb0c263f7558d",
+  "entities": [
+   "django/core/management/templates.py:TemplateCommand.handle"
+  ],
+  "entities_innermost": [
+   "django/core/management/templates.py:TemplateCommand.handle"
+  ],
+  "files": [
+   "django/core/management/templates.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14411": {
+  "added_entities": [
+   "django/contrib/auth/forms.py:ReadOnlyPasswordHashWidget.id_for_label"
+  ],
+  "base_commit": "fa4e963ee7e6876581b5432363603571839ba00c",
+  "entities": [
+   "django/contrib/auth/forms.py:ReadOnlyPasswordHashWidget"
+  ],
+  "entities_innermost": [
+   "django/contrib/auth/forms.py:ReadOnlyPasswordHashWidget"
+  ],
+  "files": [
+   "django/contrib/auth/forms.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14534": {
+  "added_entities": [],
+  "base_commit": "910ecd1b8df7678f45c3d507dde6bcb1faafa243",
+  "entities": [
+   "django/forms/boundfield.py:BoundWidget.id_for_label"
+  ],
+  "entities_innermost": [
+   "django/forms/boundfield.py:BoundWidget.id_for_label"
+  ],
+  "files": [
+   "django/forms/boundfield.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14580": {
+  "added_entities": [],
+  "base_commit": "36fa071d6ebd18a61c4d7f1b5c9d17106134bd44",
+  "entities": [
+   "django/db/migrations/serializer.py:TypeSerializer.serialize"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/serializer.py:TypeSerializer.serialize"
+  ],
+  "files": [
+   "django/db/migrations/serializer.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14608": {
+  "added_entities": [],
+  "base_commit": "7f33c1e22dbc34a7afae7967783725b10f1f13b1",
+  "entities": [
+   "django/forms/formsets.py:BaseFormSet.full_clean"
+  ],
+  "entities_innermost": [
+   "django/forms/formsets.py:BaseFormSet.full_clean"
+  ],
+  "files": [
+   "django/forms/formsets.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14667": {
+  "added_entities": [],
+  "base_commit": "6a970a8b4600eb91be25f38caed0a52269d6303d",
+  "entities": [
+   "django/db/models/sql/query.py:Query.add_deferred_loading"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query.add_deferred_loading"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14672": {
+  "added_entities": [],
+  "base_commit": "00ea883ef56fb5e092cbe4a6f7ff2e7470886ac4",
+  "entities": [
+   "django/db/models/fields/reverse_related.py:ManyToManyRel.identity"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/reverse_related.py:ManyToManyRel.identity"
+  ],
+  "files": [
+   "django/db/models/fields/reverse_related.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14730": {
+  "added_entities": [],
+  "base_commit": "4fe3774c729f3fd5105b3001fe69a70bdca95ac3",
+  "entities": [
+   "django/db/models/fields/related.py:ManyToManyField._check_ignored_options"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/related.py:ManyToManyField._check_ignored_options"
+  ],
+  "files": [
+   "django/db/models/fields/related.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14752": {
+  "added_entities": [
+   "django/contrib/admin/views/autocomplete.py:AutocompleteJsonView.serialize_result"
+  ],
+  "base_commit": "b64db05b9cedd96905d637a2d824cbbf428e40e7",
+  "entities": [
+   "django/contrib/admin/views/autocomplete.py:AutocompleteJsonView",
+   "django/contrib/admin/views/autocomplete.py:AutocompleteJsonView.get"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/views/autocomplete.py:AutocompleteJsonView",
+   "django/contrib/admin/views/autocomplete.py:AutocompleteJsonView.get"
+  ],
+  "files": [
+   "django/contrib/admin/views/autocomplete.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14787": {
+  "added_entities": [],
+  "base_commit": "004b4620f6f4ad87261e149898940f2dcd5757ef",
+  "entities": [
+   "django/utils/decorators.py:_multi_decorate"
+  ],
+  "entities_innermost": [
+   "django/utils/decorators.py:_multi_decorate._wrapper"
+  ],
+  "files": [
+   "django/utils/decorators.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14855": {
+  "added_entities": [],
+  "base_commit": "475cffd1d64c690cdad16ede4d5e81985738ceb4",
+  "entities": [
+   "django/contrib/admin/helpers.py:AdminReadonlyField.get_admin_url"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/helpers.py:AdminReadonlyField.get_admin_url"
+  ],
+  "files": [
+   "django/contrib/admin/helpers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14915": {
+  "added_entities": [
+   "django/forms/models.py:ModelChoiceIteratorValue.__hash__"
+  ],
+  "base_commit": "903aaa35e5ceaa33bfc9b19b7f6da65ce5a91dd4",
+  "entities": [
+   "django/forms/models.py:ModelChoiceIteratorValue"
+  ],
+  "entities_innermost": [
+   "django/forms/models.py:ModelChoiceIteratorValue"
+  ],
+  "files": [
+   "django/forms/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14997": {
+  "added_entities": [],
+  "base_commit": "0d4e575c96d408e0efb4dfd0cbfc864219776950",
+  "entities": [
+   "django/db/backends/ddl_references.py:Expressions.rename_table_references"
+  ],
+  "entities_innermost": [
+   "django/db/backends/ddl_references.py:Expressions.rename_table_references"
+  ],
+  "files": [
+   "django/db/backends/ddl_references.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-14999": {
+  "added_entities": [],
+  "base_commit": "a754b82dac511475b6276039471ccd17cc64aeb8",
+  "entities": [
+   "django/db/migrations/operations/models.py:RenameModel.database_forwards"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/operations/models.py:RenameModel.database_forwards"
+  ],
+  "files": [
+   "django/db/migrations/operations/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15061": {
+  "added_entities": [],
+  "base_commit": "2c01ebb4be5d53cbf6450f356c10e436025d6d07",
+  "entities": [
+   "django/forms/widgets.py:MultiWidget.id_for_label"
+  ],
+  "entities_innermost": [
+   "django/forms/widgets.py:MultiWidget.id_for_label"
+  ],
+  "files": [
+   "django/forms/widgets.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15202": {
+  "added_entities": [],
+  "base_commit": "4fd3044ca0135da903a70dfb66992293f529ecf1",
+  "entities": [
+   "django/core/validators.py:URLValidator.__call__"
+  ],
+  "entities_innermost": [
+   "django/core/validators.py:URLValidator.__call__"
+  ],
+  "files": [
+   "django/core/validators.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15213": {
+  "added_entities": [
+   "django/db/models/fields/__init__.py:BooleanField.select_format"
+  ],
+  "base_commit": "03cadb912c78b769d6bf4a943a2a35fc1d952960",
+  "entities": [
+   "django/db/models/fields/__init__.py:BooleanField"
+  ],
+  "entities_innermost": [
+   "django/db/models/fields/__init__.py:BooleanField"
+  ],
+  "files": [
+   "django/db/models/fields/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15252": {
+  "added_entities": [],
+  "base_commit": "361bb8f786f112ee275be136795c0b1ecefff928",
+  "entities": [
+   "django/db/migrations/executor.py:MigrationExecutor.migrate"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/executor.py:MigrationExecutor.migrate"
+  ],
+  "files": [
+   "django/db/migrations/executor.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15320": {
+  "added_entities": [],
+  "base_commit": "b55ebe32417e0884b6b8b3e1bc0379033aa221af",
+  "entities": [
+   "django/db/models/expressions.py:Subquery.__init__"
+  ],
+  "entities_innermost": [
+   "django/db/models/expressions.py:Subquery.__init__"
+  ],
+  "files": [
+   "django/db/models/expressions.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15347": {
+  "added_entities": [],
+  "base_commit": "7c4f3965098baad2396e24501e09237425a7bd6f",
+  "entities": [
+   "django/contrib/messages/storage/cookie.py:MessageEncoder.default"
+  ],
+  "entities_innermost": [
+   "django/contrib/messages/storage/cookie.py:MessageEncoder.default"
+  ],
+  "files": [
+   "django/contrib/messages/storage/cookie.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15388": {
+  "added_entities": [],
+  "base_commit": "c5cd8783825b5f6384417dac5f3889b4210b7d08",
+  "entities": [
+   "django/template/autoreload.py:template_changed"
+  ],
+  "entities_innermost": [
+   "django/template/autoreload.py:template_changed"
+  ],
+  "files": [
+   "django/template/autoreload.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15400": {
+  "added_entities": [
+   "django/utils/functional.py:SimpleLazyObject.__radd__"
+  ],
+  "base_commit": "4c76ffc2d6c77c850b4bef8d9acc197d11c47937",
+  "entities": [
+   "django/utils/functional.py:SimpleLazyObject"
+  ],
+  "entities_innermost": [
+   "django/utils/functional.py:SimpleLazyObject"
+  ],
+  "files": [
+   "django/utils/functional.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15498": {
+  "added_entities": [],
+  "base_commit": "d90e34c61b27fba2527834806639eebbcfab9631",
+  "entities": [
+   "django/views/static.py:was_modified_since"
+  ],
+  "entities_innermost": [
+   "django/views/static.py:was_modified_since"
+  ],
+  "files": [
+   "django/views/static.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15695": {
+  "added_entities": [],
+  "base_commit": "647480166bfe7532e8c471fef0146e3a17e6c0c9",
+  "entities": [
+   "django/db/migrations/operations/models.py:RenameIndex.database_forwards"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/operations/models.py:RenameIndex.database_forwards"
+  ],
+  "files": [
+   "django/db/migrations/operations/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15738": {
+  "added_entities": [],
+  "base_commit": "6f73eb9d90cfec684529aab48d517e3d6449ba8c",
+  "entities": [
+   "django/db/migrations/autodetector.py:MigrationAutodetector._generate_added_field"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/autodetector.py:MigrationAutodetector._generate_added_field"
+  ],
+  "files": [
+   "django/db/migrations/autodetector.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15781": {
+  "added_entities": [],
+  "base_commit": "8d160f154f0240a423e83ffe0690e472f837373c",
+  "entities": [
+   "django/core/management/base.py:BaseCommand.create_parser"
+  ],
+  "entities_innermost": [
+   "django/core/management/base.py:BaseCommand.create_parser"
+  ],
+  "files": [
+   "django/core/management/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15789": {
+  "added_entities": [
+   "django/utils/html.py:json_script"
+  ],
+  "base_commit": "d4d5427571b4bf3a21c902276c2a00215c2a37cc",
+  "entities": [
+   "django/utils/html.py:json_script"
+  ],
+  "entities_innermost": [
+   "django/utils/html.py:json_script"
+  ],
+  "files": [
+   "django/utils/html.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15790": {
+  "added_entities": [],
+  "base_commit": "c627226d05dd52aef59447dcfb29cec2c2b11b8a",
+  "entities": [
+   "django/core/checks/templates.py:check_for_template_tags_with_the_same_name"
+  ],
+  "entities_innermost": [
+   "django/core/checks/templates.py:check_for_template_tags_with_the_same_name"
+  ],
+  "files": [
+   "django/core/checks/templates.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15814": {
+  "added_entities": [],
+  "base_commit": "5eb6a2b33d70b9889e1cafa12594ad6f80773d3a",
+  "entities": [
+   "django/db/models/sql/query.py:Query.deferred_to_data"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query.deferred_to_data"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15819": {
+  "added_entities": [],
+  "base_commit": "877c800f255ccaa7abde1fb944de45d1616f5cc9",
+  "entities": [
+   "django/core/management/commands/inspectdb.py:Command.handle_inspection"
+  ],
+  "entities_innermost": [
+   "django/core/management/commands/inspectdb.py:Command.handle_inspection"
+  ],
+  "files": [
+   "django/core/management/commands/inspectdb.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15851": {
+  "added_entities": [],
+  "base_commit": "b4817d20b9e55df30be0b1b2ca8c8bb6d61aab07",
+  "entities": [
+   "django/db/backends/postgresql/client.py:DatabaseClient.settings_to_cmd_args_env"
+  ],
+  "entities_innermost": [
+   "django/db/backends/postgresql/client.py:DatabaseClient.settings_to_cmd_args_env"
+  ],
+  "files": [
+   "django/db/backends/postgresql/client.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15902": {
+  "added_entities": [],
+  "base_commit": "44c24bf02835323d5418512ebe8e76166739ebf8",
+  "entities": [
+   "django/forms/formsets.py:ManagementForm"
+  ],
+  "entities_innermost": [
+   "django/forms/formsets.py:ManagementForm"
+  ],
+  "files": [
+   "django/forms/formsets.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-15996": {
+  "added_entities": [],
+  "base_commit": "b30c0081d4d8a31ab7dc7f72a4c7099af606ef29",
+  "entities": [
+   "django/db/migrations/serializer.py:EnumSerializer.serialize"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/serializer.py:EnumSerializer.serialize"
+  ],
+  "files": [
+   "django/db/migrations/serializer.py"
+  ],
+  "module_level_files": [
+   "django/db/migrations/serializer.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16041": {
+  "added_entities": [],
+  "base_commit": "6df9398cce063874ae4d59db126d4adacb0fa8d3",
+  "entities": [
+   "django/forms/formsets.py:BaseFormSet.empty_form"
+  ],
+  "entities_innermost": [
+   "django/forms/formsets.py:BaseFormSet.empty_form"
+  ],
+  "files": [
+   "django/forms/formsets.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16046": {
+  "added_entities": [],
+  "base_commit": "ec13e801b820614ff374cb0046092caab8d67249",
+  "entities": [
+   "django/utils/numberformat.py:format"
+  ],
+  "entities_innermost": [
+   "django/utils/numberformat.py:format"
+  ],
+  "files": [
+   "django/utils/numberformat.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16139": {
+  "added_entities": [],
+  "base_commit": "d559cb02da30f74debbb1fc3a46de0df134d2d80",
+  "entities": [
+   "django/contrib/auth/forms.py:UserChangeForm.__init__"
+  ],
+  "entities_innermost": [
+   "django/contrib/auth/forms.py:UserChangeForm.__init__"
+  ],
+  "files": [
+   "django/contrib/auth/forms.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16229": {
+  "added_entities": [],
+  "base_commit": "04b15022e8d1f49af69d8a1e6cd678f31f1280ff",
+  "entities": [
+   "django/forms/boundfield.py:BoundField.as_widget"
+  ],
+  "entities_innermost": [
+   "django/forms/boundfield.py:BoundField.as_widget"
+  ],
+  "files": [
+   "django/forms/boundfield.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16255": {
+  "added_entities": [],
+  "base_commit": "444b6da7cc229a58a2c476a52e45233001dc7073",
+  "entities": [
+   "django/contrib/sitemaps/__init__.py:Sitemap.get_latest_lastmod"
+  ],
+  "entities_innermost": [
+   "django/contrib/sitemaps/__init__.py:Sitemap.get_latest_lastmod"
+  ],
+  "files": [
+   "django/contrib/sitemaps/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16379": {
+  "added_entities": [],
+  "base_commit": "1d0fa848e084cad62d0bb6bde3b51e4862558e57",
+  "entities": [
+   "django/core/cache/backends/filebased.py:FileBasedCache.has_key"
+  ],
+  "entities_innermost": [
+   "django/core/cache/backends/filebased.py:FileBasedCache.has_key"
+  ],
+  "files": [
+   "django/core/cache/backends/filebased.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16400": {
+  "added_entities": [],
+  "base_commit": "0bd2c0c9015b53c41394a1c0989afbfd94dc2830",
+  "entities": [
+   "django/contrib/auth/management/__init__.py:create_permissions"
+  ],
+  "entities_innermost": [
+   "django/contrib/auth/management/__init__.py:create_permissions"
+  ],
+  "files": [
+   "django/contrib/auth/management/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16408": {
+  "added_entities": [],
+  "base_commit": "ef85b6bf0bc5a8b194f0724cf5bbedbcee402b96",
+  "entities": [
+   "django/db/models/sql/compiler.py:SQLCompiler.get_related_selections"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/compiler.py:SQLCompiler.get_related_selections"
+  ],
+  "files": [
+   "django/db/models/sql/compiler.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16527": {
+  "added_entities": [],
+  "base_commit": "bd366ca2aeffa869b7dbc0b0aa01caea75e6dc31",
+  "entities": [
+   "django/contrib/admin/templatetags/admin_modify.py:submit_row"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/templatetags/admin_modify.py:submit_row"
+  ],
+  "files": [
+   "django/contrib/admin/templatetags/admin_modify.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16595": {
+  "added_entities": [],
+  "base_commit": "f9fe062de5fc0896d6bbbf3f260b5c44473b3c77",
+  "entities": [
+   "django/db/migrations/operations/fields.py:AlterField.reduce"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/operations/fields.py:AlterField.reduce"
+  ],
+  "files": [
+   "django/db/migrations/operations/fields.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16816": {
+  "added_entities": [],
+  "base_commit": "191f6a9a4586b5e5f79f4f42f190e7ad4bbacc84",
+  "entities": [
+   "django/contrib/admin/checks.py:ModelAdminChecks._check_list_display_item"
+  ],
+  "entities_innermost": [
+   "django/contrib/admin/checks.py:ModelAdminChecks._check_list_display_item"
+  ],
+  "files": [
+   "django/contrib/admin/checks.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16820": {
+  "added_entities": [],
+  "base_commit": "c61219a7ae051d2baab53f041e00592011fc550c",
+  "entities": [
+   "django/db/migrations/operations/models.py:CreateModel.reduce"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/operations/models.py:CreateModel.reduce"
+  ],
+  "files": [
+   "django/db/migrations/operations/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16873": {
+  "added_entities": [],
+  "base_commit": "fce90950bef348803fa7cc3e6bc65f4bce429b82",
+  "entities": [
+   "django/template/defaultfilters.py:join"
+  ],
+  "entities_innermost": [
+   "django/template/defaultfilters.py:join"
+  ],
+  "files": [
+   "django/template/defaultfilters.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-16910": {
+  "added_entities": [],
+  "base_commit": "4142739af1cda53581af4169dbe16d6cd5e26948",
+  "entities": [
+   "django/db/models/sql/query.py:Query._get_only_select_mask"
+  ],
+  "entities_innermost": [
+   "django/db/models/sql/query.py:Query._get_only_select_mask"
+  ],
+  "files": [
+   "django/db/models/sql/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-17051": {
+  "added_entities": [],
+  "base_commit": "b7a17b0ea0a2061bae752a3a2292007d41825814",
+  "entities": [
+   "django/db/models/query.py:QuerySet._batched_insert"
+  ],
+  "entities_innermost": [
+   "django/db/models/query.py:QuerySet._batched_insert"
+  ],
+  "files": [
+   "django/db/models/query.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "django__django-17087": {
+  "added_entities": [],
+  "base_commit": "4a72da71001f154ea60906a2f74898d32b7322a7",
+  "entities": [
+   "django/db/migrations/serializer.py:FunctionTypeSerializer.serialize"
+  ],
+  "entities_innermost": [
+   "django/db/migrations/serializer.py:FunctionTypeSerializer.serialize"
+  ],
+  "files": [
+   "django/db/migrations/serializer.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "django/django",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-18869": {
+  "added_entities": [
+   "lib/matplotlib/__init__.py:__getattr__",
+   "lib/matplotlib/__init__.py:_get_version",
+   "lib/matplotlib/__init__.py:_parse_to_version_info"
+  ],
+  "base_commit": "b7d05919865fc0c37a0164cf467d5d5513bd0ede",
+  "entities": [
+   "lib/matplotlib/__init__.py:__getattr__"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/__init__.py:__getattr__"
+  ],
+  "files": [
+   "lib/matplotlib/__init__.py"
+  ],
+  "module_level_files": [
+   "lib/matplotlib/__init__.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-22711": {
+  "added_entities": [],
+  "base_commit": "f670fe78795b18eb1118707721852209cd77ad51",
+  "entities": [
+   "lib/matplotlib/widgets.py:RangeSlider._update",
+   "lib/matplotlib/widgets.py:RangeSlider._update_val_from_pos",
+   "lib/matplotlib/widgets.py:RangeSlider.set_val"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/widgets.py:RangeSlider._update",
+   "lib/matplotlib/widgets.py:RangeSlider._update_val_from_pos",
+   "lib/matplotlib/widgets.py:RangeSlider.set_val"
+  ],
+  "files": [
+   "lib/matplotlib/widgets.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-22835": {
+  "added_entities": [],
+  "base_commit": "c33557d120eefe3148ebfcf2e758ff2357966000",
+  "entities": [
+   "lib/matplotlib/artist.py:Artist.format_cursor_data"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/artist.py:Artist.format_cursor_data"
+  ],
+  "files": [
+   "lib/matplotlib/artist.py"
+  ],
+  "module_level_files": [
+   "lib/matplotlib/artist.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23299": {
+  "added_entities": [],
+  "base_commit": "3eadeacc06c9f2ddcdac6ae39819faa9fbee9e39",
+  "entities": [
+   "lib/matplotlib/__init__.py:rc_context"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/__init__.py:rc_context"
+  ],
+  "files": [
+   "lib/matplotlib/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23314": {
+  "added_entities": [],
+  "base_commit": "97fc1154992f64cfb2f86321155a7404efeb2d8a",
+  "entities": [
+   "lib/mpl_toolkits/mplot3d/axes3d.py:Axes3D.draw"
+  ],
+  "entities_innermost": [
+   "lib/mpl_toolkits/mplot3d/axes3d.py:Axes3D.draw"
+  ],
+  "files": [
+   "lib/mpl_toolkits/mplot3d/axes3d.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23476": {
+  "added_entities": [],
+  "base_commit": "33a0599711d26dc2b79f851c6daed4947df7c167",
+  "entities": [
+   "lib/matplotlib/figure.py:Figure.__getstate__"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/figure.py:Figure.__getstate__"
+  ],
+  "files": [
+   "lib/matplotlib/figure.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23562": {
+  "added_entities": [],
+  "base_commit": "29a86636a9c45ab5ac4d80ac76eaee497f460dce",
+  "entities": [
+   "lib/mpl_toolkits/mplot3d/art3d.py:Poly3DCollection.get_edgecolor",
+   "lib/mpl_toolkits/mplot3d/art3d.py:Poly3DCollection.get_facecolor"
+  ],
+  "entities_innermost": [
+   "lib/mpl_toolkits/mplot3d/art3d.py:Poly3DCollection.get_edgecolor",
+   "lib/mpl_toolkits/mplot3d/art3d.py:Poly3DCollection.get_facecolor"
+  ],
+  "files": [
+   "lib/mpl_toolkits/mplot3d/art3d.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23563": {
+  "added_entities": [],
+  "base_commit": "149a0398b391cfc4eddb5e659f50b3c66f32ea65",
+  "entities": [
+   "lib/mpl_toolkits/mplot3d/art3d.py:Line3D.set_3d_properties"
+  ],
+  "entities_innermost": [
+   "lib/mpl_toolkits/mplot3d/art3d.py:Line3D.set_3d_properties"
+  ],
+  "files": [
+   "lib/mpl_toolkits/mplot3d/art3d.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23913": {
+  "added_entities": [],
+  "base_commit": "5c4595267ccd3daf78f5fd05693b7ecbcd575c1e",
+  "entities": [
+   "lib/matplotlib/legend.py:Legend.__init__"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/legend.py:Legend.__init__"
+  ],
+  "files": [
+   "lib/matplotlib/legend.py"
+  ],
+  "module_level_files": [
+   "lib/matplotlib/legend.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23964": {
+  "added_entities": [],
+  "base_commit": "269c0b94b4fcf8b1135011c1556eac29dc09de15",
+  "entities": [
+   "lib/matplotlib/backends/backend_ps.py:RendererPS.draw_text"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/backends/backend_ps.py:RendererPS.draw_text"
+  ],
+  "files": [
+   "lib/matplotlib/backends/backend_ps.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-23987": {
+  "added_entities": [],
+  "base_commit": "e98d8d085e8f53ec0467422b326f7738a2dd695e",
+  "entities": [
+   "lib/matplotlib/figure.py:Figure.__init__"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/figure.py:Figure.__init__"
+  ],
+  "files": [
+   "lib/matplotlib/figure.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-24149": {
+  "added_entities": [],
+  "base_commit": "af39f1edffcd828f05cfdd04f2e59506bb4a27bc",
+  "entities": [
+   "lib/matplotlib/axes/_axes.py:Axes._convert_dx"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/axes/_axes.py:Axes._convert_dx"
+  ],
+  "files": [
+   "lib/matplotlib/axes/_axes.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-24265": {
+  "added_entities": [
+   "lib/matplotlib/style/core.py:_StyleLibrary"
+  ],
+  "base_commit": "e148998d9bed9d1b53a91587ad48f9bb43c7737f",
+  "entities": [
+   "lib/matplotlib/style/core.py:reload_library",
+   "lib/matplotlib/style/core.py:use"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/style/core.py:reload_library",
+   "lib/matplotlib/style/core.py:use.fix_style"
+  ],
+  "files": [
+   "lib/matplotlib/style/core.py"
+  ],
+  "module_level_files": [
+   "lib/matplotlib/style/core.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-24334": {
+  "added_entities": [],
+  "base_commit": "332937997d03e0c173be6d9fc1841e9186e857df",
+  "entities": [
+   "lib/matplotlib/axis.py:Axis.set_ticks"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/axis.py:Axis.set_ticks"
+  ],
+  "files": [
+   "lib/matplotlib/axis.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-24970": {
+  "added_entities": [],
+  "base_commit": "a3011dfd1aaa2487cce8aa7369475533133ef777",
+  "entities": [
+   "lib/matplotlib/colors.py:Colormap.__call__"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/colors.py:Colormap.__call__"
+  ],
+  "files": [
+   "lib/matplotlib/colors.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-25079": {
+  "added_entities": [],
+  "base_commit": "66f7956984cbfc3647e867c6e5fde889a89c64ef",
+  "entities": [
+   "lib/matplotlib/colors.py:Normalize.autoscale"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/colors.py:Normalize.autoscale"
+  ],
+  "files": [
+   "lib/matplotlib/colors.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-25311": {
+  "added_entities": [],
+  "base_commit": "430fb1db88843300fb4baae3edc499bbfe073b0c",
+  "entities": [
+   "lib/matplotlib/offsetbox.py:DraggableBase",
+   "lib/matplotlib/offsetbox.py:DraggableBase.__init__"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/offsetbox.py:DraggableBase",
+   "lib/matplotlib/offsetbox.py:DraggableBase.__init__"
+  ],
+  "files": [
+   "lib/matplotlib/offsetbox.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-25332": {
+  "added_entities": [
+   "lib/matplotlib/cbook.py:Grouper.__getstate__",
+   "lib/matplotlib/cbook.py:Grouper.__setstate__"
+  ],
+  "base_commit": "66ba515e671638971bd11a34cff12c107a437e0b",
+  "entities": [
+   "lib/matplotlib/cbook.py:Grouper"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/cbook.py:Grouper"
+  ],
+  "files": [
+   "lib/matplotlib/cbook.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-25433": {
+  "added_entities": [],
+  "base_commit": "7eafdd8af3c523c1c77b027d378fb337dd489f18",
+  "entities": [
+   "lib/matplotlib/figure.py:FigureBase.delaxes"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/figure.py:FigureBase.delaxes"
+  ],
+  "files": [
+   "lib/matplotlib/figure.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-25442": {
+  "added_entities": [],
+  "base_commit": "73394f2b11321e03a5df199ec0196f27a728b0b0",
+  "entities": [
+   "lib/matplotlib/offsetbox.py:DraggableBase",
+   "lib/matplotlib/offsetbox.py:DraggableBase.__init__",
+   "lib/matplotlib/offsetbox.py:DraggableBase.disconnect",
+   "lib/matplotlib/offsetbox.py:DraggableBase.on_pick",
+   "lib/matplotlib/offsetbox.py:DraggableBase.on_release"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/offsetbox.py:DraggableBase",
+   "lib/matplotlib/offsetbox.py:DraggableBase.__init__",
+   "lib/matplotlib/offsetbox.py:DraggableBase.disconnect",
+   "lib/matplotlib/offsetbox.py:DraggableBase.on_pick",
+   "lib/matplotlib/offsetbox.py:DraggableBase.on_release"
+  ],
+  "files": [
+   "lib/matplotlib/offsetbox.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 5,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-25498": {
+  "added_entities": [],
+  "base_commit": "78bf53caacbb5ce0dc7aa73f07a74c99f1ed919b",
+  "entities": [
+   "lib/matplotlib/colorbar.py:Colorbar.__init__",
+   "lib/matplotlib/colorbar.py:Colorbar._process_values"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/colorbar.py:Colorbar.__init__",
+   "lib/matplotlib/colorbar.py:Colorbar._process_values"
+  ],
+  "files": [
+   "lib/matplotlib/colorbar.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-26011": {
+  "added_entities": [],
+  "base_commit": "00afcc0c6d4d2e4390338127f05b8f4fdb4e7087",
+  "entities": [
+   "lib/matplotlib/axis.py:Axis._set_lim"
+  ],
+  "entities_innermost": [
+   "lib/matplotlib/axis.py:Axis._set_lim"
+  ],
+  "files": [
+   "lib/matplotlib/axis.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "matplotlib__matplotlib-26020": {
+  "added_entities": [],
+  "base_commit": "f6a781f77f5ddf1204c60ca7c544809407d4a807",
+  "entities": [
+   "lib/mpl_toolkits/axes_grid1/axes_grid.py:_tick_only"
+  ],
+  "entities_innermost": [
+   "lib/mpl_toolkits/axes_grid1/axes_grid.py:_tick_only"
+  ],
+  "files": [
+   "lib/mpl_toolkits/axes_grid1/axes_grid.py"
+  ],
+  "module_level_files": [
+   "lib/mpl_toolkits/axes_grid1/axes_grid.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "matplotlib/matplotlib",
+  "unparsed_files": []
+ },
+ "mwaskom__seaborn-2848": {
+  "added_entities": [],
+  "base_commit": "94621cef29f80282436d73e8d2c0aa76dab81273",
+  "entities": [
+   "seaborn/_oldcore.py:HueMapping._lookup_single"
+  ],
+  "entities_innermost": [
+   "seaborn/_oldcore.py:HueMapping._lookup_single"
+  ],
+  "files": [
+   "seaborn/_oldcore.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "mwaskom/seaborn",
+  "unparsed_files": []
+ },
+ "mwaskom__seaborn-3010": {
+  "added_entities": [],
+  "base_commit": "0f5a013e2cf43562deec3b879458e59a73853813",
+  "entities": [
+   "seaborn/_stats/regression.py:PolyFit.__call__"
+  ],
+  "entities_innermost": [
+   "seaborn/_stats/regression.py:PolyFit.__call__"
+  ],
+  "files": [
+   "seaborn/_stats/regression.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "mwaskom/seaborn",
+  "unparsed_files": []
+ },
+ "mwaskom__seaborn-3190": {
+  "added_entities": [],
+  "base_commit": "4a9e54962a29c12a8b103d75f838e0e795a6974d",
+  "entities": [
+   "seaborn/_core/scales.py:ContinuousBase._setup"
+  ],
+  "entities_innermost": [
+   "seaborn/_core/scales.py:ContinuousBase._setup"
+  ],
+  "files": [
+   "seaborn/_core/scales.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "mwaskom/seaborn",
+  "unparsed_files": []
+ },
+ "mwaskom__seaborn-3407": {
+  "added_entities": [],
+  "base_commit": "515286e02be3e4c0ff2ef4addb34a53c4a676ee4",
+  "entities": [
+   "seaborn/axisgrid.py:PairGrid.map_diag"
+  ],
+  "entities_innermost": [
+   "seaborn/axisgrid.py:PairGrid.map_diag"
+  ],
+  "files": [
+   "seaborn/axisgrid.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "mwaskom/seaborn",
+  "unparsed_files": []
+ },
+ "pallets__flask-4045": {
+  "added_entities": [],
+  "base_commit": "d8c37f43724cd9fb0870f77877b7c4c7e38a19e0",
+  "entities": [
+   "src/flask/blueprints.py:Blueprint.__init__",
+   "src/flask/blueprints.py:Blueprint.add_url_rule"
+  ],
+  "entities_innermost": [
+   "src/flask/blueprints.py:Blueprint.__init__",
+   "src/flask/blueprints.py:Blueprint.add_url_rule"
+  ],
+  "files": [
+   "src/flask/blueprints.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "pallets/flask",
+  "unparsed_files": []
+ },
+ "pallets__flask-4992": {
+  "added_entities": [],
+  "base_commit": "4c288bc97ea371817199908d0d9b12de9dae327e",
+  "entities": [
+   "src/flask/config.py:Config.from_file"
+  ],
+  "entities_innermost": [
+   "src/flask/config.py:Config.from_file"
+  ],
+  "files": [
+   "src/flask/config.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pallets/flask",
+  "unparsed_files": []
+ },
+ "pallets__flask-5063": {
+  "added_entities": [],
+  "base_commit": "182ce3dd15dfa3537391c3efaf9c3ff407d134d4",
+  "entities": [
+   "src/flask/cli.py:routes_command"
+  ],
+  "entities_innermost": [
+   "src/flask/cli.py:routes_command"
+  ],
+  "files": [
+   "src/flask/cli.py"
+  ],
+  "module_level_files": [
+   "src/flask/cli.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pallets/flask",
+  "unparsed_files": []
+ },
+ "psf__requests-1963": {
+  "added_entities": [],
+  "base_commit": "110048f9837f8441ea536804115e80b69f400277",
+  "entities": [
+   "requests/sessions.py:SessionRedirectMixin.resolve_redirects"
+  ],
+  "entities_innermost": [
+   "requests/sessions.py:SessionRedirectMixin.resolve_redirects"
+  ],
+  "files": [
+   "requests/sessions.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "psf/requests",
+  "unparsed_files": []
+ },
+ "psf__requests-2148": {
+  "added_entities": [],
+  "base_commit": "fe693c492242ae532211e0c173324f09ca8cf227",
+  "entities": [
+   "requests/models.py:Response.iter_content"
+  ],
+  "entities_innermost": [
+   "requests/models.py:Response.iter_content.generate"
+  ],
+  "files": [
+   "requests/models.py"
+  ],
+  "module_level_files": [
+   "requests/models.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "psf/requests",
+  "unparsed_files": []
+ },
+ "psf__requests-2317": {
+  "added_entities": [],
+  "base_commit": "091991be0da19de9108dbe5e3752917fea3d7fdc",
+  "entities": [
+   "requests/sessions.py:Session.request"
+  ],
+  "entities_innermost": [
+   "requests/sessions.py:Session.request"
+  ],
+  "files": [
+   "requests/sessions.py"
+  ],
+  "module_level_files": [
+   "requests/sessions.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "psf/requests",
+  "unparsed_files": []
+ },
+ "psf__requests-2674": {
+  "added_entities": [],
+  "base_commit": "0be38a0c37c59c4b66ce908731da15b401655113",
+  "entities": [
+   "requests/adapters.py:HTTPAdapter.send"
+  ],
+  "entities_innermost": [
+   "requests/adapters.py:HTTPAdapter.send"
+  ],
+  "files": [
+   "requests/adapters.py"
+  ],
+  "module_level_files": [
+   "requests/adapters.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "psf/requests",
+  "unparsed_files": []
+ },
+ "psf__requests-3362": {
+  "added_entities": [],
+  "base_commit": "36453b95b13079296776d11b09cab2567ea3e703",
+  "entities": [
+   "requests/utils.py:stream_decode_response_unicode"
+  ],
+  "entities_innermost": [
+   "requests/utils.py:stream_decode_response_unicode"
+  ],
+  "files": [
+   "requests/utils.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "psf/requests",
+  "unparsed_files": []
+ },
+ "psf__requests-863": {
+  "added_entities": [],
+  "base_commit": "a0df2cbb10419037d11d04352b3175405ab52941",
+  "entities": [
+   "requests/models.py:Request.register_hook"
+  ],
+  "entities_innermost": [
+   "requests/models.py:Request.register_hook"
+  ],
+  "files": [
+   "requests/models.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "psf/requests",
+  "unparsed_files": []
+ },
+ "pydata__xarray-3364": {
+  "added_entities": [],
+  "base_commit": "863e49066ca4d61c9adfe62aca3bf21b90e1af8c",
+  "entities": [
+   "xarray/core/concat.py:_dataset_concat"
+  ],
+  "entities_innermost": [
+   "xarray/core/concat.py:_dataset_concat"
+  ],
+  "files": [
+   "xarray/core/concat.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pydata/xarray",
+  "unparsed_files": []
+ },
+ "pydata__xarray-4094": {
+  "added_entities": [],
+  "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+  "entities": [
+   "xarray/core/dataarray.py:DataArray.to_unstacked_dataset"
+  ],
+  "entities_innermost": [
+   "xarray/core/dataarray.py:DataArray.to_unstacked_dataset"
+  ],
+  "files": [
+   "xarray/core/dataarray.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pydata/xarray",
+  "unparsed_files": []
+ },
+ "pydata__xarray-4248": {
+  "added_entities": [],
+  "base_commit": "98dc1f4ea18738492e074e9e51ddfed5cd30ab94",
+  "entities": [
+   "xarray/core/formatting.py:inline_variable_array_repr"
+  ],
+  "entities_innermost": [
+   "xarray/core/formatting.py:inline_variable_array_repr"
+  ],
+  "files": [
+   "xarray/core/formatting.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pydata/xarray",
+  "unparsed_files": []
+ },
+ "pydata__xarray-4493": {
+  "added_entities": [],
+  "base_commit": "a5f53e203c52a7605d5db799864046471115d04f",
+  "entities": [
+   "xarray/core/variable.py:as_variable"
+  ],
+  "entities_innermost": [
+   "xarray/core/variable.py:as_variable"
+  ],
+  "files": [
+   "xarray/core/variable.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pydata/xarray",
+  "unparsed_files": []
+ },
+ "pydata__xarray-5131": {
+  "added_entities": [],
+  "base_commit": "e56905889c836c736152b11a7e6117a229715975",
+  "entities": [
+   "xarray/core/groupby.py:GroupBy.__repr__"
+  ],
+  "entities_innermost": [
+   "xarray/core/groupby.py:GroupBy.__repr__"
+  ],
+  "files": [
+   "xarray/core/groupby.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pydata/xarray",
+  "unparsed_files": []
+ },
+ "pylint-dev__pylint-5859": {
+  "added_entities": [],
+  "base_commit": "182cc539b8154c0710fcea7e522267e42eba8899",
+  "entities": [
+   "pylint/checkers/misc.py:EncodingChecker.open"
+  ],
+  "entities_innermost": [
+   "pylint/checkers/misc.py:EncodingChecker.open"
+  ],
+  "files": [
+   "pylint/checkers/misc.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pylint-dev/pylint",
+  "unparsed_files": []
+ },
+ "pylint-dev__pylint-6506": {
+  "added_entities": [],
+  "base_commit": "0a4204fd7555cfedd43f43017c94d24ef48244a5",
+  "entities": [
+   "pylint/config/config_initialization.py:_config_initialization"
+  ],
+  "entities_innermost": [
+   "pylint/config/config_initialization.py:_config_initialization"
+  ],
+  "files": [
+   "pylint/config/config_initialization.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pylint-dev/pylint",
+  "unparsed_files": []
+ },
+ "pylint-dev__pylint-7080": {
+  "added_entities": [],
+  "base_commit": "3c5eca2ded3dd2b59ebaf23eb289453b5d2930f0",
+  "entities": [
+   "pylint/lint/expand_modules.py:_is_ignored_file"
+  ],
+  "entities_innermost": [
+   "pylint/lint/expand_modules.py:_is_ignored_file"
+  ],
+  "files": [
+   "pylint/lint/expand_modules.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pylint-dev/pylint",
+  "unparsed_files": []
+ },
+ "pylint-dev__pylint-7114": {
+  "added_entities": [],
+  "base_commit": "397c1703e8ae6349d33f7b99f45b2ccaf581e666",
+  "entities": [
+   "pylint/lint/expand_modules.py:expand_modules"
+  ],
+  "entities_innermost": [
+   "pylint/lint/expand_modules.py:expand_modules"
+  ],
+  "files": [
+   "pylint/lint/expand_modules.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pylint-dev/pylint",
+  "unparsed_files": []
+ },
+ "pylint-dev__pylint-7228": {
+  "added_entities": [
+   "pylint/config/argument.py:_regex_transformer"
+  ],
+  "base_commit": "d597f252915ddcaaa15ccdfcb35670152cb83587",
+  "entities": [
+   "pylint/config/argument.py:_regexp_csv_transfomer"
+  ],
+  "entities_innermost": [
+   "pylint/config/argument.py:_regexp_csv_transfomer"
+  ],
+  "files": [
+   "pylint/config/argument.py"
+  ],
+  "module_level_files": [
+   "pylint/config/argument.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pylint-dev/pylint",
+  "unparsed_files": []
+ },
+ "pylint-dev__pylint-7993": {
+  "added_entities": [],
+  "base_commit": "e90702074e68e20dc8e5df5013ee3ecf22139c3e",
+  "entities": [
+   "pylint/reporters/text.py:TextReporter.on_set_current_module"
+  ],
+  "entities_innermost": [
+   "pylint/reporters/text.py:TextReporter.on_set_current_module"
+  ],
+  "files": [
+   "pylint/reporters/text.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pylint-dev/pylint",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-11143": {
+  "added_entities": [],
+  "base_commit": "6995257cf470d2143ad1683824962de4071c0eb7",
+  "entities": [
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter.run"
+  ],
+  "entities_innermost": [
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter.run"
+  ],
+  "files": [
+   "src/_pytest/assertion/rewrite.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-11148": {
+  "added_entities": [],
+  "base_commit": "2f7415cfbc4b6ca62f9013f1abd27136f46b9653",
+  "entities": [
+   "src/_pytest/pathlib.py:import_path"
+  ],
+  "entities_innermost": [
+   "src/_pytest/pathlib.py:import_path"
+  ],
+  "files": [
+   "src/_pytest/pathlib.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-5103": {
+  "added_entities": [
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter._visit_all"
+  ],
+  "base_commit": "10ca84ffc56c2dd2d9dc4bd71b7b898e083500cd",
+  "entities": [
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter",
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter.visit_Call_35",
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter.visit_Call_legacy"
+  ],
+  "entities_innermost": [
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter",
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter.visit_Call_35",
+   "src/_pytest/assertion/rewrite.py:AssertionRewriter.visit_Call_legacy"
+  ],
+  "files": [
+   "src/_pytest/assertion/rewrite.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-5221": {
+  "added_entities": [],
+  "base_commit": "4a2fdce62b73944030cff9b3e52862868ca9584d",
+  "entities": [
+   "src/_pytest/python.py:_showfixtures_main"
+  ],
+  "entities_innermost": [
+   "src/_pytest/python.py:_showfixtures_main"
+  ],
+  "files": [
+   "src/_pytest/python.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-5227": {
+  "added_entities": [],
+  "base_commit": "2051e30b9b596e944524ccb787ed20f9f5be93e3",
+  "entities": [],
+  "entities_innermost": [],
+  "files": [
+   "src/_pytest/logging.py"
+  ],
+  "module_level_files": [
+   "src/_pytest/logging.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 0,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-5413": {
+  "added_entities": [],
+  "base_commit": "450d2646233c670654744d3d24330b69895bb9d2",
+  "entities": [
+   "src/_pytest/_code/code.py:ExceptionInfo.__str__"
+  ],
+  "entities_innermost": [
+   "src/_pytest/_code/code.py:ExceptionInfo.__str__"
+  ],
+  "files": [
+   "src/_pytest/_code/code.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-5495": {
+  "added_entities": [],
+  "base_commit": "1aefb24b37c30fba8fd79a744829ca16e252f340",
+  "entities": [
+   "src/_pytest/assertion/util.py:_compare_eq_sequence"
+  ],
+  "entities_innermost": [
+   "src/_pytest/assertion/util.py:_compare_eq_sequence"
+  ],
+  "files": [
+   "src/_pytest/assertion/util.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-5692": {
+  "added_entities": [],
+  "base_commit": "29e336bd9bf87eaef8e2683196ee1975f1ad4088",
+  "entities": [
+   "src/_pytest/junitxml.py:LogXML.pytest_sessionfinish"
+  ],
+  "entities_innermost": [
+   "src/_pytest/junitxml.py:LogXML.pytest_sessionfinish"
+  ],
+  "files": [
+   "src/_pytest/junitxml.py"
+  ],
+  "module_level_files": [
+   "src/_pytest/junitxml.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-6116": {
+  "added_entities": [],
+  "base_commit": "e670ff76cbad80108bde9bab616b66771b8653cf",
+  "entities": [
+   "src/_pytest/main.py:pytest_addoption"
+  ],
+  "entities_innermost": [
+   "src/_pytest/main.py:pytest_addoption"
+  ],
+  "files": [
+   "src/_pytest/main.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-7168": {
+  "added_entities": [],
+  "base_commit": "4787fd64a4ca0dba5528b5651bddd254102fe9f3",
+  "entities": [
+   "src/_pytest/_io/saferepr.py:_format_repr_exception"
+  ],
+  "entities_innermost": [
+   "src/_pytest/_io/saferepr.py:_format_repr_exception"
+  ],
+  "files": [
+   "src/_pytest/_io/saferepr.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-7220": {
+  "added_entities": [],
+  "base_commit": "56bf819c2f4eaf8b36bd8c42c06bb59d5a3bfc0f",
+  "entities": [
+   "src/_pytest/nodes.py:Node._repr_failure_py"
+  ],
+  "entities_innermost": [
+   "src/_pytest/nodes.py:Node._repr_failure_py"
+  ],
+  "files": [
+   "src/_pytest/nodes.py"
+  ],
+  "module_level_files": [
+   "src/_pytest/nodes.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-7373": {
+  "added_entities": [
+   "src/_pytest/mark/evaluate.py:compiled_eval"
+  ],
+  "base_commit": "7b77fc086aab8b3a8ebc890200371884555eea1e",
+  "entities": [
+   "src/_pytest/mark/evaluate.py:MarkEvaluator._istrue",
+   "src/_pytest/mark/evaluate.py:cached_eval"
+  ],
+  "entities_innermost": [
+   "src/_pytest/mark/evaluate.py:MarkEvaluator._istrue",
+   "src/_pytest/mark/evaluate.py:cached_eval"
+  ],
+  "files": [
+   "src/_pytest/mark/evaluate.py"
+  ],
+  "module_level_files": [
+   "src/_pytest/mark/evaluate.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-7432": {
+  "added_entities": [],
+  "base_commit": "e6e300e729dd33956e5448d8be9a0b1540b4e53a",
+  "entities": [
+   "src/_pytest/skipping.py:pytest_runtest_makereport"
+  ],
+  "entities_innermost": [
+   "src/_pytest/skipping.py:pytest_runtest_makereport"
+  ],
+  "files": [
+   "src/_pytest/skipping.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-7490": {
+  "added_entities": [],
+  "base_commit": "7f7a36478abe7dd1fa993b115d22606aa0e35e88",
+  "entities": [
+   "src/_pytest/skipping.py:pytest_runtest_call",
+   "src/_pytest/skipping.py:pytest_runtest_setup"
+  ],
+  "entities_innermost": [
+   "src/_pytest/skipping.py:pytest_runtest_call",
+   "src/_pytest/skipping.py:pytest_runtest_setup"
+  ],
+  "files": [
+   "src/_pytest/skipping.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-8365": {
+  "added_entities": [],
+  "base_commit": "4964b468c83c06971eb743fbc57cc404f760c573",
+  "entities": [
+   "src/_pytest/tmpdir.py:TempPathFactory.getbasetemp"
+  ],
+  "entities_innermost": [
+   "src/_pytest/tmpdir.py:TempPathFactory.getbasetemp"
+  ],
+  "files": [
+   "src/_pytest/tmpdir.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-8906": {
+  "added_entities": [],
+  "base_commit": "69356d20cfee9a81972dcbf93d8caf9eabe113e8",
+  "entities": [
+   "src/_pytest/python.py:Module._importtestmodule"
+  ],
+  "entities_innermost": [
+   "src/_pytest/python.py:Module._importtestmodule"
+  ],
+  "files": [
+   "src/_pytest/python.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "pytest-dev__pytest-9359": {
+  "added_entities": [],
+  "base_commit": "e2ee3144ed6e241dea8d96215fcdca18b3892551",
+  "entities": [
+   "src/_pytest/_code/source.py:get_statement_startend2"
+  ],
+  "entities_innermost": [
+   "src/_pytest/_code/source.py:get_statement_startend2"
+  ],
+  "files": [
+   "src/_pytest/_code/source.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "pytest-dev/pytest",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-10297": {
+  "added_entities": [],
+  "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+  "entities": [
+   "sklearn/linear_model/ridge.py:RidgeClassifierCV.__init__"
+  ],
+  "entities_innermost": [
+   "sklearn/linear_model/ridge.py:RidgeClassifierCV.__init__"
+  ],
+  "files": [
+   "sklearn/linear_model/ridge.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-10508": {
+  "added_entities": [],
+  "base_commit": "c753b77ac49e72ebc0fe5e3c2369fe628f975017",
+  "entities": [
+   "sklearn/preprocessing/label.py:LabelEncoder.inverse_transform",
+   "sklearn/preprocessing/label.py:LabelEncoder.transform"
+  ],
+  "entities_innermost": [
+   "sklearn/preprocessing/label.py:LabelEncoder.inverse_transform",
+   "sklearn/preprocessing/label.py:LabelEncoder.transform"
+  ],
+  "files": [
+   "sklearn/preprocessing/label.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-10949": {
+  "added_entities": [],
+  "base_commit": "3b5abf76597ce6aff76192869f92647c1b5259e7",
+  "entities": [
+   "sklearn/utils/validation.py:check_array"
+  ],
+  "entities_innermost": [
+   "sklearn/utils/validation.py:check_array"
+  ],
+  "files": [
+   "sklearn/utils/validation.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-11040": {
+  "added_entities": [],
+  "base_commit": "96a02f3934952d486589dddd3f00b40d5a5ab5f2",
+  "entities": [
+   "sklearn/neighbors/base.py:KNeighborsMixin.kneighbors",
+   "sklearn/neighbors/base.py:NeighborsBase._fit"
+  ],
+  "entities_innermost": [
+   "sklearn/neighbors/base.py:KNeighborsMixin.kneighbors",
+   "sklearn/neighbors/base.py:NeighborsBase._fit"
+  ],
+  "files": [
+   "sklearn/neighbors/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-11281": {
+  "added_entities": [
+   "sklearn/mixture/base.py:BaseMixture.fit_predict"
+  ],
+  "base_commit": "4143356c3c51831300789e4fdf795d83716dbab6",
+  "entities": [
+   "sklearn/mixture/base.py:BaseMixture.fit"
+  ],
+  "entities_innermost": [
+   "sklearn/mixture/base.py:BaseMixture.fit"
+  ],
+  "files": [
+   "sklearn/mixture/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-12471": {
+  "added_entities": [],
+  "base_commit": "02dc9ed680e7f53f1b0d410dcdd37341c7958eb1",
+  "entities": [
+   "sklearn/preprocessing/_encoders.py:_BaseEncoder._transform"
+  ],
+  "entities_innermost": [
+   "sklearn/preprocessing/_encoders.py:_BaseEncoder._transform"
+  ],
+  "files": [
+   "sklearn/preprocessing/_encoders.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13142": {
+  "added_entities": [],
+  "base_commit": "1c8668b0a021832386470ddf740d834e02c66f69",
+  "entities": [
+   "sklearn/mixture/base.py:BaseMixture.fit_predict"
+  ],
+  "entities_innermost": [
+   "sklearn/mixture/base.py:BaseMixture.fit_predict"
+  ],
+  "files": [
+   "sklearn/mixture/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13241": {
+  "added_entities": [],
+  "base_commit": "f8b108d0c6f2f82b2dc4e32a6793f9d9ac9cf2f4",
+  "entities": [
+   "sklearn/decomposition/kernel_pca.py:KernelPCA._fit_transform"
+  ],
+  "entities_innermost": [
+   "sklearn/decomposition/kernel_pca.py:KernelPCA._fit_transform"
+  ],
+  "files": [
+   "sklearn/decomposition/kernel_pca.py"
+  ],
+  "module_level_files": [
+   "sklearn/decomposition/kernel_pca.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13439": {
+  "added_entities": [
+   "sklearn/pipeline.py:Pipeline.__len__"
+  ],
+  "base_commit": "a62775e99f2a5ea3d51db7160fad783f6cd8a4c5",
+  "entities": [
+   "sklearn/pipeline.py:Pipeline"
+  ],
+  "entities_innermost": [
+   "sklearn/pipeline.py:Pipeline"
+  ],
+  "files": [
+   "sklearn/pipeline.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13496": {
+  "added_entities": [],
+  "base_commit": "3aefc834dce72e850bff48689bea3c7dff5f3fad",
+  "entities": [
+   "sklearn/ensemble/iforest.py:IsolationForest.__init__"
+  ],
+  "entities_innermost": [
+   "sklearn/ensemble/iforest.py:IsolationForest.__init__"
+  ],
+  "files": [
+   "sklearn/ensemble/iforest.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13497": {
+  "added_entities": [],
+  "base_commit": "26f690961a52946dd2f53bf0fdd4264b2ae5be90",
+  "entities": [
+   "sklearn/feature_selection/mutual_info_.py:_estimate_mi"
+  ],
+  "entities_innermost": [
+   "sklearn/feature_selection/mutual_info_.py:_estimate_mi"
+  ],
+  "files": [
+   "sklearn/feature_selection/mutual_info_.py"
+  ],
+  "module_level_files": [
+   "sklearn/feature_selection/mutual_info_.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13584": {
+  "added_entities": [],
+  "base_commit": "0e3c1879b06d839171b7d0a607d71bbb19a966a9",
+  "entities": [
+   "sklearn/utils/_pprint.py:_changed_params"
+  ],
+  "entities_innermost": [
+   "sklearn/utils/_pprint.py:_changed_params"
+  ],
+  "files": [
+   "sklearn/utils/_pprint.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-13779": {
+  "added_entities": [],
+  "base_commit": "b34751b7ed02b2cfcc36037fb729d4360480a299",
+  "entities": [
+   "sklearn/ensemble/voting.py:_BaseVoting.fit"
+  ],
+  "entities_innermost": [
+   "sklearn/ensemble/voting.py:_BaseVoting.fit"
+  ],
+  "files": [
+   "sklearn/ensemble/voting.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-14087": {
+  "added_entities": [],
+  "base_commit": "a5743ed36fbd3fbc8e351bdab16561fbfca7dfa1",
+  "entities": [
+   "sklearn/linear_model/logistic.py:LogisticRegressionCV.fit"
+  ],
+  "entities_innermost": [
+   "sklearn/linear_model/logistic.py:LogisticRegressionCV.fit"
+  ],
+  "files": [
+   "sklearn/linear_model/logistic.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-14092": {
+  "added_entities": [],
+  "base_commit": "df7dd8391148a873d157328a4f0328528a0c4ed9",
+  "entities": [
+   "sklearn/neighbors/nca.py:NeighborhoodComponentsAnalysis._validate_params"
+  ],
+  "entities_innermost": [
+   "sklearn/neighbors/nca.py:NeighborhoodComponentsAnalysis._validate_params"
+  ],
+  "files": [
+   "sklearn/neighbors/nca.py"
+  ],
+  "module_level_files": [
+   "sklearn/neighbors/nca.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-14894": {
+  "added_entities": [],
+  "base_commit": "fdbaa58acbead5a254f2e6d597dc1ab3b947f4c6",
+  "entities": [
+   "sklearn/svm/base.py:BaseLibSVM._sparse_fit"
+  ],
+  "entities_innermost": [
+   "sklearn/svm/base.py:BaseLibSVM._sparse_fit"
+  ],
+  "files": [
+   "sklearn/svm/base.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-14983": {
+  "added_entities": [
+   "sklearn/model_selection/_split.py:_RepeatedSplits.__repr__"
+  ],
+  "base_commit": "06632c0d185128a53c57ccc73b25b6408e90bb89",
+  "entities": [
+   "sklearn/model_selection/_split.py:_RepeatedSplits",
+   "sklearn/model_selection/_split.py:_build_repr"
+  ],
+  "entities_innermost": [
+   "sklearn/model_selection/_split.py:_RepeatedSplits",
+   "sklearn/model_selection/_split.py:_build_repr"
+  ],
+  "files": [
+   "sklearn/model_selection/_split.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-15512": {
+  "added_entities": [],
+  "base_commit": "b8a4da8baa1137f173e7035f104067c7d2ffde22",
+  "entities": [
+   "sklearn/cluster/_affinity_propagation.py:AffinityPropagation.predict",
+   "sklearn/cluster/_affinity_propagation.py:affinity_propagation"
+  ],
+  "entities_innermost": [
+   "sklearn/cluster/_affinity_propagation.py:AffinityPropagation.predict",
+   "sklearn/cluster/_affinity_propagation.py:affinity_propagation"
+  ],
+  "files": [
+   "sklearn/cluster/_affinity_propagation.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-15535": {
+  "added_entities": [],
+  "base_commit": "70b0ddea992c01df1a41588fa9e2d130fb6b13f8",
+  "entities": [
+   "sklearn/metrics/cluster/_supervised.py:check_clusterings"
+  ],
+  "entities_innermost": [
+   "sklearn/metrics/cluster/_supervised.py:check_clusterings"
+  ],
+  "files": [
+   "sklearn/metrics/cluster/_supervised.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-25500": {
+  "added_entities": [
+   "sklearn/isotonic.py:IsotonicRegression._transform",
+   "sklearn/isotonic.py:IsotonicRegression.transform"
+  ],
+  "base_commit": "4db04923a754b6a2defa1b172f55d492b85d165e",
+  "entities": [
+   "sklearn/isotonic.py:IsotonicRegression",
+   "sklearn/isotonic.py:IsotonicRegression.predict",
+   "sklearn/isotonic.py:IsotonicRegression.transform"
+  ],
+  "entities_innermost": [
+   "sklearn/isotonic.py:IsotonicRegression",
+   "sklearn/isotonic.py:IsotonicRegression.predict",
+   "sklearn/isotonic.py:IsotonicRegression.transform"
+  ],
+  "files": [
+   "sklearn/isotonic.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-25570": {
+  "added_entities": [],
+  "base_commit": "cd25abee0ad0ac95225d4a9be8948eff69f49690",
+  "entities": [
+   "sklearn/compose/_column_transformer.py:ColumnTransformer._hstack"
+  ],
+  "entities_innermost": [
+   "sklearn/compose/_column_transformer.py:ColumnTransformer._hstack"
+  ],
+  "files": [
+   "sklearn/compose/_column_transformer.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-25638": {
+  "added_entities": [],
+  "base_commit": "6adb209acd63825affc884abcd85381f148fb1b0",
+  "entities": [
+   "sklearn/utils/multiclass.py:is_multilabel",
+   "sklearn/utils/multiclass.py:type_of_target"
+  ],
+  "entities_innermost": [
+   "sklearn/utils/multiclass.py:is_multilabel",
+   "sklearn/utils/multiclass.py:type_of_target"
+  ],
+  "files": [
+   "sklearn/utils/multiclass.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "scikit-learn__scikit-learn-25747": {
+  "added_entities": [],
+  "base_commit": "2c867b8f822eb7a684f0d5c4359e4426e1c9cfe0",
+  "entities": [
+   "sklearn/utils/_set_output.py:_wrap_in_pandas_container"
+  ],
+  "entities_innermost": [
+   "sklearn/utils/_set_output.py:_wrap_in_pandas_container"
+  ],
+  "files": [
+   "sklearn/utils/_set_output.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "scikit-learn/scikit-learn",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-10325": {
+  "added_entities": [
+   "sphinx/ext/autodoc/__init__.py:inherited_members_option"
+  ],
+  "base_commit": "7bdc11e87c7d86dcc2a087eccb7a7c129a473415",
+  "entities": [
+   "sphinx/ext/autodoc/__init__.py:Documenter.filter_members",
+   "sphinx/ext/autodoc/__init__.py:inherited_members_option"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autodoc/__init__.py:Documenter.filter_members.is_filtered_inherited_member",
+   "sphinx/ext/autodoc/__init__.py:inherited_members_option"
+  ],
+  "files": [
+   "sphinx/ext/autodoc/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-10451": {
+  "added_entities": [],
+  "base_commit": "195e911f1dab04b8ddeacbe04b7d214aaf81bb0b",
+  "entities": [
+   "sphinx/ext/autodoc/typehints.py:augment_descriptions_with_types",
+   "sphinx/ext/autodoc/typehints.py:modify_field_list"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autodoc/typehints.py:augment_descriptions_with_types",
+   "sphinx/ext/autodoc/typehints.py:modify_field_list"
+  ],
+  "files": [
+   "sphinx/ext/autodoc/typehints.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-11445": {
+  "added_entities": [],
+  "base_commit": "71db08c05197545944949d5aa76cd340e7143627",
+  "entities": [
+   "sphinx/util/rst.py:prepend_prolog"
+  ],
+  "entities_innermost": [
+   "sphinx/util/rst.py:prepend_prolog"
+  ],
+  "files": [
+   "sphinx/util/rst.py"
+  ],
+  "module_level_files": [
+   "sphinx/util/rst.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-7686": {
+  "added_entities": [
+   "sphinx/ext/autosummary/generate.py:AutosummaryRenderer.__init__",
+   "sphinx/ext/autosummary/generate.py:AutosummaryRenderer.get_object_type",
+   "sphinx/ext/autosummary/generate.py:AutosummaryRenderer.is_skipped",
+   "sphinx/ext/autosummary/generate.py:AutosummaryRenderer.scan",
+   "sphinx/ext/autosummary/generate.py:ModuleScanner"
+  ],
+  "base_commit": "752d3285d250bbaf673cff25e83f03f247502021",
+  "entities": [
+   "sphinx/ext/autosummary/generate.py:generate_autosummary_content"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autosummary/generate.py:generate_autosummary_content"
+  ],
+  "files": [
+   "sphinx/ext/autosummary/generate.py"
+  ],
+  "module_level_files": [
+   "sphinx/ext/autosummary/generate.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-7738": {
+  "added_entities": [],
+  "base_commit": "c087d717f6ed183dd422359bf91210dc59689d63",
+  "entities": [
+   "sphinx/ext/napoleon/docstring.py:GoogleDocstring._escape_args_and_kwargs"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/napoleon/docstring.py:GoogleDocstring._escape_args_and_kwargs"
+  ],
+  "files": [
+   "sphinx/ext/napoleon/docstring.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-7975": {
+  "added_entities": [],
+  "base_commit": "4ec6cbe341fd84468c448e20082c778043bbea4b",
+  "entities": [
+   "sphinx/environment/adapters/indexentries.py:IndexEntries.create_index"
+  ],
+  "entities_innermost": [
+   "sphinx/environment/adapters/indexentries.py:IndexEntries.create_index.keyfunc"
+  ],
+  "files": [
+   "sphinx/environment/adapters/indexentries.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8273": {
+  "added_entities": [],
+  "base_commit": "88b81a06eb635a1596617f8971fa97a84c069e93",
+  "entities": [
+   "sphinx/builders/manpage.py:ManualPageBuilder.write",
+   "sphinx/builders/manpage.py:setup"
+  ],
+  "entities_innermost": [
+   "sphinx/builders/manpage.py:ManualPageBuilder.write",
+   "sphinx/builders/manpage.py:setup"
+  ],
+  "files": [
+   "sphinx/builders/manpage.py"
+  ],
+  "module_level_files": [
+   "sphinx/builders/manpage.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8282": {
+  "added_entities": [],
+  "base_commit": "2c2335bbb8af99fa132e1573bbf45dc91584d5a2",
+  "entities": [
+   "sphinx/ext/autodoc/__init__.py:ClassDocumenter.format_signature",
+   "sphinx/ext/autodoc/__init__.py:FunctionDocumenter.format_signature",
+   "sphinx/ext/autodoc/__init__.py:MethodDocumenter.format_signature"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autodoc/__init__.py:ClassDocumenter.format_signature",
+   "sphinx/ext/autodoc/__init__.py:FunctionDocumenter.format_signature",
+   "sphinx/ext/autodoc/__init__.py:MethodDocumenter.format_signature"
+  ],
+  "files": [
+   "sphinx/ext/autodoc/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8435": {
+  "added_entities": [],
+  "base_commit": "5d8d6275a54f2c5fb72b82383b5712c22d337634",
+  "entities": [
+   "sphinx/ext/autodoc/__init__.py:AttributeDocumenter.add_directive_header",
+   "sphinx/ext/autodoc/__init__.py:DataDocumenter.add_directive_header"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autodoc/__init__.py:AttributeDocumenter.add_directive_header",
+   "sphinx/ext/autodoc/__init__.py:DataDocumenter.add_directive_header"
+  ],
+  "files": [
+   "sphinx/ext/autodoc/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8474": {
+  "added_entities": [],
+  "base_commit": "3ea1ec84cc610f7a9f4f6b354e264565254923ff",
+  "entities": [
+   "sphinx/domains/std.py:StandardDomain._resolve_numref_xref"
+  ],
+  "entities_innermost": [
+   "sphinx/domains/std.py:StandardDomain._resolve_numref_xref"
+  ],
+  "files": [
+   "sphinx/domains/std.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8506": {
+  "added_entities": [],
+  "base_commit": "e4bd3bd3ddd42c6642ff779a4f7381f219655c2c",
+  "entities": [
+   "sphinx/domains/std.py:Cmdoption.handle_signature"
+  ],
+  "entities_innermost": [
+   "sphinx/domains/std.py:Cmdoption.handle_signature"
+  ],
+  "files": [
+   "sphinx/domains/std.py"
+  ],
+  "module_level_files": [
+   "sphinx/domains/std.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8595": {
+  "added_entities": [],
+  "base_commit": "b19bce971e82f2497d67fdacdeca8db08ae0ba56",
+  "entities": [
+   "sphinx/ext/autodoc/__init__.py:ModuleDocumenter.get_object_members"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autodoc/__init__.py:ModuleDocumenter.get_object_members"
+  ],
+  "files": [
+   "sphinx/ext/autodoc/__init__.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8627": {
+  "added_entities": [],
+  "base_commit": "332d80ba8433aea41c3709fa52737ede4405072b",
+  "entities": [
+   "sphinx/util/typing.py:restify",
+   "sphinx/util/typing.py:stringify"
+  ],
+  "entities_innermost": [
+   "sphinx/util/typing.py:restify",
+   "sphinx/util/typing.py:stringify"
+  ],
+  "files": [
+   "sphinx/util/typing.py"
+  ],
+  "module_level_files": [
+   "sphinx/util/typing.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8713": {
+  "added_entities": [],
+  "base_commit": "3ed7590ed411bd93b26098faab4f23619cdb2267",
+  "entities": [
+   "sphinx/ext/napoleon/docstring.py:GoogleDocstring._parse_other_parameters_section"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/napoleon/docstring.py:GoogleDocstring._parse_other_parameters_section"
+  ],
+  "files": [
+   "sphinx/ext/napoleon/docstring.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8721": {
+  "added_entities": [],
+  "base_commit": "82ef497a8c88f0f6e50d84520e7276bfbf65025d",
+  "entities": [
+   "sphinx/ext/viewcode.py:collect_pages"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/viewcode.py:collect_pages"
+  ],
+  "files": [
+   "sphinx/ext/viewcode.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sphinx-doc__sphinx-8801": {
+  "added_entities": [],
+  "base_commit": "7ca279e33aebb60168d35e6be4ed059f4a68f2c1",
+  "entities": [
+   "sphinx/ext/autodoc/importer.py:get_class_members"
+  ],
+  "entities_innermost": [
+   "sphinx/ext/autodoc/importer.py:get_class_members"
+  ],
+  "files": [
+   "sphinx/ext/autodoc/importer.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sphinx-doc/sphinx",
+  "unparsed_files": []
+ },
+ "sympy__sympy-11400": {
+  "added_entities": [
+   "sympy/printing/ccode.py:CCodePrinter._print_Relational",
+   "sympy/printing/ccode.py:CCodePrinter._print_sinc"
+  ],
+  "base_commit": "8dcb12a6cf500e8738d6729ab954a261758f49ca",
+  "entities": [
+   "sympy/printing/ccode.py:CCodePrinter"
+  ],
+  "entities_innermost": [
+   "sympy/printing/ccode.py:CCodePrinter"
+  ],
+  "files": [
+   "sympy/printing/ccode.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-11870": {
+  "added_entities": [
+   "sympy/functions/elementary/trigonometric.py:sin._eval_rewrite_as_sinc"
+  ],
+  "base_commit": "5c2e1f96a7ff562d4a778f4ca9ffc9c81557197e",
+  "entities": [
+   "sympy/functions/elementary/trigonometric.py:sin",
+   "sympy/functions/elementary/trigonometric.py:sinc._eval_rewrite_as_sin"
+  ],
+  "entities_innermost": [
+   "sympy/functions/elementary/trigonometric.py:sin",
+   "sympy/functions/elementary/trigonometric.py:sinc._eval_rewrite_as_sin"
+  ],
+  "files": [
+   "sympy/functions/elementary/trigonometric.py"
+  ],
+  "module_level_files": [
+   "sympy/functions/elementary/trigonometric.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-11897": {
+  "added_entities": [],
+  "base_commit": "e2918c1205c47345eb73c9be68b14c0f15fdeb17",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter._needs_mul_brackets"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter._needs_mul_brackets"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-12171": {
+  "added_entities": [
+   "sympy/printing/mathematica.py:MCodePrinter._print_Derivative"
+  ],
+  "base_commit": "ca6ef27272be31c9dc3753ede9232c39df9a75d8",
+  "entities": [
+   "sympy/printing/mathematica.py:MCodePrinter"
+  ],
+  "entities_innermost": [
+   "sympy/printing/mathematica.py:MCodePrinter"
+  ],
+  "files": [
+   "sympy/printing/mathematica.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-12236": {
+  "added_entities": [],
+  "base_commit": "d60497958f6dea7f5e25bc41e9107a6a63694d01",
+  "entities": [
+   "sympy/polys/domains/polynomialring.py:PolynomialRing.from_FractionField"
+  ],
+  "entities_innermost": [
+   "sympy/polys/domains/polynomialring.py:PolynomialRing.from_FractionField"
+  ],
+  "files": [
+   "sympy/polys/domains/polynomialring.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-12419": {
+  "added_entities": [],
+  "base_commit": "479939f8c65c8c2908bbedc959549a257a7c0b0b",
+  "entities": [
+   "sympy/matrices/expressions/matexpr.py:Identity._entry",
+   "sympy/matrices/expressions/matexpr.py:MatrixElement._eval_derivative"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/expressions/matexpr.py:Identity._entry",
+   "sympy/matrices/expressions/matexpr.py:MatrixElement._eval_derivative"
+  ],
+  "files": [
+   "sympy/matrices/expressions/matexpr.py"
+  ],
+  "module_level_files": [
+   "sympy/matrices/expressions/matexpr.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-12454": {
+  "added_entities": [],
+  "base_commit": "d3fcdb72bfcbb560eb45264ac1c03f359436edef",
+  "entities": [
+   "sympy/matrices/matrices.py:MatrixProperties._eval_is_upper_hessenberg",
+   "sympy/matrices/matrices.py:MatrixProperties.is_upper"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/matrices.py:MatrixProperties._eval_is_upper_hessenberg",
+   "sympy/matrices/matrices.py:MatrixProperties.is_upper"
+  ],
+  "files": [
+   "sympy/matrices/matrices.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-12481": {
+  "added_entities": [],
+  "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+  "entities": [
+   "sympy/combinatorics/permutations.py:Permutation.__new__"
+  ],
+  "entities_innermost": [
+   "sympy/combinatorics/permutations.py:Permutation.__new__"
+  ],
+  "files": [
+   "sympy/combinatorics/permutations.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13031": {
+  "added_entities": [],
+  "base_commit": "2dfa7457f20ee187fbb09b5b6a1631da4458388c",
+  "entities": [
+   "sympy/matrices/sparse.py:MutableSparseMatrix.col_join",
+   "sympy/matrices/sparse.py:MutableSparseMatrix.row_join"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/sparse.py:MutableSparseMatrix.col_join",
+   "sympy/matrices/sparse.py:MutableSparseMatrix.row_join"
+  ],
+  "files": [
+   "sympy/matrices/sparse.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13043": {
+  "added_entities": [],
+  "base_commit": "a3389a25ec84d36f5cf04a4f2562d820f131db64",
+  "entities": [
+   "sympy/integrals/intpoly.py:decompose"
+  ],
+  "entities_innermost": [
+   "sympy/integrals/intpoly.py:decompose"
+  ],
+  "files": [
+   "sympy/integrals/intpoly.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13146": {
+  "added_entities": [],
+  "base_commit": "b678d8103e48fdb1af335dbf0080b3d5366f2d17",
+  "entities": [
+   "sympy/core/operations.py:AssocOp._eval_evalf"
+  ],
+  "entities_innermost": [
+   "sympy/core/operations.py:AssocOp._eval_evalf"
+  ],
+  "files": [
+   "sympy/core/operations.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13177": {
+  "added_entities": [],
+  "base_commit": "662cfb818e865f580e18b59efbb3540c34232beb",
+  "entities": [
+   "sympy/core/mod.py:Mod.eval"
+  ],
+  "entities_innermost": [
+   "sympy/core/mod.py:Mod.eval.doit"
+  ],
+  "files": [
+   "sympy/core/mod.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13437": {
+  "added_entities": [],
+  "base_commit": "674afc619d7f5c519b6a5393a8b0532a131e57e0",
+  "entities": [
+   "sympy/functions/combinatorial/numbers.py:bell.eval"
+  ],
+  "entities_innermost": [
+   "sympy/functions/combinatorial/numbers.py:bell.eval"
+  ],
+  "files": [
+   "sympy/functions/combinatorial/numbers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13471": {
+  "added_entities": [],
+  "base_commit": "3546ac7ed78e1780c1a76929864bb33330055740",
+  "entities": [
+   "sympy/core/numbers.py:Float.__new__"
+  ],
+  "entities_innermost": [
+   "sympy/core/numbers.py:Float.__new__"
+  ],
+  "files": [
+   "sympy/core/numbers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13480": {
+  "added_entities": [],
+  "base_commit": "f57fe3f4b3f2cab225749e1b3b38ae1bf80b62f0",
+  "entities": [
+   "sympy/functions/elementary/hyperbolic.py:coth.eval"
+  ],
+  "entities_innermost": [
+   "sympy/functions/elementary/hyperbolic.py:coth.eval"
+  ],
+  "files": [
+   "sympy/functions/elementary/hyperbolic.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13647": {
+  "added_entities": [],
+  "base_commit": "67e3c956083d0128a621f65ee86a7dacd4f9f19f",
+  "entities": [
+   "sympy/matrices/common.py:MatrixShaping._eval_col_insert"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/common.py:MatrixShaping._eval_col_insert.entry"
+  ],
+  "files": [
+   "sympy/matrices/common.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13773": {
+  "added_entities": [],
+  "base_commit": "7121bdf1facdd90d05b6994b4c2e5b2865a4638a",
+  "entities": [
+   "sympy/matrices/common.py:MatrixArithmetic.__matmul__",
+   "sympy/matrices/common.py:MatrixArithmetic.__rmatmul__"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/common.py:MatrixArithmetic.__matmul__",
+   "sympy/matrices/common.py:MatrixArithmetic.__rmatmul__"
+  ],
+  "files": [
+   "sympy/matrices/common.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13895": {
+  "added_entities": [],
+  "base_commit": "4da0b64558e9551a11a99bccc63557ba34f50c58",
+  "entities": [
+   "sympy/core/numbers.py:Integer._eval_power"
+  ],
+  "entities_innermost": [
+   "sympy/core/numbers.py:Integer._eval_power"
+  ],
+  "files": [
+   "sympy/core/numbers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13915": {
+  "added_entities": [],
+  "base_commit": "5c1644ff85e15752f9f8721bc142bfbf975e7805",
+  "entities": [
+   "sympy/core/mul.py:Mul.flatten"
+  ],
+  "entities_innermost": [
+   "sympy/core/mul.py:Mul.flatten"
+  ],
+  "files": [
+   "sympy/core/mul.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-13971": {
+  "added_entities": [],
+  "base_commit": "84c125972ad535b2dfb245f8d311d347b45e5b8a",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_SeqFormula"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter._print_SeqFormula"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-14024": {
+  "added_entities": [],
+  "base_commit": "b17abcb09cbcee80a90f6750e0f9b53f0247656c",
+  "entities": [
+   "sympy/core/numbers.py:Integer._eval_power",
+   "sympy/core/numbers.py:Rational._eval_power"
+  ],
+  "entities_innermost": [
+   "sympy/core/numbers.py:Integer._eval_power",
+   "sympy/core/numbers.py:Rational._eval_power"
+  ],
+  "files": [
+   "sympy/core/numbers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-14308": {
+  "added_entities": [],
+  "base_commit": "fb536869fb7aa28b2695ad7a3b70949926b291c4",
+  "entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_BasisDependent"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_BasisDependent"
+  ],
+  "files": [
+   "sympy/printing/pretty/pretty.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-14317": {
+  "added_entities": [],
+  "base_commit": "fb536869fb7aa28b2695ad7a3b70949926b291c4",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_Poly"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter._print_Poly"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-14396": {
+  "added_entities": [],
+  "base_commit": "f35ad6411f86a15dd78db39c29d1e5291f66f9b5",
+  "entities": [
+   "sympy/polys/polyoptions.py:Domain",
+   "sympy/polys/polyoptions.py:Domain.preprocess"
+  ],
+  "entities_innermost": [
+   "sympy/polys/polyoptions.py:Domain",
+   "sympy/polys/polyoptions.py:Domain.preprocess"
+  ],
+  "files": [
+   "sympy/polys/polyoptions.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-14774": {
+  "added_entities": [],
+  "base_commit": "8fc63c2d71752389a44367b8ef4aba8a91af6a45",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_Function"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter._print_Function"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-14817": {
+  "added_entities": [],
+  "base_commit": "0dbdc0ea83d339936da175f8c3a97d0d6bafb9f8",
+  "entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_MatAdd"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_MatAdd"
+  ],
+  "files": [
+   "sympy/printing/pretty/pretty.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-15011": {
+  "added_entities": [],
+  "base_commit": "b7c5ba2bf3ffd5cf453b25af7c8ddd9a639800cb",
+  "entities": [
+   "sympy/utilities/lambdify.py:_EvaluatorPrinter._preprocess"
+  ],
+  "entities_innermost": [
+   "sympy/utilities/lambdify.py:_EvaluatorPrinter._preprocess"
+  ],
+  "files": [
+   "sympy/utilities/lambdify.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-15308": {
+  "added_entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_Basic",
+   "sympy/printing/latex.py:LatexPrinter._print_Trace"
+  ],
+  "base_commit": "fb59d703e6863ed803c98177b59197b5513332e9",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-15345": {
+  "added_entities": [],
+  "base_commit": "9ef28fba5b4d6d0168237c9c005a550e6dc27d81",
+  "entities": [
+   "sympy/printing/mathematica.py:MCodePrinter"
+  ],
+  "entities_innermost": [
+   "sympy/printing/mathematica.py:MCodePrinter"
+  ],
+  "files": [
+   "sympy/printing/mathematica.py"
+  ],
+  "module_level_files": [
+   "sympy/printing/mathematica.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-15346": {
+  "added_entities": [],
+  "base_commit": "9ef28fba5b4d6d0168237c9c005a550e6dc27d81",
+  "entities": [
+   "sympy/simplify/trigsimp.py:_futrig"
+  ],
+  "entities_innermost": [
+   "sympy/simplify/trigsimp.py:_futrig"
+  ],
+  "files": [
+   "sympy/simplify/trigsimp.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-15609": {
+  "added_entities": [],
+  "base_commit": "15f56f3b0006d2ed2c29bde3c43e91618012c849",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_MatrixElement"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter._print_MatrixElement"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-15678": {
+  "added_entities": [],
+  "base_commit": "31c68eef3ffef39e2e792b0ec92cd92b7010eb2a",
+  "entities": [
+   "sympy/geometry/util.py:idiff"
+  ],
+  "entities_innermost": [
+   "sympy/geometry/util.py:idiff"
+  ],
+  "files": [
+   "sympy/geometry/util.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-16106": {
+  "added_entities": [
+   "sympy/printing/mathml.py:MathMLPresentationPrinter._print_Indexed",
+   "sympy/printing/mathml.py:MathMLPresentationPrinter._print_IndexedBase",
+   "sympy/printing/mathml.py:MathMLPresentationPrinter._print_tuple"
+  ],
+  "base_commit": "0e987498b00167fdd4a08a41c852a97cb70ce8f2",
+  "entities": [
+   "sympy/printing/mathml.py:MathMLPresentationPrinter"
+  ],
+  "entities_innermost": [
+   "sympy/printing/mathml.py:MathMLPresentationPrinter"
+  ],
+  "files": [
+   "sympy/printing/mathml.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-16281": {
+  "added_entities": [],
+  "base_commit": "41490b75f3621408e0468b0e7b6dc409601fc6ff",
+  "entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Product"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Product"
+  ],
+  "files": [
+   "sympy/printing/pretty/pretty.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-16503": {
+  "added_entities": [],
+  "base_commit": "a7e6f093c98a3c4783848a19fce646e32b6e0161",
+  "entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Sum"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Sum",
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Sum.asum"
+  ],
+  "files": [
+   "sympy/printing/pretty/pretty.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-16792": {
+  "added_entities": [],
+  "base_commit": "09786a173e7a0a488f46dd6000177c23e5d24eed",
+  "entities": [
+   "sympy/utilities/codegen.py:CodeGen.routine"
+  ],
+  "entities_innermost": [
+   "sympy/utilities/codegen.py:CodeGen.routine"
+  ],
+  "files": [
+   "sympy/utilities/codegen.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-16988": {
+  "added_entities": [],
+  "base_commit": "e727339af6dc22321b00f52d971cda39e4ce89fb",
+  "entities": [
+   "sympy/sets/sets.py:Intersection.__new__"
+  ],
+  "entities_innermost": [
+   "sympy/sets/sets.py:Intersection.__new__"
+  ],
+  "files": [
+   "sympy/sets/sets.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-17022": {
+  "added_entities": [
+   "sympy/printing/pycode.py:NumPyPrinter._print_Identity"
+  ],
+  "base_commit": "f91de695585c1fbc7d4f49ee061f64fcb1c2c4d8",
+  "entities": [
+   "sympy/printing/pycode.py:NumPyPrinter"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pycode.py:NumPyPrinter"
+  ],
+  "files": [
+   "sympy/printing/pycode.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-17139": {
+  "added_entities": [],
+  "base_commit": "1d3327b8e90a186df6972991963a5ae87053259d",
+  "entities": [
+   "sympy/simplify/fu.py:_TR56"
+  ],
+  "entities_innermost": [
+   "sympy/simplify/fu.py:_TR56._f"
+  ],
+  "files": [
+   "sympy/simplify/fu.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-17630": {
+  "added_entities": [],
+  "base_commit": "58e78209c8577b9890e957b624466e5beed7eb08",
+  "entities": [
+   "sympy/matrices/expressions/matexpr.py:get_postprocessor"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/expressions/matexpr.py:get_postprocessor._postprocessor"
+  ],
+  "files": [
+   "sympy/matrices/expressions/matexpr.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-17655": {
+  "added_entities": [
+   "sympy/geometry/point.py:Point.__rmul__"
+  ],
+  "base_commit": "f5e965947af2410ded92cfad987aaf45262ea434",
+  "entities": [
+   "sympy/geometry/point.py:Point"
+  ],
+  "entities_innermost": [
+   "sympy/geometry/point.py:Point"
+  ],
+  "files": [
+   "sympy/geometry/point.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18057": {
+  "added_entities": [],
+  "base_commit": "62000f37b8821573ba00280524ffb4ac4a380875",
+  "entities": [
+   "sympy/core/expr.py:Expr.__eq__"
+  ],
+  "entities_innermost": [
+   "sympy/core/expr.py:Expr.__eq__"
+  ],
+  "files": [
+   "sympy/core/expr.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18087": {
+  "added_entities": [],
+  "base_commit": "9da013ad0ddc3cd96fe505f2e47c63e372040916",
+  "entities": [
+   "sympy/core/exprtools.py:Factors.__init__",
+   "sympy/core/exprtools.py:Factors.as_expr"
+  ],
+  "entities_innermost": [
+   "sympy/core/exprtools.py:Factors.__init__",
+   "sympy/core/exprtools.py:Factors.as_expr"
+  ],
+  "files": [
+   "sympy/core/exprtools.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18189": {
+  "added_entities": [],
+  "base_commit": "1923822ddf8265199dbd9ef9ce09641d3fd042b9",
+  "entities": [
+   "sympy/solvers/diophantine.py:diophantine"
+  ],
+  "entities_innermost": [
+   "sympy/solvers/diophantine.py:diophantine"
+  ],
+  "files": [
+   "sympy/solvers/diophantine.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18199": {
+  "added_entities": [
+   "sympy/ntheory/residue_ntheory.py:_nthroot_mod_composite"
+  ],
+  "base_commit": "ba80d1e493f21431b4bf729b3e0452cd47eb9566",
+  "entities": [
+   "sympy/ntheory/residue_ntheory.py:nthroot_mod"
+  ],
+  "entities_innermost": [
+   "sympy/ntheory/residue_ntheory.py:nthroot_mod"
+  ],
+  "files": [
+   "sympy/ntheory/residue_ntheory.py"
+  ],
+  "module_level_files": [
+   "sympy/ntheory/residue_ntheory.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18532": {
+  "added_entities": [],
+  "base_commit": "74227f900b05009d4eed62e34a166228788a32ca",
+  "entities": [
+   "sympy/core/basic.py:Basic.atoms"
+  ],
+  "entities_innermost": [
+   "sympy/core/basic.py:Basic.atoms"
+  ],
+  "files": [
+   "sympy/core/basic.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18621": {
+  "added_entities": [],
+  "base_commit": "b17ef6effe278d5b861d65896cc53442a6370d8f",
+  "entities": [
+   "sympy/matrices/expressions/blockmatrix.py:BlockDiagMatrix.blocks"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/expressions/blockmatrix.py:BlockDiagMatrix.blocks"
+  ],
+  "files": [
+   "sympy/matrices/expressions/blockmatrix.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18698": {
+  "added_entities": [],
+  "base_commit": "3dff1b98a78f28c953ae2140b69356b8391e399c",
+  "entities": [
+   "sympy/polys/polytools.py:_symbolic_factor_list"
+  ],
+  "entities_innermost": [
+   "sympy/polys/polytools.py:_symbolic_factor_list"
+  ],
+  "files": [
+   "sympy/polys/polytools.py"
+  ],
+  "module_level_files": [
+   "sympy/polys/polytools.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-18835": {
+  "added_entities": [],
+  "base_commit": "516fa83e69caf1e68306cfc912a13f36c434d51c",
+  "entities": [
+   "sympy/utilities/iterables.py:uniq"
+  ],
+  "entities_innermost": [
+   "sympy/utilities/iterables.py:uniq"
+  ],
+  "files": [
+   "sympy/utilities/iterables.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-19007": {
+  "added_entities": [],
+  "base_commit": "f9e030b57623bebdc2efa7f297c1b5ede08fcebf",
+  "entities": [
+   "sympy/matrices/expressions/blockmatrix.py:BlockMatrix._entry"
+  ],
+  "entities_innermost": [
+   "sympy/matrices/expressions/blockmatrix.py:BlockMatrix._entry"
+  ],
+  "files": [
+   "sympy/matrices/expressions/blockmatrix.py"
+  ],
+  "module_level_files": [
+   "sympy/matrices/expressions/blockmatrix.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-19254": {
+  "added_entities": [],
+  "base_commit": "e0ef1da13e2ab2a77866c05246f73c871ca9388c",
+  "entities": [
+   "sympy/polys/factortools.py:dup_zz_mignotte_bound"
+  ],
+  "entities_innermost": [
+   "sympy/polys/factortools.py:dup_zz_mignotte_bound"
+  ],
+  "files": [
+   "sympy/polys/factortools.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-19487": {
+  "added_entities": [
+   "sympy/functions/elementary/complexes.py:sign._eval_rewrite_as_Abs"
+  ],
+  "base_commit": "25fbcce5b1a4c7e3956e6062930f4a44ce95a632",
+  "entities": [
+   "sympy/functions/elementary/complexes.py:sign"
+  ],
+  "entities_innermost": [
+   "sympy/functions/elementary/complexes.py:sign"
+  ],
+  "files": [
+   "sympy/functions/elementary/complexes.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20049": {
+  "added_entities": [],
+  "base_commit": "d57aaf064041fe52c0fa357639b069100f8b28e1",
+  "entities": [
+   "sympy/physics/vector/point.py:Point.vel"
+  ],
+  "entities_innermost": [
+   "sympy/physics/vector/point.py:Point.vel"
+  ],
+  "files": [
+   "sympy/physics/vector/point.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20154": {
+  "added_entities": [],
+  "base_commit": "bdb49c4abfb35554a3c8ce761696ffff3bb837fe",
+  "entities": [
+   "sympy/utilities/iterables.py:partitions"
+  ],
+  "entities_innermost": [
+   "sympy/utilities/iterables.py:partitions"
+  ],
+  "files": [
+   "sympy/utilities/iterables.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20212": {
+  "added_entities": [],
+  "base_commit": "a106f4782a9dbe7f8fd16030f15401d977e03ae9",
+  "entities": [
+   "sympy/core/power.py:Pow.__new__"
+  ],
+  "entities_innermost": [
+   "sympy/core/power.py:Pow.__new__"
+  ],
+  "files": [
+   "sympy/core/power.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20322": {
+  "added_entities": [],
+  "base_commit": "ab864967e71c950a15771bb6c3723636026ba876",
+  "entities": [
+   "sympy/core/mul.py:Mul._eval_is_integer"
+  ],
+  "entities_innermost": [
+   "sympy/core/mul.py:Mul._eval_is_integer"
+  ],
+  "files": [
+   "sympy/core/mul.py"
+  ],
+  "module_level_files": [
+   "sympy/core/mul.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20442": {
+  "added_entities": [],
+  "base_commit": "1abbc0ac3e552cb184317194e5d5c5b9dd8fb640",
+  "entities": [
+   "sympy/physics/units/util.py:_get_conversion_matrix_for_expr"
+  ],
+  "entities_innermost": [
+   "sympy/physics/units/util.py:_get_conversion_matrix_for_expr"
+  ],
+  "files": [
+   "sympy/physics/units/util.py"
+  ],
+  "module_level_files": [
+   "sympy/physics/units/util.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": true,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20590": {
+  "added_entities": [],
+  "base_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+  "entities": [
+   "sympy/core/_print_helpers.py:Printable"
+  ],
+  "entities_innermost": [
+   "sympy/core/_print_helpers.py:Printable"
+  ],
+  "files": [
+   "sympy/core/_print_helpers.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-20639": {
+  "added_entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_nth_root"
+  ],
+  "base_commit": "eb926a1d0c1158bf43f01eaf673dc84416b5ebb1",
+  "entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Pow",
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_nth_root"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_Pow",
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_nth_root"
+  ],
+  "files": [
+   "sympy/printing/pretty/pretty.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21055": {
+  "added_entities": [
+   "sympy/assumptions/refine.py:refine_arg"
+  ],
+  "base_commit": "748ce73479ee2cd5c861431091001cc18943c735",
+  "entities": [],
+  "entities_innermost": [],
+  "files": [
+   "sympy/assumptions/refine.py"
+  ],
+  "module_level_files": [
+   "sympy/assumptions/refine.py"
+  ],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 0,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21171": {
+  "added_entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_SingularityFunction"
+  ],
+  "base_commit": "aa22709cb7df2d7503803d4b2c0baa7aa21440b6",
+  "entities": [
+   "sympy/printing/latex.py:LatexPrinter._print_SingularityFunction"
+  ],
+  "entities_innermost": [
+   "sympy/printing/latex.py:LatexPrinter._print_SingularityFunction"
+  ],
+  "files": [
+   "sympy/printing/latex.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21379": {
+  "added_entities": [],
+  "base_commit": "624217179aaf8d094e6ff75b7493ad1ee47599b0",
+  "entities": [
+   "sympy/core/mod.py:Mod.eval"
+  ],
+  "entities_innermost": [
+   "sympy/core/mod.py:Mod.eval"
+  ],
+  "files": [
+   "sympy/core/mod.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21612": {
+  "added_entities": [],
+  "base_commit": "b4777fdcef467b7132c055f8ac2c9a5059e6a145",
+  "entities": [
+   "sympy/printing/str.py:StrPrinter._print_Mul"
+  ],
+  "entities_innermost": [
+   "sympy/printing/str.py:StrPrinter._print_Mul"
+  ],
+  "files": [
+   "sympy/printing/str.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21614": {
+  "added_entities": [
+   "sympy/core/function.py:Derivative.kind"
+  ],
+  "base_commit": "b4777fdcef467b7132c055f8ac2c9a5059e6a145",
+  "entities": [
+   "sympy/core/function.py:Derivative"
+  ],
+  "entities_innermost": [
+   "sympy/core/function.py:Derivative"
+  ],
+  "files": [
+   "sympy/core/function.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21627": {
+  "added_entities": [],
+  "base_commit": "126f80578140e752ad5135aac77b8ff887eede3e",
+  "entities": [
+   "sympy/functions/elementary/complexes.py:Abs.eval"
+  ],
+  "entities_innermost": [
+   "sympy/functions/elementary/complexes.py:Abs.eval"
+  ],
+  "files": [
+   "sympy/functions/elementary/complexes.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-21847": {
+  "added_entities": [],
+  "base_commit": "d9b18c518d64d0ebe8e35a98c2fb519938b9b151",
+  "entities": [
+   "sympy/polys/monomials.py:itermonomials"
+  ],
+  "entities_innermost": [
+   "sympy/polys/monomials.py:itermonomials"
+  ],
+  "files": [
+   "sympy/polys/monomials.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-22005": {
+  "added_entities": [],
+  "base_commit": "2c83657ff1c62fc2761b639469fdac7f7561a72a",
+  "entities": [
+   "sympy/solvers/polysys.py:solve_generic"
+  ],
+  "entities_innermost": [
+   "sympy/solvers/polysys.py:solve_generic._solve_reduced_system"
+  ],
+  "files": [
+   "sympy/solvers/polysys.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-22714": {
+  "added_entities": [],
+  "base_commit": "3ff4717b6aef6086e78f01cdfa06f64ae23aed7e",
+  "entities": [
+   "sympy/geometry/point.py:Point.__new__"
+  ],
+  "entities_innermost": [
+   "sympy/geometry/point.py:Point.__new__"
+  ],
+  "files": [
+   "sympy/geometry/point.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-22840": {
+  "added_entities": [],
+  "base_commit": "d822fcba181155b85ff2b29fe525adbafb22b448",
+  "entities": [
+   "sympy/simplify/cse_main.py:tree_cse"
+  ],
+  "entities_innermost": [
+   "sympy/simplify/cse_main.py:tree_cse",
+   "sympy/simplify/cse_main.py:tree_cse._find_repeated"
+  ],
+  "files": [
+   "sympy/simplify/cse_main.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-23117": {
+  "added_entities": [],
+  "base_commit": "c5cef2499d6eed024b0db5c792d6ec7c53baa470",
+  "entities": [
+   "sympy/tensor/array/ndim_array.py:NDimArray._check_index_for_getitem",
+   "sympy/tensor/array/ndim_array.py:NDimArray._parse_index",
+   "sympy/tensor/array/ndim_array.py:NDimArray._scan_iterable_shape"
+  ],
+  "entities_innermost": [
+   "sympy/tensor/array/ndim_array.py:NDimArray._check_index_for_getitem",
+   "sympy/tensor/array/ndim_array.py:NDimArray._parse_index",
+   "sympy/tensor/array/ndim_array.py:NDimArray._scan_iterable_shape.f"
+  ],
+  "files": [
+   "sympy/tensor/array/ndim_array.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 3,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-23191": {
+  "added_entities": [],
+  "base_commit": "fa9b4b140ec0eaf75a62c1111131626ef0f6f524",
+  "entities": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_BasisDependent"
+  ],
+  "entities_innermost": [
+   "sympy/printing/pretty/pretty.py:PrettyPrinter._print_BasisDependent"
+  ],
+  "files": [
+   "sympy/printing/pretty/pretty.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-23262": {
+  "added_entities": [],
+  "base_commit": "fdc707f73a65a429935c01532cd3970d3355eab6",
+  "entities": [
+   "sympy/utilities/lambdify.py:_recursive_to_string"
+  ],
+  "entities_innermost": [
+   "sympy/utilities/lambdify.py:_recursive_to_string"
+  ],
+  "files": [
+   "sympy/utilities/lambdify.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-24066": {
+  "added_entities": [],
+  "base_commit": "514579c655bf22e2af14f0743376ae1d7befe345",
+  "entities": [
+   "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+  ],
+  "entities_innermost": [
+   "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+  ],
+  "files": [
+   "sympy/physics/units/unitsystem.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-24102": {
+  "added_entities": [],
+  "base_commit": "58598660a3f6ab3d918781c4988c2e4b2bdd9297",
+  "entities": [
+   "sympy/parsing/mathematica.py:MathematicaParser._from_mathematica_to_tokens"
+  ],
+  "entities_innermost": [
+   "sympy/parsing/mathematica.py:MathematicaParser._from_mathematica_to_tokens"
+  ],
+  "files": [
+   "sympy/parsing/mathematica.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-24152": {
+  "added_entities": [],
+  "base_commit": "b9af885473ad7e34b5b0826cb424dd26d8934670",
+  "entities": [
+   "sympy/physics/quantum/tensorproduct.py:TensorProduct._eval_expand_tensorproduct"
+  ],
+  "entities_innermost": [
+   "sympy/physics/quantum/tensorproduct.py:TensorProduct._eval_expand_tensorproduct"
+  ],
+  "files": [
+   "sympy/physics/quantum/tensorproduct.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-24213": {
+  "added_entities": [],
+  "base_commit": "e8c22f6eac7314be8d92590bfff92ced79ee03e2",
+  "entities": [
+   "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+  ],
+  "entities_innermost": [
+   "sympy/physics/units/unitsystem.py:UnitSystem._collect_factor_and_dimension"
+  ],
+  "files": [
+   "sympy/physics/units/unitsystem.py"
+  ],
+  "module_level_files": [],
+  "multi_file": false,
+  "multi_location": false,
+  "multi_location_incl_module": false,
+  "n_entities": 1,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ },
+ "sympy__sympy-24909": {
+  "added_entities": [],
+  "base_commit": "d3b4158dea271485e3daa11bf82e69b8dab348ce",
+  "entities": [
+   "sympy/physics/units/prefixes.py:Prefix.__mul__",
+   "sympy/physics/units/prefixes.py:Prefix.__truediv__"
+  ],
+  "entities_innermost": [
+   "sympy/physics/units/prefixes.py:Prefix.__mul__",
+   "sympy/physics/units/prefixes.py:Prefix.__truediv__"
+  ],
+  "files": [
+   "sympy/physics/units/prefixes.py"
+  ],
+  "module_level_files": [
+   "sympy/physics/units/prefixes.py"
+  ],
+  "multi_file": false,
+  "multi_location": true,
+  "multi_location_incl_module": true,
+  "n_entities": 2,
+  "new_files": [],
+  "repo": "sympy/sympy",
+  "unparsed_files": []
+ }
+}

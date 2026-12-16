@@ -1,0 +1,452 @@
+{
+ "stats": {
+  "instances": 300,
+  "multi_file": 0,
+  "files_match": 300,
+  "entities_match": 272,
+  "kind_match": 272,
+  "multi_entity": 42,
+  "multi_location_incl_module": 77,
+  "unparsed": 0,
+  "module_only": 3,
+  "nested_def_collapsed": 14,
+  "patches_with_shifted_hunks": 8,
+  "patches_with_unlocated_hunks": 0,
+  "kind_insertion_into_class": 12,
+  "kind_different": 6,
+  "kind_expected_superset": 4,
+  "kind_ours_superset": 2,
+  "kind_added_definition": 4
+ },
+ "disagreements": [
+  {
+   "instance_id": "sympy__sympy-11400",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/printing/ccode.py:CCodePrinter"
+   ],
+   "expected_only": [
+    "sympy/printing/ccode.py:CCodePrinter._print_AugmentedAssignment"
+   ],
+   "expected_spans": {
+    "sympy/printing/ccode.py": [
+     "CCodePrinter._print_AugmentedAssignment"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-11870",
+   "kind": "different",
+   "ours_only": [
+    "sympy/functions/elementary/trigonometric.py:sin",
+    "sympy/functions/elementary/trigonometric.py:sinc._eval_rewrite_as_sin"
+   ],
+   "expected_only": [
+    "sympy/functions/elementary/trigonometric.py:sin._eval_rewrite_as_sqrt",
+    "sympy/functions/elementary/trigonometric.py:sinc.eval"
+   ],
+   "expected_spans": {
+    "sympy/functions/elementary/trigonometric.py": [
+     "imports",
+     "sin._eval_rewrite_as_sqrt",
+     "sinc.eval"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-13437",
+   "kind": "different",
+   "ours_only": [
+    "sympy/functions/combinatorial/numbers.py:bell.eval"
+   ],
+   "expected_only": [
+    "sympy/functions/combinatorial/numbers.py:bell._bell_incomplete_poly"
+   ],
+   "expected_spans": {
+    "sympy/functions/combinatorial/numbers.py": [
+     "bell._bell_incomplete_poly"
+    ]
+   }
+  },
+  {
+   "instance_id": "scikit-learn__scikit-learn-10297",
+   "kind": "expected_superset",
+   "ours_only": [],
+   "expected_only": [
+    "sklearn/linear_model/ridge.py:RidgeCV"
+   ],
+   "expected_spans": {
+    "sklearn/linear_model/ridge.py": [
+     "RidgeCV",
+     "RidgeClassifierCV",
+     "RidgeClassifierCV.__init__"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-14317",
+   "kind": "different",
+   "ours_only": [
+    "sympy/printing/latex.py:LatexPrinter._print_Poly"
+   ],
+   "expected_only": [
+    "sympy/printing/latex.py:LatexPrinter._print_FourierSeries"
+   ],
+   "expected_spans": {
+    "sympy/printing/latex.py": [
+     "LatexPrinter._print_FourierSeries"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-14396",
+   "kind": "ours_superset",
+   "ours_only": [
+    "sympy/polys/polyoptions.py:Domain"
+   ],
+   "expected_only": [],
+   "expected_spans": {
+    "sympy/polys/polyoptions.py": [
+     "Domain",
+     "Domain.preprocess"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-15308",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/printing/latex.py:LatexPrinter"
+   ],
+   "expected_only": [
+    "sympy/printing/latex.py:LatexPrinter._print_Adjoint",
+    "sympy/printing/latex.py:LatexPrinter._print_bool"
+   ],
+   "expected_spans": {
+    "sympy/printing/latex.py": [
+     "LatexPrinter._print_bool",
+     "LatexPrinter._print_Adjoint"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-15345",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/printing/mathematica.py:MCodePrinter"
+   ],
+   "expected_only": [
+    "sympy/printing/mathematica.py:MCodePrinter._print_Integral"
+   ],
+   "expected_spans": {
+    "sympy/printing/mathematica.py": [
+     "imports",
+     "MCodePrinter._print_Integral"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-16106",
+   "kind": "different",
+   "ours_only": [
+    "sympy/printing/mathml.py:MathMLPresentationPrinter"
+   ],
+   "expected_only": [
+    "sympy/printing/mathml.py:mathml"
+   ],
+   "expected_spans": {
+    "sympy/printing/mathml.py": [
+     "mathml"
+    ]
+   }
+  },
+  {
+   "instance_id": "scikit-learn__scikit-learn-13439",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sklearn/pipeline.py:Pipeline"
+   ],
+   "expected_only": [
+    "sklearn/pipeline.py:Pipeline.__getitem__"
+   ],
+   "expected_spans": {
+    "sklearn/pipeline.py": [
+     "Pipeline.__getitem__"
+    ]
+   }
+  },
+  {
+   "instance_id": "pytest-dev__pytest-5103",
+   "kind": "added_definition",
+   "ours_only": [
+    "src/_pytest/assertion/rewrite.py:AssertionRewriter"
+   ],
+   "expected_only": [],
+   "expected_spans": {
+    "src/_pytest/assertion/rewrite.py": [
+     "AssertionRewriter.visit_Call_35",
+     "AssertionRewriter.visit_Call_legacy"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-17022",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/printing/pycode.py:NumPyPrinter"
+   ],
+   "expected_only": [
+    "sympy/printing/pycode.py:NumPyPrinter._print_BlockMatrix"
+   ],
+   "expected_spans": {
+    "sympy/printing/pycode.py": [
+     "NumPyPrinter._print_BlockMatrix"
+    ]
+   }
+  },
+  {
+   "instance_id": "django__django-11564",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "django/conf/__init__.py:LazySettings"
+   ],
+   "expected_only": [
+    "django/conf/__init__.py:LazySettings.configured"
+   ],
+   "expected_spans": {
+    "django/conf/__init__.py": [
+     "imports",
+     "LazySettings.configured",
+     "LazySettings"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-17655",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/geometry/point.py:Point"
+   ],
+   "expected_only": [
+    "sympy/geometry/point.py:Point.__neg__"
+   ],
+   "expected_spans": {
+    "sympy/geometry/point.py": [
+     "Point.__neg__"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-18199",
+   "kind": "expected_superset",
+   "ours_only": [],
+   "expected_only": [
+    "sympy/ntheory/residue_ntheory.py:_nthroot_mod1"
+   ],
+   "expected_spans": {
+    "sympy/ntheory/residue_ntheory.py": [
+     "imports",
+     "_nthroot_mod1",
+     "nthroot_mod"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-19487",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/functions/elementary/complexes.py:sign"
+   ],
+   "expected_only": [
+    "sympy/functions/elementary/complexes.py:sign._eval_simplify"
+   ],
+   "expected_spans": {
+    "sympy/functions/elementary/complexes.py": [
+     "sign._eval_simplify"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-20049",
+   "kind": "different",
+   "ours_only": [
+    "sympy/physics/vector/point.py:Point.vel"
+   ],
+   "expected_only": [
+    "sympy/physics/vector/point.py:Point.v2pt_theory"
+   ],
+   "expected_spans": {
+    "sympy/physics/vector/point.py": [
+     "Point.v2pt_theory"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-21055",
+   "kind": "expected_superset",
+   "ours_only": [],
+   "expected_only": [
+    "sympy/assumptions/refine.py:refine_im"
+   ],
+   "expected_spans": {
+    "sympy/assumptions/refine.py": [
+     "refine_im",
+     "impl"
+    ]
+   }
+  },
+  {
+   "instance_id": "sympy__sympy-21614",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "sympy/core/function.py:Derivative"
+   ],
+   "expected_only": [
+    "sympy/core/function.py:Derivative._eval_subs"
+   ],
+   "expected_spans": {
+    "sympy/core/function.py": [
+     "Derivative._eval_subs"
+    ]
+   }
+  },
+  {
+   "instance_id": "django__django-14752",
+   "kind": "added_definition",
+   "ours_only": [
+    "django/contrib/admin/views/autocomplete.py:AutocompleteJsonView"
+   ],
+   "expected_only": [],
+   "expected_spans": {
+    "django/contrib/admin/views/autocomplete.py": [
+     "AutocompleteJsonView.get"
+    ]
+   }
+  },
+  {
+   "instance_id": "django__django-14915",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "django/forms/models.py:ModelChoiceIteratorValue"
+   ],
+   "expected_only": [
+    "django/forms/models.py:ModelChoiceIteratorValue.__eq__"
+   ],
+   "expected_spans": {
+    "django/forms/models.py": [
+     "ModelChoiceIteratorValue.__eq__"
+    ]
+   }
+  },
+  {
+   "instance_id": "matplotlib__matplotlib-24265",
+   "kind": "expected_superset",
+   "ours_only": [],
+   "expected_only": [
+    "lib/matplotlib/style/core.py:update_nested_dict"
+   ],
+   "expected_spans": {
+    "lib/matplotlib/style/core.py": [
+     "impl:5",
+     "use",
+     "update_nested_dict",
+     "impl:13",
+     "reload_library"
+    ]
+   }
+  },
+  {
+   "instance_id": "matplotlib__matplotlib-24334",
+   "kind": "different",
+   "ours_only": [
+    "lib/matplotlib/axis.py:Axis.set_ticks"
+   ],
+   "expected_only": [
+    "lib/matplotlib/axis.py:Axis._get_tick_boxes_siblings"
+   ],
+   "expected_spans": {
+    "lib/matplotlib/axis.py": [
+     "Axis._get_tick_boxes_siblings"
+    ]
+   }
+  },
+  {
+   "instance_id": "astropy__astropy-14182",
+   "kind": "added_definition",
+   "ours_only": [
+    "astropy/io/ascii/rst.py:RST"
+   ],
+   "expected_only": [],
+   "expected_spans": {
+    "astropy/io/ascii/rst.py": [
+     "SimpleRSTData",
+     "RST",
+     "RST.__init__",
+     "RST.write"
+    ]
+   }
+  },
+  {
+   "instance_id": "scikit-learn__scikit-learn-25500",
+   "kind": "added_definition",
+   "ours_only": [
+    "sklearn/isotonic.py:IsotonicRegression"
+   ],
+   "expected_only": [],
+   "expected_spans": {
+    "sklearn/isotonic.py": [
+     "IsotonicRegression.transform",
+     "IsotonicRegression.predict"
+    ]
+   }
+  },
+  {
+   "instance_id": "matplotlib__matplotlib-25311",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "lib/matplotlib/offsetbox.py:DraggableBase"
+   ],
+   "expected_only": [
+    "lib/matplotlib/offsetbox.py:DraggableBase.on_motion"
+   ],
+   "expected_spans": {
+    "lib/matplotlib/offsetbox.py": [
+     "DraggableBase.__init__",
+     "DraggableBase.on_motion"
+    ]
+   }
+  },
+  {
+   "instance_id": "matplotlib__matplotlib-25332",
+   "kind": "insertion_into_class",
+   "ours_only": [
+    "lib/matplotlib/cbook.py:Grouper"
+   ],
+   "expected_only": [
+    "lib/matplotlib/cbook.py:Grouper.__contains__"
+   ],
+   "expected_spans": {
+    "lib/matplotlib/cbook.py": [
+     "Grouper.__contains__"
+    ]
+   }
+  },
+  {
+   "instance_id": "matplotlib__matplotlib-25442",
+   "kind": "ours_superset",
+   "ours_only": [
+    "lib/matplotlib/offsetbox.py:DraggableBase"
+   ],
+   "expected_only": [],
+   "expected_spans": {
+    "lib/matplotlib/offsetbox.py": [
+     "DraggableBase.__init__",
+     "DraggableBase:3",
+     "DraggableBase.on_pick",
+     "DraggableBase.on_release",
+     "DraggableBase.disconnect"
+    ]
+   }
+  }
+ ]
+}

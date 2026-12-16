@@ -1,0 +1,910 @@
+{
+ "version": "v1",
+ "instance_id": "psf__requests-2317",
+ "status": "ok",
+ "model": "gpt-6.1-sol",
+ "created": "2026-11-04T03:04:41.267833+00:00",
+ "llm_calls": 177,
+ "failed_llm_calls": 0,
+ "prompt_tokens": 187227,
+ "completion_tokens": 36759,
+ "initial_entities": [
+  "builtin_str",
+  "method",
+  "safe_encode_list",
+  "args",
+  "GET"
+ ],
+ "all_chains": [
+  {
+   "chain": [
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/sessions.py:Session",
+    "requests/sessions.py"
+   ],
+   "chain_length": 4,
+   "initial_entity": "builtin_str",
+   "start_entity": {
+    "entity_id": "requests/sessions.py:Session.request",
+    "entity_type": "function",
+    "relevance_reason": "Contains the reported method conversion, where builtin_str(method) turns a bytes HTTP method into a literal such as \"b'GET'\" on Python 3.",
+    "diversity_value": "Session-level request construction and primary fix location."
+   }
+  },
+  {
+   "chain": [
+    "requests/utils.py:to_native_string",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 3,
+   "initial_entity": "builtin_str",
+   "start_entity": {
+    "entity_id": "requests/utils.py:to_native_string",
+    "entity_type": "function",
+    "relevance_reason": "Provides native-string conversion that decodes bytes rather than stringifying their representation, making it relevant to normalizing HTTP methods correctly.",
+    "diversity_value": "Shared string-conversion utility in a different module."
+   }
+  },
+  {
+   "chain": [
+    "requests/compat.py"
+   ],
+   "chain_length": 1,
+   "initial_entity": "builtin_str",
+   "start_entity": {
+    "entity_id": "requests/compat.py",
+    "entity_type": "file",
+    "relevance_reason": "Defines Python-version compatibility aliases, including builtin_str, whose differing behavior for bytes explains the Python 2 versus Python 3 discrepancy.",
+    "diversity_value": "Cross-version compatibility layer."
+   }
+  },
+  {
+   "chain": [
+    "requests/models.py:PreparedRequest.prepare_method",
+    "requests/models.py:PreparedRequest.prepare",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/cookies.py:merge_cookies",
+    "requests/sessions.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "builtin_str",
+   "start_entity": {
+    "entity_id": "requests/models.py:PreparedRequest.prepare_method",
+    "entity_type": "function",
+    "relevance_reason": "Prepares and normalizes the HTTP method before transmission; it should be checked to ensure bytes methods become valid method strings throughout request preparation.",
+    "diversity_value": "Downstream request-preparation layer in a different file."
+   }
+  },
+  {
+   "chain": [
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/sessions.py:Session",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "method",
+   "start_entity": {
+    "entity_id": "requests/sessions.py:Session.request",
+    "entity_type": "function",
+    "relevance_reason": "Contains the reported builtin_str(method) conversion, which turns a bytes method into its literal representation on Python 3 rather than decoding it.",
+    "diversity_value": "Session-level request entry point where the problematic conversion occurs"
+   }
+  },
+  {
+   "chain": [
+    "requests/models.py:PreparedRequest.prepare_method",
+    "requests/models.py:PreparedRequest.prepare",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/cookies.py:merge_cookies",
+    "requests/sessions.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "method",
+   "start_entity": {
+    "entity_id": "requests/models.py:PreparedRequest.prepare_method",
+    "entity_type": "function",
+    "relevance_reason": "Normalizes the HTTP method before transmission. Its uppercasing preserves an incorrectly converted method, making it important for checking end-to-end method handling.",
+    "diversity_value": "Request preparation layer in a different file"
+   }
+  },
+  {
+   "chain": [
+    "requests/utils.py",
+    "requests/utils.py:to_native_string",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 4,
+   "initial_entity": "method",
+   "start_entity": {
+    "entity_id": "requests/utils.py",
+    "entity_type": "file",
+    "relevance_reason": "Contains encoding and string-conversion utilities to inspect for a reusable way to decode byte strings into native strings instead of using builtin_str directly.",
+    "diversity_value": "Shared string-conversion utility layer"
+   }
+  },
+  {
+   "chain": [
+    "requests/compat.py"
+   ],
+   "chain_length": 1,
+   "initial_entity": "method",
+   "start_entity": {
+    "entity_id": "requests/compat.py",
+    "entity_type": "file",
+    "relevance_reason": "Defines Python-version compatibility aliases, including builtin_str, whose differing behavior on Python 2 and Python 3 explains the reported discrepancy.",
+    "diversity_value": "Cross-version compatibility layer in a separate module"
+   }
+  },
+  {
+   "chain": [
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/sessions.py:Session",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "safe_encode_list",
+   "start_entity": {
+    "entity_id": "requests/sessions.py:Session.request",
+    "entity_type": "function",
+    "relevance_reason": "Contains the reported method = builtin_str(method) conversion, where Python 3 turns b'GET' into the literal string \"b'GET'\" instead of decoding it.",
+    "diversity_value": "Session-level entry point and primary location of the reported defect."
+   }
+  },
+  {
+   "chain": [
+    "requests/models.py:PreparedRequest.prepare_method",
+    "requests/models.py:PreparedRequest.prepare",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/cookies.py:merge_cookies",
+    "requests/sessions.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "safe_encode_list",
+   "start_entity": {
+    "entity_id": "requests/models.py:PreparedRequest.prepare_method",
+    "entity_type": "function",
+    "relevance_reason": "Normalizes the HTTP method during request preparation; this downstream step should preserve a correctly decoded method and support consistent handling of byte-valued methods.",
+    "diversity_value": "Request preparation layer in a different file."
+   }
+  },
+  {
+   "chain": [
+    "requests/utils.py",
+    "requests/utils.py:to_native_string",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 4,
+   "initial_entity": "safe_encode_list",
+   "start_entity": {
+    "entity_id": "requests/utils.py",
+    "entity_type": "file",
+    "relevance_reason": "Relevant location for shared string-conversion utilities that can decode bytes into native strings rather than produce their Python representation.",
+    "diversity_value": "Shared utility layer for implementing or reusing consistent conversion behavior."
+   }
+  },
+  {
+   "chain": [
+    "requests/compat.py"
+   ],
+   "chain_length": 1,
+   "initial_entity": "safe_encode_list",
+   "start_entity": {
+    "entity_id": "requests/compat.py",
+    "entity_type": "file",
+    "relevance_reason": "Defines Python-version compatibility aliases, including builtin_str, whose differing behavior for bytes explains why the issue appears on Python 3 but not Python 2.",
+    "diversity_value": "Cross-version compatibility layer in a separate module."
+   }
+  },
+  {
+   "chain": [
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/sessions.py:Session",
+    "requests/sessions.py"
+   ],
+   "chain_length": 4,
+   "initial_entity": "args",
+   "start_entity": {
+    "entity_id": "requests/sessions.py:Session.request",
+    "entity_type": "function",
+    "relevance_reason": "Contains the method = builtin_str(method) conversion responsible for turning a bytes method into the literal string \"b'GET'\" on Python 3.",
+    "diversity_value": "Session layer and primary location of the faulty conversion."
+   }
+  },
+  {
+   "chain": [
+    "requests/utils.py"
+   ],
+   "chain_length": 1,
+   "initial_entity": "args",
+   "start_entity": {
+    "entity_id": "requests/utils.py",
+    "entity_type": "file",
+    "relevance_reason": "Relevant location for shared string-normalization utilities that could decode byte-valued methods instead of converting them to their string representation.",
+    "diversity_value": "Utility layer in a separate file, covering reusable encoding and decoding behavior."
+   }
+  },
+  {
+   "chain": [
+    "requests/compat.py"
+   ],
+   "chain_length": 1,
+   "initial_entity": "args",
+   "start_entity": {
+    "entity_id": "requests/compat.py",
+    "entity_type": "file",
+    "relevance_reason": "Defines Python compatibility aliases such as builtin_str, whose differing Python 2 and Python 3 behavior is central to the issue.",
+    "diversity_value": "Cross-version compatibility layer in a separate module."
+   }
+  },
+  {
+   "chain": [
+    "requests/api.py:request",
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/cookies.py:merge_cookies",
+    "requests/cookies.py:RequestsCookieJar.set_cookie"
+   ],
+   "chain_length": 5,
+   "initial_entity": "args",
+   "start_entity": {
+    "entity_id": "requests/api.py:request",
+    "entity_type": "function",
+    "relevance_reason": "Public request entry point that forwards the supplied method to Session.request, providing the caller-facing path for reproducing and validating byte-method handling.",
+    "diversity_value": "Public API layer in a different file."
+   }
+  },
+  {
+   "chain": [
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/sessions.py:Session",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "GET",
+   "start_entity": {
+    "entity_id": "requests/sessions.py:Session.request",
+    "entity_type": "function",
+    "relevance_reason": "Contains the method = builtin_str(method) conversion that turns a Python 3 byte string into an invalid HTTP method literal.",
+    "diversity_value": "Session layer containing the primary failure point"
+   }
+  },
+  {
+   "chain": [
+    "requests/utils.py:to_native_string",
+    "requests/sessions.py",
+    "requests/compat.py"
+   ],
+   "chain_length": 3,
+   "initial_entity": "GET",
+   "start_entity": {
+    "entity_id": "requests/utils.py:to_native_string",
+    "entity_type": "function",
+    "relevance_reason": "Provides native-string conversion with byte decoding, making it relevant to replacing the problematic builtin_str conversion.",
+    "diversity_value": "String-conversion utility in a different module"
+   }
+  },
+  {
+   "chain": [
+    "requests/models.py:PreparedRequest.prepare_method",
+    "requests/models.py:PreparedRequest.prepare",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/cookies.py:merge_cookies",
+    "requests/sessions.py"
+   ],
+   "chain_length": 5,
+   "initial_entity": "GET",
+   "start_entity": {
+    "entity_id": "requests/models.py:PreparedRequest.prepare_method",
+    "entity_type": "function",
+    "relevance_reason": "Prepares and normalizes the HTTP method before transmission; relevant to ensuring byte-valued methods become valid method strings.",
+    "diversity_value": "Request preparation layer in a different file"
+   }
+  },
+  {
+   "chain": [
+    "requests/api.py:request",
+    "requests/sessions.py:Session.request",
+    "requests/sessions.py:Session.prepare_request",
+    "requests/cookies.py:merge_cookies",
+    "requests/cookies.py:RequestsCookieJar.set_cookie"
+   ],
+   "chain_length": 5,
+   "initial_entity": "GET",
+   "start_entity": {
+    "entity_id": "requests/api.py:request",
+    "entity_type": "function",
+    "relevance_reason": "Public entry point accepting a method and forwarding it to Session.request, providing the API path for reproducing and verifying byte-method handling.",
+    "diversity_value": "Public API layer in a different module"
+   }
+  }
+ ],
+ "chains_with_code": [
+  {
+   "chain_id": "chain_1",
+   "original_chain_info": {
+    "chain": [
+     "requests/models.py:PreparedRequest.prepare_method",
+     "requests/models.py:PreparedRequest.prepare",
+     "requests/sessions.py:Session.prepare_request",
+     "requests/cookies.py:merge_cookies",
+     "requests/sessions.py"
+    ],
+    "chain_length": 5,
+    "initial_entity": "builtin_str",
+    "start_entity": {
+     "entity_id": "requests/models.py:PreparedRequest.prepare_method",
+     "entity_type": "function",
+     "relevance_reason": "Prepares and normalizes the HTTP method before transmission; it should be checked to ensure bytes methods become valid method strings throughout request preparation.",
+     "diversity_value": "Downstream request-preparation layer in a different file."
+    },
+    "selection_rank": 1,
+    "similarity_to_longest": 1.0,
+    "is_longest": true
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/models.py:PreparedRequest.prepare_method",
+     "type": "function",
+     "code": "```\n328 | def prepare_method(self, method):\n329 |         \"\"\"Prepares the given HTTP method.\"\"\"\n330 |         self.method = method\n331 |         if self.method is not None:\n332 |             self.method = self.method.upper()\n```",
+     "start_line": 328,
+     "end_line": 332,
+     "code_omitted": false,
+     "original_code_length": 228
+    },
+    {
+     "entity_id": "requests/models.py:PreparedRequest.prepare",
+     "type": "function",
+     "code": "```\n298 | def prepare(self, method=None, url=None, headers=None, files=None,\n299 |                 data=None, params=None, auth=None, cookies=None, hooks=None,\n300 |                 json=None):\n301 |         \"\"\"Prepares the entire request with the given parameters.\"\"\"\n302 | \n303 |         self.prepare_method(method)\n304 |         self.prepare_url(url, params)\n305 |         self.prepare_headers(headers)\n306 |         self.prepare_cookies(cookies)\n307 |         self.prepare_body(data, files, json)\n308 |         self.prepare_auth(auth, url)\n309 |         # Note that prepare_auth must be last to enable authentication schemes\n310 |         # such as OAuth to work on a fully prepared request.\n311 | \n312 |         # This MUST go after prepare_auth. Authenticators could add a hook\n313 |         self.prepare_hooks(hooks)\n```",
+     "start_line": 298,
+     "end_line": 313,
+     "code_omitted": false,
+     "original_code_length": 827
+    },
+    {
+     "entity_id": "requests/sessions.py:Session.prepare_request",
+     "type": "function",
+     "code": "```\n338 | def prepare_request(self, request):\n339 |         \"\"\"Constructs a :class:`PreparedRequest <PreparedRequest>` for\n340 |         transmission and returns it. The :class:`PreparedRequest` has settings\n341 |         merged from the :class:`Request <Request>` instance and those of the\n342 |         :class:`Session`.\n343 | \n344 |         :param request: :class:`Request` instance to prepare with this\n345 |             session's settings.\n346 |         \"\"\"\n347 |         cookies = request.cookies or {}\n348 | \n349 |         # Bootstrap CookieJar.\n350 |         if not isinstance(cookies, cookielib.CookieJar):\n351 |             cookies = cookiejar_from_dict(cookies)\n352 | \n353 |         # Merge with session cookies\n354 |         merged_cookies = merge_cookies(\n355 |             merge_cookies(RequestsCookieJar(), self.cookies), cookies)\n356 | \n357 | \n358 |         # Set environment's basic authentication if not explicitly set.\n359 |         auth = request.auth\n360 |         if self.trust_env and not auth and not self.auth:\n361 |             auth = get_netrc_auth(request.url)\n362 | \n363 |         p = PreparedRequest()\n364 |         p.prepare(\n365 |             method=request.method.upper(),\n366 |             url=request.url,\n367 |             files=request.files,\n368 |             data=request.data,\n369 |             json=request.json,\n370 |             headers=merge_setting(request.headers, self.headers, dict_class=CaseInsensitiveDict),\n371 |             params=merge_setting(request.params, self.params),\n372 |             auth=merge_setting(auth, self.auth),\n373 |             cookies=merged_cookies,\n374 |             hooks=merge_hooks(request.hooks, self.hooks),\n375 |         )\n376 |         return p\n```",
+     "start_line": 338,
+     "end_line": 376,
+     "code_omitted": false,
+     "original_code_length": 1730
+    },
+    {
+     "entity_id": "requests/cookies.py:merge_cookies",
+     "type": "function",
+     "code": "```\n435 | def merge_cookies(cookiejar, cookies):\n436 |     \"\"\"Add cookies to cookiejar and returns a merged CookieJar.\n437 | \n438 |     :param cookiejar: CookieJar object to add the cookies to.\n439 |     :param cookies: Dictionary or CookieJar object to be added.\n440 |     \"\"\"\n441 |     if not isinstance(cookiejar, cookielib.CookieJar):\n442 |         raise ValueError('You can only merge into CookieJar')\n443 |     \n444 |     if isinstance(cookies, dict):\n445 |         cookiejar = cookiejar_from_dict(\n446 |             cookies, cookiejar=cookiejar, overwrite=False)\n447 |     elif isinstance(cookies, cookielib.CookieJar):\n448 |         try:\n449 |             cookiejar.update(cookies)\n450 |         except AttributeError:\n451 |             for cookie_in_jar in cookies:\n452 |                 cookiejar.set_cookie(cookie_in_jar)\n453 | \n454 |     return cookiejar\n```",
+     "start_line": 435,
+     "end_line": 454,
+     "code_omitted": false,
+     "original_code_length": 870
+    },
+    {
+     "entity_id": "requests/sessions.py",
+     "type": "file",
+     "code": "# Code too long (27830 chars) - omitted for brevity",
+     "start_line": 1,
+     "end_line": 672,
+     "code_omitted": true,
+     "original_code_length": 27830
+    }
+   ],
+   "chain_length": 5,
+   "selection_rank": 1,
+   "is_longest": true
+  },
+  {
+   "chain_id": "chain_2",
+   "original_chain_info": {
+    "chain": [
+     "requests/compat.py"
+    ],
+    "chain_length": 1,
+    "initial_entity": "builtin_str",
+    "start_entity": {
+     "entity_id": "requests/compat.py",
+     "entity_type": "file",
+     "relevance_reason": "Defines Python-version compatibility aliases, including builtin_str, whose differing behavior for bytes explains the Python 2 versus Python 3 discrepancy.",
+     "diversity_value": "Cross-version compatibility layer."
+    },
+    "selection_rank": 2,
+    "similarity_to_longest": 0.8694404363632202,
+    "is_longest": false
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/compat.py",
+     "type": "file",
+     "code": "```\n  1 | # -*- coding: utf-8 -*-\n  2 | \n  3 | \"\"\"\n  4 | pythoncompat\n  5 | \"\"\"\n  6 | \n  7 | from .packages import chardet\n  8 | \n  9 | import sys\n 10 | \n 11 | # -------\n 12 | # Pythons\n 13 | # -------\n 14 | \n 15 | # Syntax sugar.\n 16 | _ver = sys.version_info\n 17 | \n 18 | #: Python 2.x?\n 19 | is_py2 = (_ver[0] == 2)\n 20 | \n 21 | #: Python 3.x?\n 22 | is_py3 = (_ver[0] == 3)\n 23 | \n 24 | #: Python 3.0.x\n 25 | is_py30 = (is_py3 and _ver[1] == 0)\n 26 | \n 27 | #: Python 3.1.x\n 28 | is_py31 = (is_py3 and _ver[1] == 1)\n 29 | \n 30 | #: Python 3.2.x\n 31 | is_py32 = (is_py3 and _ver[1] == 2)\n 32 | \n 33 | #: Python 3.3.x\n 34 | is_py33 = (is_py3 and _ver[1] == 3)\n 35 | \n 36 | #: Python 3.4.x\n 37 | is_py34 = (is_py3 and _ver[1] == 4)\n 38 | \n 39 | #: Python 2.7.x\n 40 | is_py27 = (is_py2 and _ver[1] == 7)\n 41 | \n 42 | #: Python 2.6.x\n 43 | is_py26 = (is_py2 and _ver[1] == 6)\n 44 | \n 45 | #: Python 2.5.x\n 46 | is_py25 = (is_py2 and _ver[1] == 5)\n 47 | \n 48 | #: Python 2.4.x\n 49 | is_py24 = (is_py2 and _ver[1] == 4)   # I'm assuming this is not by choice.\n 50 | \n 51 | \n 52 | # ---------\n 53 | # Platforms\n 54 | # ---------\n 55 | \n 56 | \n 57 | # Syntax sugar.\n 58 | _ver = sys.version.lower()\n 59 | \n 60 | is_pypy = ('pypy' in _ver)\n 61 | is_jython = ('jython' in _ver)\n 62 | is_ironpython = ('iron' in _ver)\n 63 | \n 64 | # Assume CPython, if nothing else.\n 65 | is_cpython = not any((is_pypy, is_jython, is_ironpython))\n 66 | \n 67 | # Windows-based system.\n 68 | is_windows = 'win32' in str(sys.platform).lower()\n 69 | \n 70 | # Standard Linux 2+ system.\n 71 | is_linux = ('linux' in str(sys.platform).lower())\n 72 | is_osx = ('darwin' in str(sys.platform).lower())\n 73 | is_hpux = ('hpux' in str(sys.platform).lower())   # Complete guess.\n 74 | is_solaris = ('solar==' in str(sys.platform).lower())   # Complete guess.\n 75 | \n 76 | try:\n 77 |     import simplejson as json\n 78 | except (ImportError, SyntaxError):\n 79 |     # simplejson does not support Python 3.2, it thows a SyntaxError\n 80 |     # because of u'...' Unicode literals.\n 81 |     import json\n 82 | \n 83 | # ---------\n 84 | # Specifics\n 85 | # ---------\n 86 | \n 87 | if is_py2:\n 88 |     from urllib import quote, unquote, quote_plus, unquote_plus, urlencode, getproxies, proxy_bypass\n 89 |     from urlparse import urlparse, urlunparse, urljoin, urlsplit, urldefrag\n 90 |     from urllib2 import parse_http_list\n 91 |     import cookielib\n 92 |     from Cookie import Morsel\n 93 |     from StringIO import StringIO\n 94 |     from .packages.urllib3.packages.ordered_dict import OrderedDict\n 95 | \n 96 |     builtin_str = str\n 97 |     bytes = str\n 98 |     str = unicode\n 99 |     basestring = basestring\n100 |     numeric_types = (int, long, float)\n101 | \n102 | \n103 | elif is_py3:\n104 |     from urllib.parse import urlparse, urlunparse, urljoin, urlsplit, urlencode, quote, unquote, quote_plus, unquote_plus, urldefrag\n105 |     from urllib.request import parse_http_list, getproxies, proxy_bypass\n106 |     from http import cookiejar as cookielib\n107 |     from http.cookies import Morsel\n108 |     from io import StringIO\n109 |     from collections import OrderedDict\n110 | \n111 |     builtin_str = str\n112 |     str = str\n113 |     bytes = bytes\n114 |     basestring = (str, bytes)\n115 |     numeric_types = (int, float)\n116 | \n```",
+     "start_line": 1,
+     "end_line": 116,
+     "code_omitted": false,
+     "original_code_length": 3304
+    }
+   ],
+   "chain_length": 1,
+   "selection_rank": 2,
+   "is_longest": false
+  },
+  {
+   "chain_id": "chain_3",
+   "original_chain_info": {
+    "chain": [
+     "requests/utils.py"
+    ],
+    "chain_length": 1,
+    "initial_entity": "args",
+    "start_entity": {
+     "entity_id": "requests/utils.py",
+     "entity_type": "file",
+     "relevance_reason": "Relevant location for shared string-normalization utilities that could decode byte-valued methods instead of converting them to their string representation.",
+     "diversity_value": "Utility layer in a separate file, covering reusable encoding and decoding behavior."
+    },
+    "selection_rank": 3,
+    "similarity_to_longest": 0.8757225871086121,
+    "is_longest": false
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/utils.py",
+     "type": "file",
+     "code": "# Code too long (24466 chars) - omitted for brevity",
+     "start_line": 1,
+     "end_line": 687,
+     "code_omitted": true,
+     "original_code_length": 24466
+    }
+   ],
+   "chain_length": 1,
+   "selection_rank": 3,
+   "is_longest": false
+  },
+  {
+   "chain_id": "chain_4",
+   "original_chain_info": {
+    "chain": [
+     "requests/utils.py:to_native_string",
+     "requests/sessions.py",
+     "requests/compat.py"
+    ],
+    "chain_length": 3,
+    "initial_entity": "builtin_str",
+    "start_entity": {
+     "entity_id": "requests/utils.py:to_native_string",
+     "entity_type": "function",
+     "relevance_reason": "Provides native-string conversion that decodes bytes rather than stringifying their representation, making it relevant to normalizing HTTP methods correctly.",
+     "diversity_value": "Shared string-conversion utility in a different module."
+    },
+    "selection_rank": 4,
+    "similarity_to_longest": 0.9226594567298889,
+    "is_longest": false
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/utils.py:to_native_string",
+     "type": "function",
+     "code": "```\n655 | def to_native_string(string, encoding='ascii'):\n656 |     \"\"\"\n657 |     Given a string object, regardless of type, returns a representation of that\n658 |     string in the native string type, encoding and decoding where necessary.\n659 |     This assumes ASCII unless told otherwise.\n660 |     \"\"\"\n661 |     out = None\n662 | \n663 |     if isinstance(string, builtin_str):\n664 |         out = string\n665 |     else:\n666 |         if is_py2:\n667 |             out = string.encode(encoding)\n668 |         else:\n669 |             out = string.decode(encoding)\n670 | \n671 |     return out\n```",
+     "start_line": 655,
+     "end_line": 671,
+     "code_omitted": false,
+     "original_code_length": 596
+    },
+    {
+     "entity_id": "requests/sessions.py",
+     "type": "file",
+     "code": "# Code too long (27830 chars) - omitted for brevity",
+     "start_line": 1,
+     "end_line": 672,
+     "code_omitted": true,
+     "original_code_length": 27830
+    },
+    {
+     "entity_id": "requests/compat.py",
+     "type": "file",
+     "code": "```\n  1 | # -*- coding: utf-8 -*-\n  2 | \n  3 | \"\"\"\n  4 | pythoncompat\n  5 | \"\"\"\n  6 | \n  7 | from .packages import chardet\n  8 | \n  9 | import sys\n 10 | \n 11 | # -------\n 12 | # Pythons\n 13 | # -------\n 14 | \n 15 | # Syntax sugar.\n 16 | _ver = sys.version_info\n 17 | \n 18 | #: Python 2.x?\n 19 | is_py2 = (_ver[0] == 2)\n 20 | \n 21 | #: Python 3.x?\n 22 | is_py3 = (_ver[0] == 3)\n 23 | \n 24 | #: Python 3.0.x\n 25 | is_py30 = (is_py3 and _ver[1] == 0)\n 26 | \n 27 | #: Python 3.1.x\n 28 | is_py31 = (is_py3 and _ver[1] == 1)\n 29 | \n 30 | #: Python 3.2.x\n 31 | is_py32 = (is_py3 and _ver[1] == 2)\n 32 | \n 33 | #: Python 3.3.x\n 34 | is_py33 = (is_py3 and _ver[1] == 3)\n 35 | \n 36 | #: Python 3.4.x\n 37 | is_py34 = (is_py3 and _ver[1] == 4)\n 38 | \n 39 | #: Python 2.7.x\n 40 | is_py27 = (is_py2 and _ver[1] == 7)\n 41 | \n 42 | #: Python 2.6.x\n 43 | is_py26 = (is_py2 and _ver[1] == 6)\n 44 | \n 45 | #: Python 2.5.x\n 46 | is_py25 = (is_py2 and _ver[1] == 5)\n 47 | \n 48 | #: Python 2.4.x\n 49 | is_py24 = (is_py2 and _ver[1] == 4)   # I'm assuming this is not by choice.\n 50 | \n 51 | \n 52 | # ---------\n 53 | # Platforms\n 54 | # ---------\n 55 | \n 56 | \n 57 | # Syntax sugar.\n 58 | _ver = sys.version.lower()\n 59 | \n 60 | is_pypy = ('pypy' in _ver)\n 61 | is_jython = ('jython' in _ver)\n 62 | is_ironpython = ('iron' in _ver)\n 63 | \n 64 | # Assume CPython, if nothing else.\n 65 | is_cpython = not any((is_pypy, is_jython, is_ironpython))\n 66 | \n 67 | # Windows-based system.\n 68 | is_windows = 'win32' in str(sys.platform).lower()\n 69 | \n 70 | # Standard Linux 2+ system.\n 71 | is_linux = ('linux' in str(sys.platform).lower())\n 72 | is_osx = ('darwin' in str(sys.platform).lower())\n 73 | is_hpux = ('hpux' in str(sys.platform).lower())   # Complete guess.\n 74 | is_solaris = ('solar==' in str(sys.platform).lower())   # Complete guess.\n 75 | \n 76 | try:\n 77 |     import simplejson as json\n 78 | except (ImportError, SyntaxError):\n 79 |     # simplejson does not support Python 3.2, it thows a SyntaxError\n 80 |     # because of u'...' Unicode literals.\n 81 |     import json\n 82 | \n 83 | # ---------\n 84 | # Specifics\n 85 | # ---------\n 86 | \n 87 | if is_py2:\n 88 |     from urllib import quote, unquote, quote_plus, unquote_plus, urlencode, getproxies, proxy_bypass\n 89 |     from urlparse import urlparse, urlunparse, urljoin, urlsplit, urldefrag\n 90 |     from urllib2 import parse_http_list\n 91 |     import cookielib\n 92 |     from Cookie import Morsel\n 93 |     from StringIO import StringIO\n 94 |     from .packages.urllib3.packages.ordered_dict import OrderedDict\n 95 | \n 96 |     builtin_str = str\n 97 |     bytes = str\n 98 |     str = unicode\n 99 |     basestring = basestring\n100 |     numeric_types = (int, long, float)\n101 | \n102 | \n103 | elif is_py3:\n104 |     from urllib.parse import urlparse, urlunparse, urljoin, urlsplit, urlencode, quote, unquote, quote_plus, unquote_plus, urldefrag\n105 |     from urllib.request import parse_http_list, getproxies, proxy_bypass\n106 |     from http import cookiejar as cookielib\n107 |     from http.cookies import Morsel\n108 |     from io import StringIO\n109 |     from collections import OrderedDict\n110 | \n111 |     builtin_str = str\n112 |     str = str\n113 |     bytes = bytes\n114 |     basestring = (str, bytes)\n115 |     numeric_types = (int, float)\n116 | \n```",
+     "start_line": 1,
+     "end_line": 116,
+     "code_omitted": false,
+     "original_code_length": 3304
+    }
+   ],
+   "chain_length": 3,
+   "selection_rank": 4,
+   "is_longest": false
+  },
+  {
+   "chain_id": "chain_5",
+   "original_chain_info": {
+    "chain": [
+     "requests/utils.py",
+     "requests/utils.py:to_native_string",
+     "requests/sessions.py",
+     "requests/compat.py"
+    ],
+    "chain_length": 4,
+    "initial_entity": "method",
+    "start_entity": {
+     "entity_id": "requests/utils.py",
+     "entity_type": "file",
+     "relevance_reason": "Contains encoding and string-conversion utilities to inspect for a reusable way to decode byte strings into native strings instead of using builtin_str directly.",
+     "diversity_value": "Shared string-conversion utility layer"
+    },
+    "selection_rank": 5,
+    "similarity_to_longest": 0.9279197454452515,
+    "is_longest": false
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/utils.py",
+     "type": "file",
+     "code": "# Code too long (24466 chars) - omitted for brevity",
+     "start_line": 1,
+     "end_line": 687,
+     "code_omitted": true,
+     "original_code_length": 24466
+    },
+    {
+     "entity_id": "requests/utils.py:to_native_string",
+     "type": "function",
+     "code": "```\n655 | def to_native_string(string, encoding='ascii'):\n656 |     \"\"\"\n657 |     Given a string object, regardless of type, returns a representation of that\n658 |     string in the native string type, encoding and decoding where necessary.\n659 |     This assumes ASCII unless told otherwise.\n660 |     \"\"\"\n661 |     out = None\n662 | \n663 |     if isinstance(string, builtin_str):\n664 |         out = string\n665 |     else:\n666 |         if is_py2:\n667 |             out = string.encode(encoding)\n668 |         else:\n669 |             out = string.decode(encoding)\n670 | \n671 |     return out\n```",
+     "start_line": 655,
+     "end_line": 671,
+     "code_omitted": false,
+     "original_code_length": 596
+    },
+    {
+     "entity_id": "requests/sessions.py",
+     "type": "file",
+     "code": "# Code too long (27830 chars) - omitted for brevity",
+     "start_line": 1,
+     "end_line": 672,
+     "code_omitted": true,
+     "original_code_length": 27830
+    },
+    {
+     "entity_id": "requests/compat.py",
+     "type": "file",
+     "code": "```\n  1 | # -*- coding: utf-8 -*-\n  2 | \n  3 | \"\"\"\n  4 | pythoncompat\n  5 | \"\"\"\n  6 | \n  7 | from .packages import chardet\n  8 | \n  9 | import sys\n 10 | \n 11 | # -------\n 12 | # Pythons\n 13 | # -------\n 14 | \n 15 | # Syntax sugar.\n 16 | _ver = sys.version_info\n 17 | \n 18 | #: Python 2.x?\n 19 | is_py2 = (_ver[0] == 2)\n 20 | \n 21 | #: Python 3.x?\n 22 | is_py3 = (_ver[0] == 3)\n 23 | \n 24 | #: Python 3.0.x\n 25 | is_py30 = (is_py3 and _ver[1] == 0)\n 26 | \n 27 | #: Python 3.1.x\n 28 | is_py31 = (is_py3 and _ver[1] == 1)\n 29 | \n 30 | #: Python 3.2.x\n 31 | is_py32 = (is_py3 and _ver[1] == 2)\n 32 | \n 33 | #: Python 3.3.x\n 34 | is_py33 = (is_py3 and _ver[1] == 3)\n 35 | \n 36 | #: Python 3.4.x\n 37 | is_py34 = (is_py3 and _ver[1] == 4)\n 38 | \n 39 | #: Python 2.7.x\n 40 | is_py27 = (is_py2 and _ver[1] == 7)\n 41 | \n 42 | #: Python 2.6.x\n 43 | is_py26 = (is_py2 and _ver[1] == 6)\n 44 | \n 45 | #: Python 2.5.x\n 46 | is_py25 = (is_py2 and _ver[1] == 5)\n 47 | \n 48 | #: Python 2.4.x\n 49 | is_py24 = (is_py2 and _ver[1] == 4)   # I'm assuming this is not by choice.\n 50 | \n 51 | \n 52 | # ---------\n 53 | # Platforms\n 54 | # ---------\n 55 | \n 56 | \n 57 | # Syntax sugar.\n 58 | _ver = sys.version.lower()\n 59 | \n 60 | is_pypy = ('pypy' in _ver)\n 61 | is_jython = ('jython' in _ver)\n 62 | is_ironpython = ('iron' in _ver)\n 63 | \n 64 | # Assume CPython, if nothing else.\n 65 | is_cpython = not any((is_pypy, is_jython, is_ironpython))\n 66 | \n 67 | # Windows-based system.\n 68 | is_windows = 'win32' in str(sys.platform).lower()\n 69 | \n 70 | # Standard Linux 2+ system.\n 71 | is_linux = ('linux' in str(sys.platform).lower())\n 72 | is_osx = ('darwin' in str(sys.platform).lower())\n 73 | is_hpux = ('hpux' in str(sys.platform).lower())   # Complete guess.\n 74 | is_solaris = ('solar==' in str(sys.platform).lower())   # Complete guess.\n 75 | \n 76 | try:\n 77 |     import simplejson as json\n 78 | except (ImportError, SyntaxError):\n 79 |     # simplejson does not support Python 3.2, it thows a SyntaxError\n 80 |     # because of u'...' Unicode literals.\n 81 |     import json\n 82 | \n 83 | # ---------\n 84 | # Specifics\n 85 | # ---------\n 86 | \n 87 | if is_py2:\n 88 |     from urllib import quote, unquote, quote_plus, unquote_plus, urlencode, getproxies, proxy_bypass\n 89 |     from urlparse import urlparse, urlunparse, urljoin, urlsplit, urldefrag\n 90 |     from urllib2 import parse_http_list\n 91 |     import cookielib\n 92 |     from Cookie import Morsel\n 93 |     from StringIO import StringIO\n 94 |     from .packages.urllib3.packages.ordered_dict import OrderedDict\n 95 | \n 96 |     builtin_str = str\n 97 |     bytes = str\n 98 |     str = unicode\n 99 |     basestring = basestring\n100 |     numeric_types = (int, long, float)\n101 | \n102 | \n103 | elif is_py3:\n104 |     from urllib.parse import urlparse, urlunparse, urljoin, urlsplit, urlencode, quote, unquote, quote_plus, unquote_plus, urldefrag\n105 |     from urllib.request import parse_http_list, getproxies, proxy_bypass\n106 |     from http import cookiejar as cookielib\n107 |     from http.cookies import Morsel\n108 |     from io import StringIO\n109 |     from collections import OrderedDict\n110 | \n111 |     builtin_str = str\n112 |     str = str\n113 |     bytes = bytes\n114 |     basestring = (str, bytes)\n115 |     numeric_types = (int, float)\n116 | \n```",
+     "start_line": 1,
+     "end_line": 116,
+     "code_omitted": false,
+     "original_code_length": 3304
+    }
+   ],
+   "chain_length": 4,
+   "selection_rank": 5,
+   "is_longest": false
+  },
+  {
+   "chain_id": "chain_6",
+   "original_chain_info": {
+    "chain": [
+     "requests/api.py:request",
+     "requests/sessions.py:Session.request",
+     "requests/sessions.py:Session.prepare_request",
+     "requests/cookies.py:merge_cookies",
+     "requests/cookies.py:RequestsCookieJar.set_cookie"
+    ],
+    "chain_length": 5,
+    "initial_entity": "args",
+    "start_entity": {
+     "entity_id": "requests/api.py:request",
+     "entity_type": "function",
+     "relevance_reason": "Public request entry point that forwards the supplied method to Session.request, providing the caller-facing path for reproducing and validating byte-method handling.",
+     "diversity_value": "Public API layer in a different file."
+    },
+    "selection_rank": 6,
+    "similarity_to_longest": 0.9438305497169495,
+    "is_longest": false
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/api.py:request",
+     "type": "function",
+     "code": "```\n17 | def request(method, url, **kwargs):\n18 |     \"\"\"Constructs and sends a :class:`Request <Request>`.\n19 |     Returns :class:`Response <Response>` object.\n20 | \n21 |     :param method: method for the new :class:`Request` object.\n22 |     :param url: URL for the new :class:`Request` object.\n23 |     :param params: (optional) Dictionary or bytes to be sent in the query string for the :class:`Request`.\n24 |     :param data: (optional) Dictionary, bytes, or file-like object to send in the body of the :class:`Request`.\n25 |     :param json: (optional) json data to send in the body of the :class:`Request`.\n26 |     :param headers: (optional) Dictionary of HTTP Headers to send with the :class:`Request`.\n27 |     :param cookies: (optional) Dict or CookieJar object to send with the :class:`Request`.\n28 |     :param files: (optional) Dictionary of ``'name': file-like-objects`` (or ``{'name': ('filename', fileobj)}``) for multipart encoding upload.\n29 |     :param auth: (optional) Auth tuple to enable Basic/Digest/Custom HTTP Auth.\n30 |     :param timeout: (optional) How long to wait for the server to send data\n31 |         before giving up, as a float, or a (`connect timeout, read timeout\n32 |         <user/advanced.html#timeouts>`_) tuple.\n33 |     :type timeout: float or tuple\n34 |     :param allow_redirects: (optional) Boolean. Set to True if POST/PUT/DELETE redirect following is allowed.\n35 |     :type allow_redirects: bool\n36 |     :param proxies: (optional) Dictionary mapping protocol to the URL of the proxy.\n37 |     :param verify: (optional) if ``True``, the SSL cert will be verified. A CA_BUNDLE path can also be provided.\n38 |     :param stream: (optional) if ``False``, the response content will be immediately downloaded.\n39 |     :param cert: (optional) if String, path to ssl client cert file (.pem). If Tuple, ('cert', 'key') pair.\n40 | \n41 |     Usage::\n42 | \n43 |       >>> import requests\n44 |       >>> req = requests.request('GET', 'http://httpbin.org/get')\n45 |       <Response [200]>\n46 |     \"\"\"\n47 | \n48 |     session = sessions.Session()\n49 |     return session.request(method=method, url=url, **kwargs)\n```",
+     "start_line": 17,
+     "end_line": 49,
+     "code_omitted": false,
+     "original_code_length": 2156
+    },
+    {
+     "entity_id": "requests/sessions.py:Session.request",
+     "type": "function",
+     "code": "```\n378 | def request(self, method, url,\n379 |         params=None,\n380 |         data=None,\n381 |         headers=None,\n382 |         cookies=None,\n383 |         files=None,\n384 |         auth=None,\n385 |         timeout=None,\n386 |         allow_redirects=True,\n387 |         proxies=None,\n388 |         hooks=None,\n389 |         stream=None,\n390 |         verify=None,\n391 |         cert=None,\n392 |         json=None):\n393 |         \"\"\"Constructs a :class:`Request <Request>`, prepares it and sends it.\n394 |         Returns :class:`Response <Response>` object.\n395 | \n396 |         :param method: method for the new :class:`Request` object.\n397 |         :param url: URL for the new :class:`Request` object.\n398 |         :param params: (optional) Dictionary or bytes to be sent in the query\n399 |             string for the :class:`Request`.\n400 |         :param data: (optional) Dictionary or bytes to send in the body of the\n401 |             :class:`Request`.\n402 |         :param json: (optional) json to send in the body of the\n403 |             :class:`Request`.\n404 |         :param headers: (optional) Dictionary of HTTP Headers to send with the\n405 |             :class:`Request`.\n406 |         :param cookies: (optional) Dict or CookieJar object to send with the\n407 |             :class:`Request`.\n408 |         :param files: (optional) Dictionary of ``'filename': file-like-objects``\n409 |             for multipart encoding upload.\n410 |         :param auth: (optional) Auth tuple or callable to enable\n411 |             Basic/Digest/Custom HTTP Auth.\n412 |         :param timeout: (optional) How long to wait for the server to send\n413 |             data before giving up, as a float, or a (`connect timeout, read\n414 |             timeout <user/advanced.html#timeouts>`_) tuple.\n415 |         :type timeout: float or tuple\n416 |         :param allow_redirects: (optional) Set to True by default.\n417 |         :type allow_redirects: bool\n418 |         :param proxies: (optional) Dictionary mapping protocol to the URL of\n419 |             the proxy.\n420 |         :param stream: (optional) whether to immediately download the response\n421 |             content. Defaults to ``False``.\n422 |         :param verify: (optional) if ``True``, the SSL cert will be verified.\n423 |             A CA_BUNDLE path can also be provided.\n424 |         :param cert: (optional) if String, path to ssl client cert file (.pem).\n425 |             If Tuple, ('cert', 'key') pair.\n426 |         \"\"\"\n427 | \n428 |         method = builtin_str(method)\n429 | \n430 |         # Create the Request.\n431 |         req = Request(\n432 |             method = method.upper(),\n433 |             url = url,\n434 |             headers = headers,\n435 |             files = files,\n436 |             data = data or {},\n437 |             json = json,\n438 |             params = params or {},\n439 |             auth = auth,\n440 |             cookies = cookies,\n441 |             hooks = hooks,\n442 |         )\n443 |         prep = self.prepare_request(req)\n444 | \n445 |         proxies = proxies or {}\n446 | \n447 |         settings = self.merge_environment_settings(\n448 |             prep.url, proxies, stream, verify, cert\n449 |         )\n450 | \n451 |         # Send the request.\n452 |         send_kwargs = {\n453 |             'timeout': timeout,\n454 |             'allow_redirects': allow_redirects,\n455 |         }\n456 |         send_kwargs.update(settings)\n457 |         resp = self.send(prep, **send_kwargs)\n458 | \n459 |         return resp\n```",
+     "start_line": 378,
+     "end_line": 459,
+     "code_omitted": false,
+     "original_code_length": 3532
+    },
+    {
+     "entity_id": "requests/sessions.py:Session.prepare_request",
+     "type": "function",
+     "code": "```\n338 | def prepare_request(self, request):\n339 |         \"\"\"Constructs a :class:`PreparedRequest <PreparedRequest>` for\n340 |         transmission and returns it. The :class:`PreparedRequest` has settings\n341 |         merged from the :class:`Request <Request>` instance and those of the\n342 |         :class:`Session`.\n343 | \n344 |         :param request: :class:`Request` instance to prepare with this\n345 |             session's settings.\n346 |         \"\"\"\n347 |         cookies = request.cookies or {}\n348 | \n349 |         # Bootstrap CookieJar.\n350 |         if not isinstance(cookies, cookielib.CookieJar):\n351 |             cookies = cookiejar_from_dict(cookies)\n352 | \n353 |         # Merge with session cookies\n354 |         merged_cookies = merge_cookies(\n355 |             merge_cookies(RequestsCookieJar(), self.cookies), cookies)\n356 | \n357 | \n358 |         # Set environment's basic authentication if not explicitly set.\n359 |         auth = request.auth\n360 |         if self.trust_env and not auth and not self.auth:\n361 |             auth = get_netrc_auth(request.url)\n362 | \n363 |         p = PreparedRequest()\n364 |         p.prepare(\n365 |             method=request.method.upper(),\n366 |             url=request.url,\n367 |             files=request.files,\n368 |             data=request.data,\n369 |             json=request.json,\n370 |             headers=merge_setting(request.headers, self.headers, dict_class=CaseInsensitiveDict),\n371 |             params=merge_setting(request.params, self.params),\n372 |             auth=merge_setting(auth, self.auth),\n373 |             cookies=merged_cookies,\n374 |             hooks=merge_hooks(request.hooks, self.hooks),\n375 |         )\n376 |         return p\n```",
+     "start_line": 338,
+     "end_line": 376,
+     "code_omitted": false,
+     "original_code_length": 1730
+    },
+    {
+     "entity_id": "requests/cookies.py:merge_cookies",
+     "type": "function",
+     "code": "```\n435 | def merge_cookies(cookiejar, cookies):\n436 |     \"\"\"Add cookies to cookiejar and returns a merged CookieJar.\n437 | \n438 |     :param cookiejar: CookieJar object to add the cookies to.\n439 |     :param cookies: Dictionary or CookieJar object to be added.\n440 |     \"\"\"\n441 |     if not isinstance(cookiejar, cookielib.CookieJar):\n442 |         raise ValueError('You can only merge into CookieJar')\n443 |     \n444 |     if isinstance(cookies, dict):\n445 |         cookiejar = cookiejar_from_dict(\n446 |             cookies, cookiejar=cookiejar, overwrite=False)\n447 |     elif isinstance(cookies, cookielib.CookieJar):\n448 |         try:\n449 |             cookiejar.update(cookies)\n450 |         except AttributeError:\n451 |             for cookie_in_jar in cookies:\n452 |                 cookiejar.set_cookie(cookie_in_jar)\n453 | \n454 |     return cookiejar\n```",
+     "start_line": 435,
+     "end_line": 454,
+     "code_omitted": false,
+     "original_code_length": 870
+    },
+    {
+     "entity_id": "requests/cookies.py:RequestsCookieJar.set_cookie",
+     "type": "function",
+     "code": "```\n289 | def set_cookie(self, cookie, *args, **kwargs):\n290 |         if hasattr(cookie.value, 'startswith') and cookie.value.startswith('\"') and cookie.value.endswith('\"'):\n291 |             cookie.value = cookie.value.replace('\\\\\"', '')\n292 |         return super(RequestsCookieJar, self).set_cookie(cookie, *args, **kwargs)\n```",
+     "start_line": 289,
+     "end_line": 292,
+     "code_omitted": false,
+     "original_code_length": 331
+    }
+   ],
+   "chain_length": 5,
+   "selection_rank": 6,
+   "is_longest": false
+  }
+ ],
+ "voting_result": {
+  "success": true,
+  "winning_chain_id": "chain_6",
+  "winning_chain": {
+   "chain_id": "chain_6",
+   "original_chain_info": {
+    "chain": [
+     "requests/api.py:request",
+     "requests/sessions.py:Session.request",
+     "requests/sessions.py:Session.prepare_request",
+     "requests/cookies.py:merge_cookies",
+     "requests/cookies.py:RequestsCookieJar.set_cookie"
+    ],
+    "chain_length": 5,
+    "initial_entity": "args",
+    "start_entity": {
+     "entity_id": "requests/api.py:request",
+     "entity_type": "function",
+     "relevance_reason": "Public request entry point that forwards the supplied method to Session.request, providing the caller-facing path for reproducing and validating byte-method handling.",
+     "diversity_value": "Public API layer in a different file."
+    },
+    "selection_rank": 6,
+    "similarity_to_longest": 0.9438305497169495,
+    "is_longest": false
+   },
+   "entities_with_code": [
+    {
+     "entity_id": "requests/api.py:request",
+     "type": "function",
+     "code": "```\n17 | def request(method, url, **kwargs):\n18 |     \"\"\"Constructs and sends a :class:`Request <Request>`.\n19 |     Returns :class:`Response <Response>` object.\n20 | \n21 |     :param method: method for the new :class:`Request` object.\n22 |     :param url: URL for the new :class:`Request` object.\n23 |     :param params: (optional) Dictionary or bytes to be sent in the query string for the :class:`Request`.\n24 |     :param data: (optional) Dictionary, bytes, or file-like object to send in the body of the :class:`Request`.\n25 |     :param json: (optional) json data to send in the body of the :class:`Request`.\n26 |     :param headers: (optional) Dictionary of HTTP Headers to send with the :class:`Request`.\n27 |     :param cookies: (optional) Dict or CookieJar object to send with the :class:`Request`.\n28 |     :param files: (optional) Dictionary of ``'name': file-like-objects`` (or ``{'name': ('filename', fileobj)}``) for multipart encoding upload.\n29 |     :param auth: (optional) Auth tuple to enable Basic/Digest/Custom HTTP Auth.\n30 |     :param timeout: (optional) How long to wait for the server to send data\n31 |         before giving up, as a float, or a (`connect timeout, read timeout\n32 |         <user/advanced.html#timeouts>`_) tuple.\n33 |     :type timeout: float or tuple\n34 |     :param allow_redirects: (optional) Boolean. Set to True if POST/PUT/DELETE redirect following is allowed.\n35 |     :type allow_redirects: bool\n36 |     :param proxies: (optional) Dictionary mapping protocol to the URL of the proxy.\n37 |     :param verify: (optional) if ``True``, the SSL cert will be verified. A CA_BUNDLE path can also be provided.\n38 |     :param stream: (optional) if ``False``, the response content will be immediately downloaded.\n39 |     :param cert: (optional) if String, path to ssl client cert file (.pem). If Tuple, ('cert', 'key') pair.\n40 | \n41 |     Usage::\n42 | \n43 |       >>> import requests\n44 |       >>> req = requests.request('GET', 'http://httpbin.org/get')\n45 |       <Response [200]>\n46 |     \"\"\"\n47 | \n48 |     session = sessions.Session()\n49 |     return session.request(method=method, url=url, **kwargs)\n```",
+     "start_line": 17,
+     "end_line": 49,
+     "code_omitted": false,
+     "original_code_length": 2156
+    },
+    {
+     "entity_id": "requests/sessions.py:Session.request",
+     "type": "function",
+     "code": "```\n378 | def request(self, method, url,\n379 |         params=None,\n380 |         data=None,\n381 |         headers=None,\n382 |         cookies=None,\n383 |         files=None,\n384 |         auth=None,\n385 |         timeout=None,\n386 |         allow_redirects=True,\n387 |         proxies=None,\n388 |         hooks=None,\n389 |         stream=None,\n390 |         verify=None,\n391 |         cert=None,\n392 |         json=None):\n393 |         \"\"\"Constructs a :class:`Request <Request>`, prepares it and sends it.\n394 |         Returns :class:`Response <Response>` object.\n395 | \n396 |         :param method: method for the new :class:`Request` object.\n397 |         :param url: URL for the new :class:`Request` object.\n398 |         :param params: (optional) Dictionary or bytes to be sent in the query\n399 |             string for the :class:`Request`.\n400 |         :param data: (optional) Dictionary or bytes to send in the body of the\n401 |             :class:`Request`.\n402 |         :param json: (optional) json to send in the body of the\n403 |             :class:`Request`.\n404 |         :param headers: (optional) Dictionary of HTTP Headers to send with the\n405 |             :class:`Request`.\n406 |         :param cookies: (optional) Dict or CookieJar object to send with the\n407 |             :class:`Request`.\n408 |         :param files: (optional) Dictionary of ``'filename': file-like-objects``\n409 |             for multipart encoding upload.\n410 |         :param auth: (optional) Auth tuple or callable to enable\n411 |             Basic/Digest/Custom HTTP Auth.\n412 |         :param timeout: (optional) How long to wait for the server to send\n413 |             data before giving up, as a float, or a (`connect timeout, read\n414 |             timeout <user/advanced.html#timeouts>`_) tuple.\n415 |         :type timeout: float or tuple\n416 |         :param allow_redirects: (optional) Set to True by default.\n417 |         :type allow_redirects: bool\n418 |         :param proxies: (optional) Dictionary mapping protocol to the URL of\n419 |             the proxy.\n420 |         :param stream: (optional) whether to immediately download the response\n421 |             content. Defaults to ``False``.\n422 |         :param verify: (optional) if ``True``, the SSL cert will be verified.\n423 |             A CA_BUNDLE path can also be provided.\n424 |         :param cert: (optional) if String, path to ssl client cert file (.pem).\n425 |             If Tuple, ('cert', 'key') pair.\n426 |         \"\"\"\n427 | \n428 |         method = builtin_str(method)\n429 | \n430 |         # Create the Request.\n431 |         req = Request(\n432 |             method = method.upper(),\n433 |             url = url,\n434 |             headers = headers,\n435 |             files = files,\n436 |             data = data or {},\n437 |             json = json,\n438 |             params = params or {},\n439 |             auth = auth,\n440 |             cookies = cookies,\n441 |             hooks = hooks,\n442 |         )\n443 |         prep = self.prepare_request(req)\n444 | \n445 |         proxies = proxies or {}\n446 | \n447 |         settings = self.merge_environment_settings(\n448 |             prep.url, proxies, stream, verify, cert\n449 |         )\n450 | \n451 |         # Send the request.\n452 |         send_kwargs = {\n453 |             'timeout': timeout,\n454 |             'allow_redirects': allow_redirects,\n455 |         }\n456 |         send_kwargs.update(settings)\n457 |         resp = self.send(prep, **send_kwargs)\n458 | \n459 |         return resp\n```",
+     "start_line": 378,
+     "end_line": 459,
+     "code_omitted": false,
+     "original_code_length": 3532
+    },
+    {
+     "entity_id": "requests/sessions.py:Session.prepare_request",
+     "type": "function",
+     "code": "```\n338 | def prepare_request(self, request):\n339 |         \"\"\"Constructs a :class:`PreparedRequest <PreparedRequest>` for\n340 |         transmission and returns it. The :class:`PreparedRequest` has settings\n341 |         merged from the :class:`Request <Request>` instance and those of the\n342 |         :class:`Session`.\n343 | \n344 |         :param request: :class:`Request` instance to prepare with this\n345 |             session's settings.\n346 |         \"\"\"\n347 |         cookies = request.cookies or {}\n348 | \n349 |         # Bootstrap CookieJar.\n350 |         if not isinstance(cookies, cookielib.CookieJar):\n351 |             cookies = cookiejar_from_dict(cookies)\n352 | \n353 |         # Merge with session cookies\n354 |         merged_cookies = merge_cookies(\n355 |             merge_cookies(RequestsCookieJar(), self.cookies), cookies)\n356 | \n357 | \n358 |         # Set environment's basic authentication if not explicitly set.\n359 |         auth = request.auth\n360 |         if self.trust_env and not auth and not self.auth:\n361 |             auth = get_netrc_auth(request.url)\n362 | \n363 |         p = PreparedRequest()\n364 |         p.prepare(\n365 |             method=request.method.upper(),\n366 |             url=request.url,\n367 |             files=request.files,\n368 |             data=request.data,\n369 |             json=request.json,\n370 |             headers=merge_setting(request.headers, self.headers, dict_class=CaseInsensitiveDict),\n371 |             params=merge_setting(request.params, self.params),\n372 |             auth=merge_setting(auth, self.auth),\n373 |             cookies=merged_cookies,\n374 |             hooks=merge_hooks(request.hooks, self.hooks),\n375 |         )\n376 |         return p\n```",
+     "start_line": 338,
+     "end_line": 376,
+     "code_omitted": false,
+     "original_code_length": 1730
+    },
+    {
+     "entity_id": "requests/cookies.py:merge_cookies",
+     "type": "function",
+     "code": "```\n435 | def merge_cookies(cookiejar, cookies):\n436 |     \"\"\"Add cookies to cookiejar and returns a merged CookieJar.\n437 | \n438 |     :param cookiejar: CookieJar object to add the cookies to.\n439 |     :param cookies: Dictionary or CookieJar object to be added.\n440 |     \"\"\"\n441 |     if not isinstance(cookiejar, cookielib.CookieJar):\n442 |         raise ValueError('You can only merge into CookieJar')\n443 |     \n444 |     if isinstance(cookies, dict):\n445 |         cookiejar = cookiejar_from_dict(\n446 |             cookies, cookiejar=cookiejar, overwrite=False)\n447 |     elif isinstance(cookies, cookielib.CookieJar):\n448 |         try:\n449 |             cookiejar.update(cookies)\n450 |         except AttributeError:\n451 |             for cookie_in_jar in cookies:\n452 |                 cookiejar.set_cookie(cookie_in_jar)\n453 | \n454 |     return cookiejar\n```",
+     "start_line": 435,
+     "end_line": 454,
+     "code_omitted": false,
+     "original_code_length": 870
+    },
+    {
+     "entity_id": "requests/cookies.py:RequestsCookieJar.set_cookie",
+     "type": "function",
+     "code": "```\n289 | def set_cookie(self, cookie, *args, **kwargs):\n290 |         if hasattr(cookie.value, 'startswith') and cookie.value.startswith('\"') and cookie.value.endswith('\"'):\n291 |             cookie.value = cookie.value.replace('\\\\\"', '')\n292 |         return super(RequestsCookieJar, self).set_cookie(cookie, *args, **kwargs)\n```",
+     "start_line": 289,
+     "end_line": 292,
+     "code_omitted": false,
+     "original_code_length": 331
+    }
+   ],
+   "chain_length": 5,
+   "selection_rank": 6,
+   "is_longest": false
+  },
+  "winning_votes": 5,
+  "total_valid_votes": 5,
+  "average_confidence": 99.0,
+  "vote_distribution": {
+   "chain_6": 5
+  },
+  "all_votes": [
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request at line 428: method = builtin_str(method). On Python 3, converting bytes with str produces the representation \"b'GET'\" rather than decoding the bytes to 'GET'. Subsequent uppercasing and request preparation cannot recover the intended method. Fixing this conversion directly prevents the corruption before the Request is constructed. This is a narrowly scoped, low-risk modification that resolves the reported request path without changing global compatibility definitions or unrelated functionality.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes bytes using ASCII on Python 3 and preserves native strings, while handling Python 2 appropriately. Add regression tests for byte and text methods, including lowercase input, verifying that the prepared method is the native string 'GET' rather than a bytes representation.",
+    "chain_analysis": {
+     "chain_1": "PreparedRequest.prepare_method is related to method normalization, but it receives an already-corrupted string when called through Session.request. Changing uppercasing or downstream preparation would not properly fix the original conversion.",
+     "chain_2": "The compatibility definitions explain the Python-version difference, but builtin_str correctly refers to the native str type. Altering that shared alias would have broad risks and would address the wrong abstraction.",
+     "chain_3": "The utilities module contains supporting functionality, but the reported corruption occurs at its call site in Session.request. Modifying utilities alone would not replace the problematic builtin_str conversion.",
+     "chain_4": "Contains the appropriate existing to_native_string helper and the sessions module, making it relevant to implementing the fix. However, the helper already behaves correctly; Chain 6 identifies the precise faulty statement that needs replacement.",
+     "chain_5": "Like Chain 4, this chain provides the correct conversion helper and compatibility context. No changes to the helper or compatibility definitions are necessary; the needed change is specifically in Session.request.",
+     "chain_6": "Contains the public request flow and the exact faulty conversion in Session.request. Replacing that conversion prevents method corruption at its source, with minimal scope and straightforward regression testing."
+    },
+    "agent_id": 1
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request, line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the textual representation \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation preserve the malformed method. Fixing this conversion before Request construction directly resolves the reported path for both requests.request and Session.request. This is a localized, low-risk change and avoids altering compatibility primitives shared throughout the library.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes byte strings using ASCII on Python 3 and preserves native strings while supporting Python 2. Add regression tests verifying that byte and text methods, including lowercase variants, produce the expected uppercase native-string method.",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the byte value has already been converted into an incorrect text representation by Session.request. Normalizing types here alone would not repair that corruption. Its broad sessions.py entry includes the relevant file but provides a less precise target than chain 6.",
+     "chain_2": "Explains the Python-version difference through builtin_str, but the alias itself is correct. Changing this shared compatibility primitive would risk unrelated behavior instead of fixing its inappropriate use for method normalization.",
+     "chain_3": "Contains utilities that could support a fix, but does not identify the faulty conversion call site. Utility-only changes would not directly resolve the issue.",
+     "chain_4": "Provides the appropriate existing to_native_string helper and references sessions.py. The helper already implements the necessary conversion correctly; the required change is to use it at the faulty Session.request call site, explicitly shown in chain 6.",
+     "chain_5": "Like chain 4, includes the correct conversion helper and related modules, but no helper implementation change is needed. It is less precise than chain 6 for locating the defective statement.",
+     "chain_6": "Explicitly identifies Session.request and the exact builtin_str conversion responsible for corrupting byte-valued HTTP methods. Replacing this conversion fixes the issue before malformed data reaches request preparation or transmission, with minimal scope and risk."
+    },
+    "agent_id": 2
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request at line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the textual representation \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation cannot recover the original method. Replacing this conversion at its source directly fixes the reported request path with minimal scope and risk, without changing compatibility definitions or unrelated utilities.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes bytes using ASCII on Python 3 and preserves native strings, while retaining Python 2 compatibility. Add regression tests covering byte and text methods, including lowercase inputs, and verify that the prepared method is the native string 'GET'.",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the bytes have already been converted into an incorrect text value by Session.request. Changing PreparedRequest.prepare_method alone would not fix that earlier corruption. Cookie merging is unrelated.",
+     "chain_2": "Explains why builtin_str behaves differently across Python versions, but its definitions are correct. Changing these shared compatibility aliases would risk widespread regressions rather than fixing the inappropriate conversion at its call site.",
+     "chain_3": "Contains utilities that may support the fix, but does not explicitly identify the faulty method conversion. Modifying utilities alone would not change the existing builtin_str call.",
+     "chain_4": "Provides the appropriate existing replacement helper, to_native_string, and includes the sessions module. However, the helper already performs the required conversion correctly; the clearest modification target is its missing use in Session.request, explicitly shown in chain 6.",
+     "chain_5": "Like chain 4, identifies the useful conversion helper and related modules, but neither the helper nor compatibility definitions need behavioral changes. The faulty call site must be updated.",
+     "chain_6": "Explicitly includes Session.request and the exact faulty conversion at line 428, together with its caller and downstream preparation path. This is the most direct, localized, and low-risk location to fix the reported issue."
+    },
+    "agent_id": 3
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request, line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the textual representation \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation cannot recover the intended method. Replacing this conversion at its source directly fixes the reported request path with a small, localized change. Modifying downstream preparation would be too late once the bytes have been converted into an ordinary string. The compatibility definitions are correct and should not be changed globally.",
+    "modification_strategy": "In Session.request, replace method = builtin_str(method) with method = to_native_string(method), importing the existing helper from requests.utils if necessary. This helper decodes bytes using ASCII on Python 3 while preserving native strings and Python 2 compatibility. Add regression tests for byte and text methods, including lowercase inputs, confirming that the prepared method is the native string 'GET' without a bytes-representation prefix.",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the problematic input has already been converted into an incorrect text value in Session.request. Changing uppercasing or preparation alone would not fix that corruption; attempting to recognize and strip bytes-representation syntax would be unsafe.",
+     "chain_2": "Explains the Python-version difference through builtin_str, but its definitions correctly represent the native string type. Changing this shared compatibility alias would have broad consequences and is not an appropriate fix for method normalization.",
+     "chain_3": "Contains utilities that may support the fix, but does not identify the faulty conversion call. Utility changes alone would not alter Session.request's use of builtin_str.",
+     "chain_4": "Contains the appropriate existing to_native_string helper and the sessions module. The helper already implements the required behavior, so the needed change is at its caller rather than in the helper. Chain 6 identifies that caller precisely.",
+     "chain_5": "Provides the same relevant helper and compatibility context as chain 4, but no explicit faulty call site. Changing these shared utilities is unnecessary when the existing helper can be used directly.",
+     "chain_6": "Contains the exact faulty statement in Session.request and the request flow leading to it. Replacing the conversion here prevents corruption before request construction, directly resolves the reported issue, and has a narrow, testable impact."
+    },
+    "agent_id": 4
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request at line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the text \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation cannot recover the original method. Fixing this conversion directly prevents the malformed HTTP method from entering the request pipeline. This is a localized, low-risk change that resolves the reported behavior without altering compatibility aliases or unrelated request processing.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes bytes using ASCII on Python 3 and preserves native strings. Add regression tests for byte and text methods, including lowercase inputs, verifying that the prepared method is 'GET' rather than \"B'GET'\".",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the byte value has already been converted into incorrect text by Session.request. Changing PreparedRequest.prepare_method alone would not resolve the reported path without attempting to reverse an ambiguous string representation.",
+     "chain_2": "Explains the Python-version difference through builtin_str aliases, but those aliases are correct. Changing them would affect many unrelated callers and introduce unnecessary compatibility risks.",
+     "chain_3": "Contains utilities that may support the fix, but does not explicitly identify the faulty conversion. Modifying utilities alone would leave the builtin_str call in Session.request unchanged.",
+     "chain_4": "Provides the correct existing conversion helper, to_native_string, and includes sessions.py at file scope. The helper already handles this case correctly; the required modification is its use at the faulty call site, which chain 6 identifies precisely.",
+     "chain_5": "Includes the appropriate helper and related modules, but no helper implementation change is needed. It is less precise than chain 6 about the actual modification location.",
+     "chain_6": "Directly identifies Session.request and the exact builtin_str conversion responsible for corrupting byte methods. Replacing that conversion with the existing native-string helper fixes the issue before request construction, with minimal scope and risk."
+    },
+    "agent_id": 5
+   }
+  ],
+  "valid_votes": [
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request at line 428: method = builtin_str(method). On Python 3, converting bytes with str produces the representation \"b'GET'\" rather than decoding the bytes to 'GET'. Subsequent uppercasing and request preparation cannot recover the intended method. Fixing this conversion directly prevents the corruption before the Request is constructed. This is a narrowly scoped, low-risk modification that resolves the reported request path without changing global compatibility definitions or unrelated functionality.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes bytes using ASCII on Python 3 and preserves native strings, while handling Python 2 appropriately. Add regression tests for byte and text methods, including lowercase input, verifying that the prepared method is the native string 'GET' rather than a bytes representation.",
+    "chain_analysis": {
+     "chain_1": "PreparedRequest.prepare_method is related to method normalization, but it receives an already-corrupted string when called through Session.request. Changing uppercasing or downstream preparation would not properly fix the original conversion.",
+     "chain_2": "The compatibility definitions explain the Python-version difference, but builtin_str correctly refers to the native str type. Altering that shared alias would have broad risks and would address the wrong abstraction.",
+     "chain_3": "The utilities module contains supporting functionality, but the reported corruption occurs at its call site in Session.request. Modifying utilities alone would not replace the problematic builtin_str conversion.",
+     "chain_4": "Contains the appropriate existing to_native_string helper and the sessions module, making it relevant to implementing the fix. However, the helper already behaves correctly; Chain 6 identifies the precise faulty statement that needs replacement.",
+     "chain_5": "Like Chain 4, this chain provides the correct conversion helper and compatibility context. No changes to the helper or compatibility definitions are necessary; the needed change is specifically in Session.request.",
+     "chain_6": "Contains the public request flow and the exact faulty conversion in Session.request. Replacing that conversion prevents method corruption at its source, with minimal scope and straightforward regression testing."
+    },
+    "agent_id": 1
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request, line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the textual representation \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation preserve the malformed method. Fixing this conversion before Request construction directly resolves the reported path for both requests.request and Session.request. This is a localized, low-risk change and avoids altering compatibility primitives shared throughout the library.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes byte strings using ASCII on Python 3 and preserves native strings while supporting Python 2. Add regression tests verifying that byte and text methods, including lowercase variants, produce the expected uppercase native-string method.",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the byte value has already been converted into an incorrect text representation by Session.request. Normalizing types here alone would not repair that corruption. Its broad sessions.py entry includes the relevant file but provides a less precise target than chain 6.",
+     "chain_2": "Explains the Python-version difference through builtin_str, but the alias itself is correct. Changing this shared compatibility primitive would risk unrelated behavior instead of fixing its inappropriate use for method normalization.",
+     "chain_3": "Contains utilities that could support a fix, but does not identify the faulty conversion call site. Utility-only changes would not directly resolve the issue.",
+     "chain_4": "Provides the appropriate existing to_native_string helper and references sessions.py. The helper already implements the necessary conversion correctly; the required change is to use it at the faulty Session.request call site, explicitly shown in chain 6.",
+     "chain_5": "Like chain 4, includes the correct conversion helper and related modules, but no helper implementation change is needed. It is less precise than chain 6 for locating the defective statement.",
+     "chain_6": "Explicitly identifies Session.request and the exact builtin_str conversion responsible for corrupting byte-valued HTTP methods. Replacing this conversion fixes the issue before malformed data reaches request preparation or transmission, with minimal scope and risk."
+    },
+    "agent_id": 2
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request at line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the textual representation \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation cannot recover the original method. Replacing this conversion at its source directly fixes the reported request path with minimal scope and risk, without changing compatibility definitions or unrelated utilities.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes bytes using ASCII on Python 3 and preserves native strings, while retaining Python 2 compatibility. Add regression tests covering byte and text methods, including lowercase inputs, and verify that the prepared method is the native string 'GET'.",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the bytes have already been converted into an incorrect text value by Session.request. Changing PreparedRequest.prepare_method alone would not fix that earlier corruption. Cookie merging is unrelated.",
+     "chain_2": "Explains why builtin_str behaves differently across Python versions, but its definitions are correct. Changing these shared compatibility aliases would risk widespread regressions rather than fixing the inappropriate conversion at its call site.",
+     "chain_3": "Contains utilities that may support the fix, but does not explicitly identify the faulty method conversion. Modifying utilities alone would not change the existing builtin_str call.",
+     "chain_4": "Provides the appropriate existing replacement helper, to_native_string, and includes the sessions module. However, the helper already performs the required conversion correctly; the clearest modification target is its missing use in Session.request, explicitly shown in chain 6.",
+     "chain_5": "Like chain 4, identifies the useful conversion helper and related modules, but neither the helper nor compatibility definitions need behavioral changes. The faulty call site must be updated.",
+     "chain_6": "Explicitly includes Session.request and the exact faulty conversion at line 428, together with its caller and downstream preparation path. This is the most direct, localized, and low-risk location to fix the reported issue."
+    },
+    "agent_id": 3
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request, line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the textual representation \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation cannot recover the intended method. Replacing this conversion at its source directly fixes the reported request path with a small, localized change. Modifying downstream preparation would be too late once the bytes have been converted into an ordinary string. The compatibility definitions are correct and should not be changed globally.",
+    "modification_strategy": "In Session.request, replace method = builtin_str(method) with method = to_native_string(method), importing the existing helper from requests.utils if necessary. This helper decodes bytes using ASCII on Python 3 while preserving native strings and Python 2 compatibility. Add regression tests for byte and text methods, including lowercase inputs, confirming that the prepared method is the native string 'GET' without a bytes-representation prefix.",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the problematic input has already been converted into an incorrect text value in Session.request. Changing uppercasing or preparation alone would not fix that corruption; attempting to recognize and strip bytes-representation syntax would be unsafe.",
+     "chain_2": "Explains the Python-version difference through builtin_str, but its definitions correctly represent the native string type. Changing this shared compatibility alias would have broad consequences and is not an appropriate fix for method normalization.",
+     "chain_3": "Contains utilities that may support the fix, but does not identify the faulty conversion call. Utility changes alone would not alter Session.request's use of builtin_str.",
+     "chain_4": "Contains the appropriate existing to_native_string helper and the sessions module. The helper already implements the required behavior, so the needed change is at its caller rather than in the helper. Chain 6 identifies that caller precisely.",
+     "chain_5": "Provides the same relevant helper and compatibility context as chain 4, but no explicit faulty call site. Changing these shared utilities is unnecessary when the existing helper can be used directly.",
+     "chain_6": "Contains the exact faulty statement in Session.request and the request flow leading to it. Replacing the conversion here prevents corruption before request construction, directly resolves the reported issue, and has a narrow, testable impact."
+    },
+    "agent_id": 4
+   },
+   {
+    "voted_chain_id": "chain_6",
+    "confidence": 99,
+    "reasoning": "Chain 6 explicitly contains the root cause in requests/sessions.py:Session.request at line 428: method = builtin_str(method). On Python 3, this converts b'GET' into the text \"b'GET'\" rather than decoding it to 'GET'. Subsequent uppercasing and request preparation cannot recover the original method. Fixing this conversion directly prevents the malformed HTTP method from entering the request pipeline. This is a localized, low-risk change that resolves the reported behavior without altering compatibility aliases or unrelated request processing.",
+    "modification_strategy": "Replace method = builtin_str(method) in Session.request with method = to_native_string(method), importing the existing helper from requests.utils if necessary. The helper decodes bytes using ASCII on Python 3 and preserves native strings. Add regression tests for byte and text methods, including lowercase inputs, verifying that the prepared method is 'GET' rather than \"B'GET'\".",
+    "chain_analysis": {
+     "chain_1": "Contains downstream method preparation, but the byte value has already been converted into incorrect text by Session.request. Changing PreparedRequest.prepare_method alone would not resolve the reported path without attempting to reverse an ambiguous string representation.",
+     "chain_2": "Explains the Python-version difference through builtin_str aliases, but those aliases are correct. Changing them would affect many unrelated callers and introduce unnecessary compatibility risks.",
+     "chain_3": "Contains utilities that may support the fix, but does not explicitly identify the faulty conversion. Modifying utilities alone would leave the builtin_str call in Session.request unchanged.",
+     "chain_4": "Provides the correct existing conversion helper, to_native_string, and includes sessions.py at file scope. The helper already handles this case correctly; the required modification is its use at the faulty call site, which chain 6 identifies precisely.",
+     "chain_5": "Includes the appropriate helper and related modules, but no helper implementation change is needed. It is less precise than chain 6 about the actual modification location.",
+     "chain_6": "Directly identifies Session.request and the exact builtin_str conversion responsible for corrupting byte methods. Replacing that conversion with the existing native-string helper fixes the issue before request construction, with minimal scope and risk."
+    },
+    "agent_id": 5
+   }
+  ],
+  "invalid_votes": []
+ },
+ "chain_info": "**Winning Localization Chain (chain_6):**\n\n**Entity 1: requests/api.py:request**\nType: function\nLines: 17-49\nCode:\n```\n```\n17 | def request(method, url, **kwargs):\n18 |     \"\"\"Constructs and sends a :class:`Request <Request>`.\n19 |     Returns :class:`Response <Response>` object.\n20 | \n21 |     :param method: method for the new :class:`Request` object.\n22 |     :param url: URL for the new :class:`Request` object.\n23 |     :param params: (optional) Dictionary or bytes to be sent in the query string for the :class:`Request`.\n24 |     :param data: (optional) Dictionary, bytes, or file-like object to send in the body of the :class:`Request`.\n25 |     :param json: (optional) json data to send in the body of the :class:`Request`.\n26 |     :param headers: (optional) Dictionary of HTTP Headers to send with the :class:`Request`.\n27 |     :param cookies: (optional) Dict or CookieJar object to send with the :class:`Request`.\n28 |     :param files: (optional) Dictionary of ``'name': file-like-objects`` (or ``{'name': ('filename', fileobj)}``) for multipart encoding upload.\n29 |     :param auth: (optional) Auth tuple to enable Basic/Digest/Custom HTTP Auth.\n30 |     :param timeout: (optional) How long to wait for the server to send data\n31 |         before giving up, as a float, or a (`connect timeout, read timeout\n32 |         <user/advanced.html#timeouts>`_) tuple.\n33 |     :type timeout: float or tuple\n34 |     :param allow_redirects: (optional) Boolean. Set to True if POST/PUT/DELETE redirect following is allowed.\n35 |     :type allow_redirects: bool\n36 |     :param proxies: (optional) Dictionary mapping protocol to the URL of the proxy.\n37 |     :param verify: (optional) if ``True``, the SSL cert will be verified. A CA_BUNDLE path can also be provided.\n38 |     :param stream: (optional) if ``False``, the response content will be immediately downloaded.\n39 |     :param cert: (optional) if String, path to ssl client cert file (.pem). If Tuple, ('cert', 'key') pair.\n40 | \n41 |     Usage::\n42 | \n43 |       >>> import requests\n44 |       >>> req = requests.request('GET', 'http://httpbin.org/get')\n45 |       <Response [200]>\n46 |     \"\"\"\n47 | \n48 |     session = sessions.Session()\n49 |     return session.request(method=method, url=url, **kwargs)\n```\n```\n\n**Entity 2: requests/sessions.py:Session.request**\nType: function\nLines: 378-459\nCode:\n```\n```\n378 | def request(self, method, url,\n379 |         params=None,\n380 |         data=None,\n381 |         headers=None,\n382 |         cookies=None,\n383 |         files=None,\n384 |         auth=None,\n385 |         timeout=None,\n386 |         allow_redirects=True,\n387 |         proxies=None,\n388 |         hooks=None,\n389 |         stream=None,\n390 |         verify=None,\n391 |         cert=None,\n392 |         json=None):\n393 |         \"\"\"Constructs a :class:`Request <Request>`, prepares it and sends it.\n394 |         Returns :class:`Response <Response>` object.\n395 | \n396 |         :param method: method for the new :class:`Request` object.\n397 |         :param url: URL for the new :class:`Request` object.\n398 |         :param params: (optional) Dictionary or bytes to be sent in the query\n399 |             string for the :class:`Request`.\n400 |         :param data: (optional) Dictionary or bytes to send in the body of the\n401 |             :class:`Request`.\n402 |         :param json: (optional) json to send in the body of the\n403 |             :class:`Request`.\n404 |         :param headers: (optional) Dictionary of HTTP Headers to send with the\n405 |             :class:`Request`.\n406 |         :param cookies: (optional) Dict or CookieJar object to send with the\n407 |             :class:`Request`.\n408 |         :param files: (optional) Dictionary of ``'filename': file-like-objects``\n409 |             for multipart encoding upload.\n410 |         :param auth: (optional) Auth tuple or callable to enable\n411 |             Basic/Digest/Custom HTTP Auth.\n412 |         :param timeout: (optional) How long to wait for the server to send\n413 |             data before giving up, as a float, or a (`connect timeout, read\n414 |             timeout <user/advanced.html#timeouts>`_) tuple.\n415 |         :type timeout: float or tuple\n416 |         :param allow_redirects: (optional) Set to True by default.\n417 |         :type allow_redirects: bool\n418 |         :param proxies: (optional) Dictionary mapping protocol to the URL of\n419 |             the proxy.\n420 |         :param stream: (optional) whether to immediately download the response\n421 |             content. Defaults to ``False``.\n422 |         :param verify: (optional) if ``True``, the SSL cert will be verified.\n423 |             A CA_BUNDLE path can also be provided.\n424 |         :param cert: (optional) if String, path to ssl client cert file (.pem).\n425 |             If Tuple, ('cert', 'key') pair.\n426 |         \"\"\"\n427 | \n428 |         method = builtin_str(method)\n429 | \n430 |         # Create the Request.\n431 |         req = Request(\n432 |             method = method.upper(),\n433 |             url = url,\n434 |             headers = headers,\n435 |             files = files,\n436 |             data = data or {},\n437 |             json = json,\n438 |             params = params or {},\n439 |             auth = auth,\n440 |             cookies = cookies,\n441 |             hooks = hooks,\n442 |         )\n443 |         prep = self.prepare_request(req)\n444 | \n445 |         proxies = proxies or {}\n446 | \n447 |         settings = self.merge_environment_settings(\n448 |             prep.url, proxies, stream, verify, cert\n449 |         )\n450 | \n451 |         # Send the request.\n452 |         send_kwargs = {\n453 |             'timeout': timeout,\n454 |             'allow_redirects': allow_redirects,\n455 |         }\n456 |         send_kwargs.update(settings)\n457 |         resp = self.send(prep, **send_kwargs)\n458 | \n459 |         return resp\n```\n```\n\n**Entity 3: requests/sessions.py:Session.prepare_request**\nType: function\nLines: 338-376\nCode:\n```\n```\n338 | def prepare_request(self, request):\n339 |         \"\"\"Constructs a :class:`PreparedRequest <PreparedRequest>` for\n340 |         transmission and returns it. The :class:`PreparedRequest` has settings\n341 |         merged from the :class:`Request <Request>` instance and those of the\n342 |         :class:`Session`.\n343 | \n344 |         :param request: :class:`Request` instance to prepare with this\n345 |             session's settings.\n346 |         \"\"\"\n347 |         cookies = request.cookies or {}\n348 | \n349 |         # Bootstrap CookieJar.\n350 |         if not isinstance(cookies, cookielib.CookieJar):\n351 |             cookies = cookiejar_from_dict(cookies)\n352 | \n353 |         # Merge with session cookies\n354 |         merged_cookies = merge_cookies(\n355 |             merge_cookies(RequestsCookieJar(), self.cookies), cookies)\n356 | \n357 | \n358 |         # Set environment's basic authentication if not explicitly set.\n359 |         auth = request.auth\n360 |         if self.trust_env and not auth and not self.auth:\n361 |             auth = get_netrc_auth(request.url)\n362 | \n363 |         p = PreparedRequest()\n364 |         p.prepare(\n365 |             method=request.method.upper(),\n366 |             url=request.url,\n367 |             files=request.files,\n368 |             data=request.data,\n369 |             json=request.json,\n370 |             headers=merge_setting(request.headers, self.headers, dict_class=CaseInsensitiveDict),\n371 |             params=merge_setting(request.params, self.params),\n372 |             auth=merge_setting(auth, self.auth),\n373 |             cookies=merged_cookies,\n374 |             hooks=merge_hooks(request.hooks, self.hooks),\n375 |         )\n376 |         return p\n```\n```\n\n**Entity 4: requests/cookies.py:merge_cookies**\nType: function\nLines: 435-454\nCode:\n```\n```\n435 | def merge_cookies(cookiejar, cookies):\n436 |     \"\"\"Add cookies to cookiejar and returns a merged CookieJar.\n437 | \n438 |     :param cookiejar: CookieJar object to add the cookies to.\n439 |     :param cookies: Dictionary or CookieJar object to be added.\n440 |     \"\"\"\n441 |     if not isinstance(cookiejar, cookielib.CookieJar):\n442 |         raise ValueError('You can only merge into CookieJar')\n443 |     \n444 |     if isinstance(cookies, dict):\n445 |         cookiejar = cookiejar_from_dict(\n446 |             cookies, cookiejar=cookiejar, overwrite=False)\n447 |     elif isinstance(cookies, cookielib.CookieJar):\n448 |         try:\n449 |             cookiejar.update(cookies)\n450 |         except AttributeError:\n451 |             for cookie_in_jar in cookies:\n452 |                 cookiejar.set_cookie(cookie_in_jar)\n453 | \n454 |     return cookiejar\n```\n```\n\n**Entity 5: requests/cookies.py:RequestsCookieJar.set_cookie**\nType: function\nLines: 289-292\nCode:\n```\n```\n289 | def set_cookie(self, cookie, *args, **kwargs):\n290 |         if hasattr(cookie.value, 'startswith') and cookie.value.startswith('\"') and cookie.value.endswith('\"'):\n291 |             cookie.value = cookie.value.replace('\\\\\"', '')\n292 |         return super(RequestsCookieJar, self).set_cookie(cookie, *args, **kwargs)\n```\n```\n\n",
+ "chain_hashes": {
+  "chain_1": "60ec83544b3d5f4dccc1cbd0135ddbea5a435e29c0807dc5f87261a2c657ae69",
+  "chain_2": "3ea321af88a719f35a3c8c63e635ad7d16ee169034d8230720cbdd780e529b30",
+  "chain_3": "902d244230fc6845bc7409dd6eb74053acbe93f04764e0cd78265227d4a289b6",
+  "chain_4": "9828dccdd9015edbe6c3e6ed529b388309ac96d06a30297a7d47a42ec8a1a11b",
+  "chain_5": "25c338d6dca45c88d380c89f3b50f8ee27eb24421104a2ea17114b3c9d807d67",
+  "chain_6": "5fc2746f22170eb8f7020678bded72e5d37b518e1b83a0ffba228dcbf2cd6360"
+ },
+ "chain_info_sha256": "2047e00553c1829261f98ac9cd2447fc69446c213de5121bdd9e61b59cee7d07"
+}

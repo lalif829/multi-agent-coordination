@@ -1,0 +1,40 @@
+{
+ "summary": {
+  "n": 1,
+  "status": {
+   "ok": 1
+  },
+  "any_chain_has_gold_entity": "1/1 (100%)",
+  "winning_chain_has_gold_entity": "1/1 (100%)",
+  "any_chain_has_gold_file": "1/1 (100%)",
+  "winning_chain_has_gold_file": "1/1 (100%)",
+  "mean_calls": 177.0,
+  "total_prompt_tokens": 187227,
+  "total_completion_tokens": 36759
+ },
+ "instances": [
+  {
+   "instance_id": "psf__requests-2317",
+   "status": "ok",
+   "llm_calls": 177,
+   "prompt_tokens": 187227,
+   "completion_tokens": 36759,
+   "multi_location": false,
+   "n_chains": 6,
+   "entity_hit_chains": [
+    "chain_6"
+   ],
+   "file_hit_chains": [
+    "chain_1",
+    "chain_4",
+    "chain_5",
+    "chain_6"
+   ],
+   "any_entity_hit": true,
+   "any_file_hit": true,
+   "winning_chain_id": "chain_6",
+   "winning_entity_hit": true,
+   "winning_file_hit": true
+  }
+ ]
+}
